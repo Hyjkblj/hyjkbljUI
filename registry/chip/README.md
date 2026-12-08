@@ -53,21 +53,15 @@ import { Chip } from "@hyjkblj/chip";
 
 ## 样式与主题
 
-**依赖 boardui 的状态令牌**，playground 已补齐浅/暗两套：
+**完整引入 boardui 的样式体系**：playground 的 `styles.css` 里 `@import "./vendor/boardui/globals.css"`（含 `theme.css` 967 行令牌 + `typography.css` 258 行排版），第三方原样拷贝。
 
-```text
---color-status-{orange,lime,rose,yellow,cyan,blue,purple}-background
---color-status-{orange,lime,rose,yellow,cyan,blue,purple}-text
---color-background-secondary-default / --color-background-tertiary-default
---color-text-primary / --color-text-secondary
-```
+所以状态色（`--color-status-*`）和 `text-body-medium` / `text-caption-1-medium` 这些排版工具类都与原版一致。
 
-没有这些变量时，**七种状态色会全部透明**，只剩 `neutral` / `gray` / `soft` 能用。
+接入自己的项目时整份拷这三个文件、在入口 CSS `@import` 一次即可；缺了它，七种状态色会全部透明。
 
 ## 注意事项
 
 - **状态色是语义配对，不是任意色**：只能从十种里选，没有 `pedantic` 之类的自定义入口。要新颜色得加令牌 + 改 `CHIP_COLORS`。
-- **字号来自 boardui 的 typography 体系**（`text-body-medium`、`text-caption-1-medium`）。本仓库没有引入那套 CSS，所以实测按 Tailwind 默认字号渲染——**和原设计稿有细微差异**。要完全一致，把 boardui `typography.css` 里这两个字号定义补进来。
 - **是 `<span>` 不是按钮**：没有 `role`、没有 focus。当可点击筛选标签用时，自己包 `<button>` 或补 `role="button"` + `tabIndex`。
 - `bold` 和 `subtle` 字号相同只有内边距不同，**同一行混用高度会不齐**（20px vs 28px）。
 

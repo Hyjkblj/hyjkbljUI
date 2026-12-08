@@ -51,20 +51,11 @@ import { FileUpload } from "@hyjkblj/file-upload";
 
 ## 样式与主题
 
-**这是本仓库里依赖令牌最多的一颗**——它用的是 boardui 自己的设计令牌命名（`--color-background-secondary-default` 这类），不是 shadcn 那一套。playground 已在 `styles.css` 里补齐浅色/暗色两份。
+**完整引入 boardui 的样式体系**，没有做任何裁剪。playground 在 `styles.css` 里 `@import "./vendor/boardui/globals.css"`，后者又引入 `theme.css`（967 行令牌）+ `typography.css`（258 行排版），三者都是第三方原样拷贝。
 
-接入你自己的项目时，至少要定义这些变量（`@theme` 里给浅色，`.dark` 里给暗色）：
+所以这里的**字号、行高、字距、`t-stagger-line` 文字淡入过渡，全部与 boardui 原版一致**。
 
-```text
-background-primary-default / background-secondary-default
-border-button-default / border-button-active / border-checkbox-default / border-focus-ring
-text-primary / text-secondary / text-tertiary / text-error-primary
-accent-400 / accent-500
-foreground-icon-secondary
-file-upload-icon-background / -foreground / -foreground-hover
-```
-
-**一处已知差异**：原版用 `t-stagger-line` 这套 Transitions.dev 工具类做文字淡入淡出，那些类来自 boardui 的 `globals.css`（1050 行），本仓库没有引入——所以这里**文字没有逐行淡入的过渡**，切换是直接出现的。要补的话把 `t-stagger` 那段 CSS 一起拷过来。
+接入你自己的项目时，同样整份拷这三个文件、在入口 CSS 里 `@import` 一次即可（`globals.css` 里已有 `@import "tailwindcss"`，不要重复引入）。
 
 ## 注意事项
 

@@ -1,5 +1,8 @@
 @import "tailwindcss";
 
+/* boardui 全家桶：主题令牌 + 排版体系 + 组件用到的工具类（第三方原样引入） */
+@import "./vendor/boardui/globals.css";
+
 /* 收录层源码在 playground 之外，Tailwind v4 需要显式声明扫描范围 */
 @source "../../registry";
 
@@ -12,40 +15,6 @@
   --color-secondary: #f4f4f5;
   --color-secondary-foreground: #18181b;
   --color-border: #e4e4e7;
-  --animate-skeleton: skeleton 2s -1s infinite linear;
-  /* boardui file-upload 用到的令牌（浅色） */
-  --color-background-primary-default: #ffffff;
-  --color-background-secondary-default: #f7f7f8;
-  --color-border-button-default: #e4e4e7;
-  --color-border-button-active: #a1a1aa;
-  --color-border-checkbox-default: #d4d4d8;
-  --color-border-focus-ring: #71717a;
-  --color-text-primary: #18181b;
-  --color-text-secondary: #52525b;
-  --color-text-tertiary: #8b8b93;
-  --color-text-error-primary: #dc2626;
-  --color-accent-400: #f0a020;
-  --color-accent-500: #d97706;
-  --color-foreground-icon-secondary: #71717a;
-  --color-file-upload-icon-background: #f0f0f2;
-  --color-file-upload-icon-foreground: #52525b;
-  --color-file-upload-icon-foreground-hover: #18181b;
-  /* boardui chip 用到的状态色（浅色） */
-  --color-status-orange-background: #ffe8d5;
-  --color-status-orange-text: #b93815;
-  --color-status-lime-background: #e8f5c8;
-  --color-status-lime-text: #3f6212;
-  --color-status-rose-background: #ffe4e6;
-  --color-status-rose-text: #9f1239;
-  --color-status-yellow-background: #fef3c7;
-  --color-status-yellow-text: #854d0e;
-  --color-status-cyan-background: #cffafe;
-  --color-status-cyan-text: #155e75;
-  --color-status-blue-background: #dbeafe;
-  --color-status-blue-text: #1e40af;
-  --color-status-purple-background: #f3e8ff;
-  --color-status-purple-text: #6b21a8;
-  --color-background-tertiary-default: #eeeeef;
 }
 
 @keyframes skeleton {
@@ -61,40 +30,6 @@ html.dark {
   --color-primary-foreground: #18181b;
   --color-secondary: #27272a;
   --color-secondary-foreground: #fafafa;
-  --color-border: #27272a;
-  /* boardui file-upload 用到的令牌（暗色） */
-  --color-background-primary-default: #131316;
-  --color-background-secondary-default: #1b1b1f;
-  --color-border-button-default: #33333a;
-  --color-border-button-active: #6b6b76;
-  --color-border-checkbox-default: #3f3f46;
-  --color-border-focus-ring: #a1a1aa;
-  --color-text-primary: #f4f4f5;
-  --color-text-secondary: #a1a1aa;
-  --color-text-tertiary: #71717a;
-  --color-text-error-primary: #f87171;
-  --color-accent-400: #f5b93c;
-  --color-accent-500: #fbbf24;
-  --color-foreground-icon-secondary: #a1a1aa;
-  --color-file-upload-icon-background: #26262b;
-  --color-file-upload-icon-foreground: #a1a1aa;
-  --color-file-upload-icon-foreground-hover: #f4f4f5;
-  /* boardui chip 用到的状态色（暗色） */
-  --color-status-orange-background: rgba(67, 20, 7, 0.6);
-  --color-status-orange-text: #fd853a;
-  --color-status-lime-background: rgba(26, 46, 5, 0.6);
-  --color-status-lime-text: #a3e635;
-  --color-status-rose-background: rgba(76, 5, 25, 0.6);
-  --color-status-rose-text: #fb7185;
-  --color-status-yellow-background: rgba(66, 32, 6, 0.6);
-  --color-status-yellow-text: #fbbf24;
-  --color-status-cyan-background: rgba(22, 78, 99, 0.6);
-  --color-status-cyan-text: #67e8f9;
-  --color-status-blue-background: rgba(23, 37, 84, 0.6);
-  --color-status-blue-text: #93c5fd;
-  --color-status-purple-background: rgba(59, 7, 100, 0.6);
-  --color-status-purple-text: #d8b4fe;
-  --color-background-tertiary-default: #232329;
 }
 
 /* 用 .dark 类控制暗色，避免依赖系统主题 */

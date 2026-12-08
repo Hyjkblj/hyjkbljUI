@@ -51,7 +51,9 @@ import { CloseButton } from "@hyjkblj/close-button";
 
 ## 样式与主题
 
-**需要三个 boardui 令牌**，playground 已补齐：
+**完整引入 boardui 的样式体系**：playground 的 `styles.css` 里 `@import "./vendor/boardui/globals.css"`（含 `theme.css` + `typography.css`），第三方原样拷贝，未做裁剪。
+
+用到的四个令牌：
 
 ```text
 --color-background-tertiary-default   按钮底色

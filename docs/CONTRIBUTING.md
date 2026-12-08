@@ -109,6 +109,30 @@ import { Button } from "@hyjkblj/button/vue";
 
 ---
 
+## 第三方样式体系
+
+有些 registry 的组件不是"自己带样式"，而是**建在一整套设计令牌之上**。收录时必须连令牌一起收，**不许只挑组件用到的那几个变量手抄**——那是降级。
+
+目前引入的：
+
+| 来源 | 位置 | 内容 |
+| --- | --- | --- |
+| boardui | `playground/src/vendor/boardui/` | `globals.css` → `theme.css`（967 行令牌）+ `typography.css`（258 行排版工具类） |
+
+`playground/src/styles.css` 里一行 `@import "./vendor/boardui/globals.css"` 就够。**这三个文件是第三方原样拷贝，不改一个字**；要升级就整份替换。
+
+再收 boardui 组件时：组件源码直接用它的类名（`text-body-medium`、`bg-status-lime-background` 等），**不需要往 `styles.css` 里补任何变量**。
+
+### 判断要不要整份引入
+
+- 组件用了 `text-{name}` 这类**自定义排版工具类** → 必须引 `typography.css`
+- 组件用了 `--color-status-*` / `--color-background-*` 这类**语义令牌** → 必须引 `theme.css`
+- 组件靠 `@utility` 定义的自定义工具（`t-stagger-line`、`shadow-xs` 等）→ 必须引 `globals.css`
+
+三条里中任意一条，就别挑了，整份引。
+
+---
+
 ## 新增一个组件
 
 ### 收录外部组件（registry 层）
