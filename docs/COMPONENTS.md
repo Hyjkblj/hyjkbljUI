@@ -37,6 +37,7 @@
 | 26 | Tabs 标签页 | `@hyjkblj/tabs` | React | motion, lucide-react | experimental | [文档](../registry/tabs/README.md) |
 | 27 | WaveReveal 波纹转场 | `@hyjkblj/wave-reveal` | React | motion | experimental | [文档](../registry/wave-reveal/README.md) |
 | 28 | BackgroundCubesGrid 立方体网格 | `@hyjkblj/background-cubes-grid` | React | three, motion | experimental | [文档](../registry/background-cubes-grid/README.md) |
+| 29 | FileUpload 文件上传 | `@hyjkblj/file-upload` | React | @remixicon/react | experimental | [文档](../registry/file-upload/README.md) |
 
 **状态说明**：`experimental` → 能用，API 可能变；`stable` → 推荐使用；`deprecated` → 准备移除。
 
@@ -571,6 +572,25 @@ Three.js 立方体阵列：等距或透视两版，鼠标激起波纹，静置�
 | 源码 | [background-cubes-grid.tsx](../registry/background-cubes-grid/background-cubes-grid.tsx) |
 | 效果图 | [docs/images/background-cubes-grid.png](images/background-cubes-grid.png) |
 | 本地演示 | `pnpm dev` 后打开 `#/background-cubes-grid`；截图用 `?only=background-cubes-grid` |
+
+---
+
+## 29 · FileUpload 文件上传
+
+[![FileUpload 效果图](images/file-upload.png)](../registry/file-upload/README.md)
+
+可拖放、可键盘操作的上传区：校验扩展名与大小，环形进度条围着边框走一圈，完成后回调交出 `File`。上传是模拟的。
+
+| 项 | 值 |
+| --- | --- |
+| 包名 | `@hyjkblj/file-upload` |
+| 框架 / 状态 | React · experimental |
+| 依赖 | `@remixicon/react`（需要 boardui 主题令牌） |
+| 安装 | `pnpm add @hyjkblj/file-upload @remixicon/react` |
+| 文档 | [registry/file-upload/README.md](../registry/file-upload/README.md) |
+| 源码 | [file-upload.tsx](../registry/file-upload/file-upload.tsx) |
+| 效果图 | [docs/images/file-upload.png](images/file-upload.png) |
+| 本地演示 | `pnpm dev` 后打开 `#/file-upload`；截图用 `?only=file-upload` |
 
 ---
 

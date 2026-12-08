@@ -27,6 +27,7 @@ import { SortableStackDemo } from "./sortable-stack";
 import { TabsDemo } from "./tabs";
 import { WaveRevealDemo } from "./wave-reveal";
 import { BackgroundCubesGridDemo } from "./background-cubes-grid";
+import { FileUploadDemo } from "./file-upload";
 
 import macbookScrollSource from "@registry/macbook-scroll/macbook-scroll.tsx?raw";
 import canvasTextSource from "@registry/canvas-text/canvas-text.tsx?raw";
@@ -56,6 +57,7 @@ import sortableListSource from "@registry/sortable-stack/sortable-list.tsx?raw";
 import tabsSource from "@registry/tabs/tabs.tsx?raw";
 import waveRevealSource from "@registry/wave-reveal/wave-reveal.tsx?raw";
 import backgroundCubesGridSource from "@registry/background-cubes-grid/background-cubes-grid.tsx?raw";
+import fileUploadSource from "@registry/file-upload/file-upload.tsx?raw";
 
 export type DemoMeta = {
   /** 路由 key，同时也是 registry 目录名 */
@@ -723,6 +725,21 @@ const [state, setState] = useState<ButtonState>("idle");
 </div>;`,
     source: backgroundCubesGridSource,
     Render: BackgroundCubesGridDemo,
+  },
+  {
+    id: "file-upload",
+    index: "29",
+    name: "file-upload",
+    title: "文件上传",
+    summary: "拖放上传：键盘可访问、扩展名与大小校验、四周环形进度、完成回调。",
+    stack: "React · remixicon",
+    deps: ["@remixicon/react"],
+    install: `pnpm add @hyjkblj/file-upload @remixicon/react`,
+    usage: `import { FileUpload } from "@hyjkblj/file-upload";
+
+<FileUpload onUploadComplete={(file) => save(file)} />;`,
+    source: fileUploadSource,
+    Render: FileUploadDemo,
   },
 ];
 

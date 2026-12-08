@@ -434,6 +434,21 @@
           "type": "registry:ui"
         }
       ]
+    },
+    {
+      "name": "file-upload",
+      "type": "registry:ui",
+      "title": "FileUpload",
+      "description": "拖放上传：键盘可访问、扩展名与大小校验、四周环形进度、完成回调。仅 React，依赖 @remixicon/react。",
+      "dependencies": [
+        "@remixicon/react"
+      ],
+      "files": [
+        {
+          "path": "registry/file-upload/file-upload.tsx",
+          "type": "registry:ui"
+        }
+      ]
     }
   ]
 }
