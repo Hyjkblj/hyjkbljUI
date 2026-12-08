@@ -39,6 +39,7 @@
 | 28 | BackgroundCubesGrid 立方体网格 | `@hyjkblj/background-cubes-grid` | React | three, motion | experimental | [文档](../registry/background-cubes-grid/README.md) |
 | 29 | FileUpload 文件上传 | `@hyjkblj/file-upload` | React | @remixicon/react | experimental | [文档](../registry/file-upload/README.md) |
 | 30 | Chip 标签 | `@hyjkblj/chip` | React | 无 | experimental | [文档](../registry/chip/README.md) |
+| 31 | CloseButton 关闭按钮 | `@hyjkblj/close-button` | React | 无 | experimental | [文档](../registry/close-button/README.md) |
 
 **状态说明**：`experimental` → 能用，API 可能变；`stable` → 推荐使用；`deprecated` → 准备移除。
 
@@ -611,6 +612,25 @@ Three.js 立方体阵列：等距或透视两版，鼠标激起波纹，静置�
 | 源码 | [chip.tsx](../registry/chip/chip.tsx) |
 | 效果图 | [docs/images/chip.png](images/chip.png) |
 | 本地演示 | `pnpm dev` 后打开 `#/chip`；截图用 `?only=chip` |
+
+---
+
+## 31 · CloseButton 关闭按钮
+
+[![CloseButton 效果图](images/close-button.png)](../registry/close-button/README.md)
+
+圆形 ✕：四种尺寸各自手写字形，笔画是真实像素值（1.6 / 2 / 2 / 2.5 px），零依赖。
+
+| 项 | 值 |
+| --- | --- |
+| 包名 | `@hyjkblj/close-button` |
+| 框架 / 状态 | React · experimental |
+| 依赖 | 无（需要 boardui 令牌） |
+| 安装 | `pnpm add @hyjkblj/close-button` |
+| 文档 | [registry/close-button/README.md](../registry/close-button/README.md) |
+| 源码 | [close-button.tsx](../registry/close-button/close-button.tsx) |
+| 效果图 | [docs/images/close-button.png](images/close-button.png) |
+| 本地演示 | `pnpm dev` 后打开 `#/close-button`；截图用 `?only=close-button` |
 
 ---
 

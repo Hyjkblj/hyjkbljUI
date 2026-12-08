@@ -1,0 +1,37 @@
+{
+  "name": "@hyjkblj/close-button",
+  "version": "0.1.0",
+  "description": "圆形关闭按钮：四种尺寸各用真实笔画宽度，零依赖。仅 React。",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "files": [
+    "dist",
+    "close-button.tsx",
+    "README.md"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/close-button.d.ts",
+      "import": "./dist/close-button.js",
+      "default": "./dist/close-button.js"
+    },
+    "./source": "./close-button.tsx",
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "build": "pnpm -w run build:pkgs",
+    "prepublishOnly": "pnpm -w run build:pkgs"
+  },
+  "dependencies": {
+    "clsx": "^2.1.1",
+    "tailwind-merge": "^3.7.1"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

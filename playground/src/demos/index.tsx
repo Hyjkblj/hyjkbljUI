@@ -29,6 +29,7 @@ import { WaveRevealDemo } from "./wave-reveal";
 import { BackgroundCubesGridDemo } from "./background-cubes-grid";
 import { FileUploadDemo } from "./file-upload";
 import { ChipDemo } from "./chip";
+import { CloseButtonDemo } from "./close-button";
 
 import macbookScrollSource from "@registry/macbook-scroll/macbook-scroll.tsx?raw";
 import canvasTextSource from "@registry/canvas-text/canvas-text.tsx?raw";
@@ -60,6 +61,7 @@ import waveRevealSource from "@registry/wave-reveal/wave-reveal.tsx?raw";
 import backgroundCubesGridSource from "@registry/background-cubes-grid/background-cubes-grid.tsx?raw";
 import fileUploadSource from "@registry/file-upload/file-upload.tsx?raw";
 import chipSource from "@registry/chip/chip.tsx?raw";
+import closeButtonSource from "@registry/close-button/close-button.tsx?raw";
 
 export type DemoMeta = {
   /** 路由 key，同时也是 registry 目录名 */
@@ -759,6 +761,21 @@ const [state, setState] = useState<ButtonState>("idle");
 <Chip variant="caption" color="rose">Backend Engineer</Chip>`,
     source: chipSource,
     Render: ChipDemo,
+  },
+  {
+    id: "close-button",
+    index: "31",
+    name: "close-button",
+    title: "关闭按钮",
+    summary: "圆形 ✕：四种尺寸各用真实笔画宽度，零依赖。",
+    stack: "React",
+    deps: [],
+    install: `pnpm add @hyjkblj/close-button`,
+    usage: `import { CloseButton } from "@hyjkblj/close-button";
+
+<CloseButton size="md" aria-label="关闭" onClick={onClose} />;`,
+    source: closeButtonSource,
+    Render: CloseButtonDemo,
   },
 ];
 

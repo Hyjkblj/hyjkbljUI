@@ -69,6 +69,7 @@
 | [BackgroundCubesGrid](registry/background-cubes-grid/README.md) | `@hyjkblj/background-cubes-grid` | three, motion | 立方体网格背景 |
 | [FileUpload](registry/file-upload/README.md) | `@hyjkblj/file-upload` | @remixicon/react | 拖放上传 + 环形进度 |
 | [Chip](registry/chip/README.md) | `@hyjkblj/chip` | 无 | 三档 × 十色的彩色标签 |
+| [CloseButton](registry/close-button/README.md) | `@hyjkblj/close-button` | 无 | 圆形 ✕，笔画不缩放 |
 
 完整索引（效果图 + 源码链接 + 本地演示方式）：**[docs/COMPONENTS.md](docs/COMPONENTS.md)**
 

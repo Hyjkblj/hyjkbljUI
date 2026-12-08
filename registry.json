@@ -462,6 +462,19 @@
           "type": "registry:ui"
         }
       ]
+    },
+    {
+      "name": "close-button",
+      "type": "registry:ui",
+      "title": "CloseButton",
+      "description": "圆形关闭按钮：四种尺寸各用真实笔画宽度，零依赖。仅 React。",
+      "dependencies": [],
+      "files": [
+        {
+          "path": "registry/close-button/close-button.tsx",
+          "type": "registry:ui"
+        }
+      ]
     }
   ]
 }
