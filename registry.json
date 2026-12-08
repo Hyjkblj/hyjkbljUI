@@ -449,6 +449,19 @@
           "type": "registry:ui"
         }
       ]
+    },
+    {
+      "name": "chip",
+      "type": "registry:ui",
+      "title": "Chip",
+      "description": "彩色标签：三档强调 × 十种颜色，零运行时依赖。仅 React。",
+      "dependencies": [],
+      "files": [
+        {
+          "path": "registry/chip/chip.tsx",
+          "type": "registry:ui"
+        }
+      ]
     }
   ]
 }

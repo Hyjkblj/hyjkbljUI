@@ -28,6 +28,7 @@ import { TabsDemo } from "./tabs";
 import { WaveRevealDemo } from "./wave-reveal";
 import { BackgroundCubesGridDemo } from "./background-cubes-grid";
 import { FileUploadDemo } from "./file-upload";
+import { ChipDemo } from "./chip";
 
 import macbookScrollSource from "@registry/macbook-scroll/macbook-scroll.tsx?raw";
 import canvasTextSource from "@registry/canvas-text/canvas-text.tsx?raw";
@@ -58,6 +59,7 @@ import tabsSource from "@registry/tabs/tabs.tsx?raw";
 import waveRevealSource from "@registry/wave-reveal/wave-reveal.tsx?raw";
 import backgroundCubesGridSource from "@registry/background-cubes-grid/background-cubes-grid.tsx?raw";
 import fileUploadSource from "@registry/file-upload/file-upload.tsx?raw";
+import chipSource from "@registry/chip/chip.tsx?raw";
 
 export type DemoMeta = {
   /** 路由 key，同时也是 registry 目录名 */
@@ -740,6 +742,23 @@ const [state, setState] = useState<ButtonState>("idle");
 <FileUpload onUploadComplete={(file) => save(file)} />;`,
     source: fileUploadSource,
     Render: FileUploadDemo,
+  },
+  {
+    id: "chip",
+    index: "30",
+    name: "chip",
+    title: "标签",
+    summary: "彩色标签：三档强调（bold / subtle / caption）× 十种颜色，零依赖。",
+    stack: "React",
+    deps: [],
+    install: `pnpm add @hyjkblj/chip`,
+    usage: `import { Chip } from "@hyjkblj/chip";
+
+<Chip variant="bold" color="lime">+12.5%</Chip>
+<Chip variant="subtle" color="cyan">$3.252</Chip>
+<Chip variant="caption" color="rose">Backend Engineer</Chip>`,
+    source: chipSource,
+    Render: ChipDemo,
   },
 ];
 

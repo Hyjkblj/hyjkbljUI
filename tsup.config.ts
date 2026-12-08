@@ -54,6 +54,7 @@ export default defineConfig([
   pkg("wave-reveal", ["motion", "motion/react"]),
   pkg("background-cubes-grid", ["three", "three/*", "motion", "motion/react"]),
   pkg("file-upload", ["@remixicon/react"]),
+  pkg("chip", []),
   pkg("multi-select", ["motion", "motion/react", "lucide-react"], {
     "multi-select": "registry/multi-select/multi-select/index.tsx",
   }),

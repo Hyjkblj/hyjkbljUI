@@ -30,6 +30,22 @@
   --color-file-upload-icon-background: #f0f0f2;
   --color-file-upload-icon-foreground: #52525b;
   --color-file-upload-icon-foreground-hover: #18181b;
+  /* boardui chip 用到的状态色（浅色） */
+  --color-status-orange-background: #ffe8d5;
+  --color-status-orange-text: #b93815;
+  --color-status-lime-background: #e8f5c8;
+  --color-status-lime-text: #3f6212;
+  --color-status-rose-background: #ffe4e6;
+  --color-status-rose-text: #9f1239;
+  --color-status-yellow-background: #fef3c7;
+  --color-status-yellow-text: #854d0e;
+  --color-status-cyan-background: #cffafe;
+  --color-status-cyan-text: #155e75;
+  --color-status-blue-background: #dbeafe;
+  --color-status-blue-text: #1e40af;
+  --color-status-purple-background: #f3e8ff;
+  --color-status-purple-text: #6b21a8;
+  --color-background-tertiary-default: #eeeeef;
 }
 
 @keyframes skeleton {
@@ -63,6 +79,22 @@ html.dark {
   --color-file-upload-icon-background: #26262b;
   --color-file-upload-icon-foreground: #a1a1aa;
   --color-file-upload-icon-foreground-hover: #f4f4f5;
+  /* boardui chip 用到的状态色（暗色） */
+  --color-status-orange-background: rgba(67, 20, 7, 0.6);
+  --color-status-orange-text: #fd853a;
+  --color-status-lime-background: rgba(26, 46, 5, 0.6);
+  --color-status-lime-text: #a3e635;
+  --color-status-rose-background: rgba(76, 5, 25, 0.6);
+  --color-status-rose-text: #fb7185;
+  --color-status-yellow-background: rgba(66, 32, 6, 0.6);
+  --color-status-yellow-text: #fbbf24;
+  --color-status-cyan-background: rgba(22, 78, 99, 0.6);
+  --color-status-cyan-text: #67e8f9;
+  --color-status-blue-background: rgba(23, 37, 84, 0.6);
+  --color-status-blue-text: #93c5fd;
+  --color-status-purple-background: rgba(59, 7, 100, 0.6);
+  --color-status-purple-text: #d8b4fe;
+  --color-background-tertiary-default: #232329;
 }
 
 /* 用 .dark 类控制暗色，避免依赖系统主题 */
