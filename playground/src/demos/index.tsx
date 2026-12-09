@@ -30,6 +30,7 @@ import { BackgroundCubesGridDemo } from "./background-cubes-grid";
 import { FileUploadDemo } from "./file-upload";
 import { ChipDemo } from "./chip";
 import { CloseButtonDemo } from "./close-button";
+import { EyeTrackerDemo } from "./eye-tracker";
 
 import macbookScrollSource from "@registry/macbook-scroll/macbook-scroll.tsx?raw";
 import canvasTextSource from "@registry/canvas-text/canvas-text.tsx?raw";
@@ -62,6 +63,7 @@ import backgroundCubesGridSource from "@registry/background-cubes-grid/backgroun
 import fileUploadSource from "@registry/file-upload/file-upload.tsx?raw";
 import chipSource from "@registry/chip/chip.tsx?raw";
 import closeButtonSource from "@registry/close-button/close-button.tsx?raw";
+import eyeTrackerSource from "@registry/eye-tracker/eye-tracker.tsx?raw";
 
 export type DemoMeta = {
   /** 路由 key，同时也是 registry 目录名 */
@@ -776,6 +778,23 @@ const [state, setState] = useState<ButtonState>("idle");
 <CloseButton size="md" aria-label="关闭" onClick={onClose} />;`,
     source: closeButtonSource,
     Render: CloseButtonDemo,
+  },
+  {
+    id: "eye-tracker",
+    index: "32",
+    name: "eye-tracker",
+    title: "眼球追踪",
+    summary: "会盯着光标的眼球：眼睛是球面上的点，转动带透视缩短与眨眼，戳它会回话。",
+    stack: "React · SVG",
+    deps: [],
+    install: `pnpm add @hyjkblj/eye-tracker`,
+    usage: `import { EyeTracker } from "@hyjkblj/eye-tracker";
+
+<EyeTracker size={100} shape="Cube" eyes="Slant" />;
+<EyeTracker size={72} shape="Pill" eyes="Dots" follow={80} bounce={50} />;
+<EyeTracker size={96} shape="Hexagon" idle />;`,
+    source: eyeTrackerSource,
+    Render: EyeTrackerDemo,
   },
 ];
 

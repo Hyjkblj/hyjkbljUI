@@ -56,6 +56,7 @@ export default defineConfig([
   pkg("file-upload", ["@remixicon/react"]),
   pkg("chip", []),
   pkg("close-button", []),
+  pkg("eye-tracker", []),
   pkg("multi-select", ["motion", "motion/react", "lucide-react"], {
     "multi-select": "registry/multi-select/multi-select/index.tsx",
   }),

@@ -70,6 +70,7 @@
 | [FileUpload](registry/file-upload/README.md) | `@hyjkblj/file-upload` | @remixicon/react | 拖放上传 + 环形进度 |
 | [Chip](registry/chip/README.md) | `@hyjkblj/chip` | 无 | 三档 × 十色的彩色标签 |
 | [CloseButton](registry/close-button/README.md) | `@hyjkblj/close-button` | 无 | 圆形 ✕，笔画不缩放 |
+| [EyeTracker](registry/eye-tracker/README.md) | `@hyjkblj/eye-tracker` | 无 | 盯着光标的眼球 |
 
 完整索引（效果图 + 源码链接 + 本地演示方式）：**[docs/COMPONENTS.md](docs/COMPONENTS.md)**
 

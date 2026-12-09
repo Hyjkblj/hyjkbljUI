@@ -40,6 +40,7 @@
 | 29 | FileUpload 文件上传 | `@hyjkblj/file-upload` | React | @remixicon/react | experimental | [文档](../registry/file-upload/README.md) |
 | 30 | Chip 标签 | `@hyjkblj/chip` | React | 无 | experimental | [文档](../registry/chip/README.md) |
 | 31 | CloseButton 关闭按钮 | `@hyjkblj/close-button` | React | 无 | experimental | [文档](../registry/close-button/README.md) |
+| 32 | EyeTracker 眼球追踪 | `@hyjkblj/eye-tracker` | React | 无 | experimental | [文档](../registry/eye-tracker/README.md) |
 
 **状态说明**：`experimental` → 能用，API 可能变；`stable` → 推荐使用；`deprecated` → 准备移除。
 
@@ -631,6 +632,25 @@ Three.js 立方体阵列：等距或透视两版，鼠标激起波纹，静置�
 | 源码 | [close-button.tsx](../registry/close-button/close-button.tsx) |
 | 效果图 | [docs/images/close-button.png](images/close-button.png) |
 | 本地演示 | `pnpm dev` 后打开 `#/close-button`；截图用 `?only=close-button` |
+
+---
+
+## 32 · EyeTracker 眼球追踪
+
+[![EyeTracker 效果图](images/eye-tracker-light.png)](../registry/eye-tracker/README.md)
+
+眼睛是球面上的点，跟着光标转；点它会说话。零依赖，来自 Bencho（MIT）。
+
+| 项 | 值 |
+| --- | --- |
+| 包名 | `@hyjkblj/eye-tracker` |
+| 框架 / 状态 | React · experimental |
+| 依赖 | 无 |
+| 安装 | `pnpm add @hyjkblj/eye-tracker` |
+| 文档 | [registry/eye-tracker/README.md](../registry/eye-tracker/README.md) |
+| 源码 | [eye-tracker.tsx](../registry/eye-tracker/eye-tracker.tsx) |
+| 效果图 | [docs/images/eye-tracker-light.png](images/eye-tracker-light.png) · [暗色](images/eye-tracker-dark.png) |
+| 本地演示 | `pnpm dev` 后打开 `#/eye-tracker`；截图用 `?only=eye-tracker` |
 
 ---
 

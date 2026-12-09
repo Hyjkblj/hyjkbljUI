@@ -475,6 +475,19 @@
           "type": "registry:ui"
         }
       ]
+    },
+    {
+      "name": "eye-tracker",
+      "type": "registry:ui",
+      "title": "EyeTracker",
+      "description": "会盯着光标的眼球：眼睛是球面上的点，转动带透视缩短与眨眼，戳它会回话。零依赖，只需 React。",
+      "dependencies": [],
+      "files": [
+        {
+          "path": "registry/eye-tracker/eye-tracker.tsx",
+          "type": "registry:ui"
+        }
+      ]
     }
   ]
 }
