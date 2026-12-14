@@ -41,6 +41,7 @@
 | 30 | Chip 标签 | `@hyjkblj/chip` | React | 无 | experimental | [文档](../registry/chip/README.md) |
 | 31 | CloseButton 关闭按钮 | `@hyjkblj/close-button` | React | 无 | experimental | [文档](../registry/close-button/README.md) |
 | 32 | EyeTracker 眼球追踪 | `@hyjkblj/eye-tracker` | React | 无 | experimental | [文档](../registry/eye-tracker/README.md) |
+| 33 | LiquidCallCta 液态预约按钮 | `@hyjkblj/liquid-call-cta` | React + 5 个框架入口 | 无 | experimental | [文档](../registry/liquid-call-cta/README.md) |
 
 **状态说明**：`experimental` → 能用，API 可能变；`stable` → 推荐使用；`deprecated` → 准备移除。
 
@@ -651,6 +652,25 @@ Three.js 立方体阵列：等距或透视两版，鼠标激起波纹，静置�
 | 源码 | [eye-tracker.tsx](../registry/eye-tracker/eye-tracker.tsx) |
 | 效果图 | [docs/images/eye-tracker-light.png](images/eye-tracker-light.png) · [暗色](images/eye-tracker-dark.png) |
 | 本地演示 | `pnpm dev` 后打开 `#/eye-tracker`；截图用 `?only=eye-tracker` |
+
+---
+
+## 33 · LiquidCallCta 液态预约按钮
+
+[![LiquidCallCta 液态颈](images/liquid-call-cta-neck.png)](../registry/liquid-call-cta/README.md)
+
+胶囊受指针吸引形成连续液态颈，拉远断开成独立液滴；悬停浮现虹彩网状渐变与彩色外晕。WebGL SDF，零依赖，六框架入口。
+
+| 项 | 值 |
+| --- | --- |
+| 包名 | `@hyjkblj/liquid-call-cta` |
+| 框架 / 状态 | React（+ Vue / Svelte / Solid / Preact / Vanilla）· experimental |
+| 依赖 | 无 |
+| 安装 | `pnpm add @hyjkblj/liquid-call-cta` |
+| 文档 | [registry/liquid-call-cta/README.md](../registry/liquid-call-cta/README.md) |
+| 源码 | [LiquidCallCtaEngine.js](../registry/liquid-call-cta/LiquidCallCtaEngine.js) |
+| 效果图 | [收起](images/liquid-call-cta-idle.png) · [液颈](images/liquid-call-cta-neck.png) · [液滴](images/liquid-call-cta-drop.png) |
+| 本地演示 | `pnpm dev` 后打开 `#/liquid-call-cta`；截图用 `?only=liquid-call-cta` |
 
 ---
 

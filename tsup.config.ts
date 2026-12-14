@@ -57,6 +57,9 @@ export default defineConfig([
   pkg("chip", []),
   pkg("close-button", []),
   pkg("eye-tracker", []),
+  pkg("liquid-call-cta", [], {
+    "liquid-call-cta": "registry/liquid-call-cta/LiquidCallCta.tsx",
+  }),
   pkg("multi-select", ["motion", "motion/react", "lucide-react"], {
     "multi-select": "registry/multi-select/multi-select/index.tsx",
   }),

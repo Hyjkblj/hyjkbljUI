@@ -488,6 +488,19 @@
           "type": "registry:ui"
         }
       ]
+    },
+    {
+      "name": "liquid-call-cta",
+      "type": "registry:ui",
+      "title": "LiquidCallCta",
+      "description": "液态预约按钮：胶囊受指针吸引形成连续液颈，拉远断开独立液滴；悬停出虹彩网状渐变与彩色外晕。WebGL SDF，零依赖。",
+      "dependencies": [],
+      "files": [
+        {
+          "path": "registry/liquid-call-cta/LiquidCallCta.tsx",
+          "type": "registry:ui"
+        }
+      ]
     }
   ]
 }

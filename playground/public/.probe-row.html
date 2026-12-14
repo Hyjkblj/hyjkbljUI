@@ -1,0 +1,16 @@
+<!doctype html><meta charset="utf-8"><style>html,body{margin:0}body{background:#fff}
+.wrap{display:flex;flex-direction:column;align-items:center;padding:24px}
+.host{position:relative;height:540px;width:100%;max-width:720px;border:1px solid #ddd}
+.scene{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;overflow:hidden}
+.row{position:absolute;left:50%;top:50%;display:flex;align-items:center;gap:47px;width:579px;height:99px;transform-origin:50% 50%}
+.main{position:relative;width:287px;height:99px;flex:0 0 287px;background:transparent}
+.cv{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);pointer-events:none;display:block;background:rgba(42,40,41,.9)}
+.r{width:99px;height:99px;flex:0 0 99px;border-radius:50%;background:#fff;border:1.75px solid #e5e5e5}
+</style><div class=wrap><div class=host><div class=scene><div class=row><div class=main><canvas class=cv width=607 height=419></canvas></div><div class=r></div><div class=r></div></div></div></div></div>
+<script>
+var cv=document.querySelector(".cv"), row=document.querySelector(".row"), host=document.querySelector(".host");
+cv.style.setProperty("width","607px","important"); cv.style.setProperty("height","419px","important");
+var s=Math.max(0,Math.min(1,(host.clientWidth-64)/579,(host.clientHeight-64)/219));
+row.style.transform="translate(-50%,-50%) scale("+s+")";
+document.title=JSON.stringify({host:host.clientWidth,h:host.clientHeight,s:s,row:getComputedStyle(row).width});
+</script>

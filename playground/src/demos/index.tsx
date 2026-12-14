@@ -31,6 +31,7 @@ import { FileUploadDemo } from "./file-upload";
 import { ChipDemo } from "./chip";
 import { CloseButtonDemo } from "./close-button";
 import { EyeTrackerDemo } from "./eye-tracker";
+import { LiquidCallCtaDemo } from "./liquid-call-cta";
 
 import macbookScrollSource from "@registry/macbook-scroll/macbook-scroll.tsx?raw";
 import canvasTextSource from "@registry/canvas-text/canvas-text.tsx?raw";
@@ -64,6 +65,7 @@ import fileUploadSource from "@registry/file-upload/file-upload.tsx?raw";
 import chipSource from "@registry/chip/chip.tsx?raw";
 import closeButtonSource from "@registry/close-button/close-button.tsx?raw";
 import eyeTrackerSource from "@registry/eye-tracker/eye-tracker.tsx?raw";
+import liquidCallCtaSource from "@registry/liquid-call-cta/LiquidCallCta.tsx?raw";
 
 export type DemoMeta = {
   /** 路由 key，同时也是 registry 目录名 */
@@ -795,6 +797,21 @@ const [state, setState] = useState<ButtonState>("idle");
 <EyeTracker size={96} shape="Hexagon" idle />;`,
     source: eyeTrackerSource,
     Render: EyeTrackerDemo,
+  },
+  {
+    id: "liquid-call-cta",
+    index: "33",
+    name: "liquid-call-cta",
+    title: "液态预约按钮",
+    summary: "胶囊受指针吸引形成连续液颈，拉远断开独立液滴；悬停出虹彩网状渐变与彩色外晕。",
+    stack: "React · WebGL",
+    deps: [],
+    install: `pnpm add @hyjkblj/liquid-call-cta`,
+    usage: `import { LiquidCallCta } from "@hyjkblj/liquid-call-cta";
+
+<LiquidCallCta label="Book a call" onAction={(a) => console.log(a)} />`,
+    source: liquidCallCtaSource,
+    Render: LiquidCallCtaDemo,
   },
 ];
 
