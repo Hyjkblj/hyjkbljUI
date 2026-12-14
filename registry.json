@@ -501,6 +501,19 @@
           "type": "registry:ui"
         }
       ]
+    },
+    {
+      "name": "bot-avatars",
+      "type": "registry:ui",
+      "title": "BotAvatars",
+      "description": "十八个 Canvas 2D 智能体头像：张望 / 工作 / 睡眠，六造型 × 三材质。零依赖。",
+      "dependencies": [],
+      "files": [
+        {
+          "path": "registry/bot-avatars/BotAvatars.tsx",
+          "type": "registry:ui"
+        }
+      ]
     }
   ]
 }

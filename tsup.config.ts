@@ -57,6 +57,9 @@ export default defineConfig([
   pkg("chip", []),
   pkg("close-button", []),
   pkg("eye-tracker", []),
+  pkg("bot-avatars", [], {
+    "bot-avatars": "registry/bot-avatars/BotAvatars.tsx",
+  }),
   pkg("liquid-call-cta", [], {
     "liquid-call-cta": "registry/liquid-call-cta/LiquidCallCta.tsx",
   }),

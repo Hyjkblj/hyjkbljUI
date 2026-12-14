@@ -42,6 +42,7 @@
 | 31 | CloseButton 关闭按钮 | `@hyjkblj/close-button` | React | 无 | experimental | [文档](../registry/close-button/README.md) |
 | 32 | EyeTracker 眼球追踪 | `@hyjkblj/eye-tracker` | React | 无 | experimental | [文档](../registry/eye-tracker/README.md) |
 | 33 | LiquidCallCta 液态预约按钮 | `@hyjkblj/liquid-call-cta` | React + 5 个框架入口 | 无 | experimental | [文档](../registry/liquid-call-cta/README.md) |
+| 34 | BotAvatars 智能体表情头像 | `@hyjkblj/bot-avatars` | React + 5 个框架入口 | 无 | experimental | [文档](../registry/bot-avatars/README.md) |
 
 **状态说明**：`experimental` → 能用，API 可能变；`stable` → 推荐使用；`deprecated` → 准备移除。
 
@@ -671,6 +672,25 @@ Three.js 立方体阵列：等距或透视两版，鼠标激起波纹，静置�
 | 源码 | [LiquidCallCtaEngine.js](../registry/liquid-call-cta/LiquidCallCtaEngine.js) |
 | 效果图 | [收起](images/liquid-call-cta-idle.png) · [液颈](images/liquid-call-cta-neck.png) · [液滴](images/liquid-call-cta-drop.png) |
 | 本地演示 | `pnpm dev` 后打开 `#/liquid-call-cta`；截图用 `?only=liquid-call-cta` |
+
+---
+
+## 34 · BotAvatars 智能体表情头像
+
+[![BotAvatars 效果图](images/bot-avatars.png)](../registry/bot-avatars/README.md)
+
+十八个 Canvas 2D 头像：张望 / 工作 / 睡眠三种状态，六造型 × 三材质。零依赖，六框架入口。
+
+| 项 | 值 |
+| --- | --- |
+| 包名 | `@hyjkblj/bot-avatars` |
+| 框架 / 状态 | React（+ Vue / Svelte / Solid / Preact / Vanilla）· experimental |
+| 依赖 | 无 |
+| 安装 | `pnpm add @hyjkblj/bot-avatars` |
+| 文档 | [registry/bot-avatars/README.md](../registry/bot-avatars/README.md) |
+| 源码 | [BotAvatarsEngine.js](../registry/bot-avatars/BotAvatarsEngine.js) |
+| 效果图 | [张望](images/bot-avatars.png) · [睡眠](images/bot-avatars-sleep.png) · [陶土](images/bot-avatars-clay.png) |
+| 本地演示 | `pnpm dev` 后打开 `#/bot-avatars`；截图用 `?only=bot-avatars` |
 
 ---
 

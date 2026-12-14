@@ -32,6 +32,7 @@ import { ChipDemo } from "./chip";
 import { CloseButtonDemo } from "./close-button";
 import { EyeTrackerDemo } from "./eye-tracker";
 import { LiquidCallCtaDemo } from "./liquid-call-cta";
+import { BotAvatarsDemo } from "./bot-avatars";
 
 import macbookScrollSource from "@registry/macbook-scroll/macbook-scroll.tsx?raw";
 import canvasTextSource from "@registry/canvas-text/canvas-text.tsx?raw";
@@ -66,6 +67,7 @@ import chipSource from "@registry/chip/chip.tsx?raw";
 import closeButtonSource from "@registry/close-button/close-button.tsx?raw";
 import eyeTrackerSource from "@registry/eye-tracker/eye-tracker.tsx?raw";
 import liquidCallCtaSource from "@registry/liquid-call-cta/LiquidCallCta.tsx?raw";
+import botAvatarsSource from "@registry/bot-avatars/BotAvatars.tsx?raw";
 
 export type DemoMeta = {
   /** 路由 key，同时也是 registry 目录名 */
@@ -812,6 +814,21 @@ const [state, setState] = useState<ButtonState>("idle");
 <LiquidCallCta label="Book a call" onAction={(a) => console.log(a)} />`,
     source: liquidCallCtaSource,
     Render: LiquidCallCtaDemo,
+  },
+  {
+    id: "bot-avatars",
+    index: "34",
+    name: "bot-avatars",
+    title: "智能体表情头像",
+    summary: "十八个 Canvas 2D 头像：张望 / 工作 / 睡眠，六造型 × 三材质。",
+    stack: "React · Canvas 2D",
+    deps: [],
+    install: `pnpm add @hyjkblj/bot-avatars`,
+    usage: `import { BotAvatars } from "@hyjkblj/bot-avatars";
+
+<BotAvatars />`,
+    source: botAvatarsSource,
+    Render: BotAvatarsDemo,
   },
 ];
 
