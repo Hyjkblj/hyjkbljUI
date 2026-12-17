@@ -74,6 +74,7 @@
 | [LiquidCallCta](registry/liquid-call-cta/README.md) | `@hyjkblj/liquid-call-cta` | 无 | 液态颈预约按钮（六框架） |
 | [BotAvatars](registry/bot-avatars/README.md) | `@hyjkblj/bot-avatars` | 无 | 十八个会张望的智能体头像 |
 | [ParticleScroll](registry/particle-scroll/README.md) | `@hyjkblj/particle-scroll` | 无 | 滚动时内容碎成沙粒再聚回 |
+| [AsciiSharks](registry/ascii-sharks/README.md) | `@hyjkblj/ascii-sharks` | 无 | 字符海洋里的八种鲨鱼与鱼群 |
 
 完整索引（效果图 + 源码链接 + 本地演示方式）：**[docs/COMPONENTS.md](docs/COMPONENTS.md)**
 

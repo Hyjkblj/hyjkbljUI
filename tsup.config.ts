@@ -77,6 +77,9 @@ export default defineConfig([
   }),
   pkg("fan-fan", []),
   pkg("particle-scroll", []),
+  pkg("ascii-sharks", [], {
+    "ascii-sharks": "registry/ascii-sharks/AsciiSharks.tsx",
+  }),
   pkg("select", ["motion", "motion/react", "lucide-react"], {
     "select-morph": "registry/select/select-morph.tsx",
   }),

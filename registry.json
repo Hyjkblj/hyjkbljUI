@@ -552,6 +552,19 @@
           "type": "registry:ui"
         }
       ]
+    },
+    {
+      "name": "ascii-sharks",
+      "type": "registry:ui",
+      "title": "AsciiSharks",
+      "description": "字符鲨鱼与鱼群：8 种鲨鱼在 Canvas 2D 字符网格里俯冲游动、追逐成群小鱼，中间有雾和本地输入框。零依赖。",
+      "dependencies": [],
+      "files": [
+        {
+          "path": "registry/ascii-sharks/AsciiSharks.tsx",
+          "type": "registry:ui"
+        }
+      ]
     }
   ]
 }

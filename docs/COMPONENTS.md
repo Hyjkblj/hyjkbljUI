@@ -44,6 +44,7 @@
 | 33 | LiquidCallCta 液态预约按钮 | `@hyjkblj/liquid-call-cta` | React + 5 个框架入口 | 无 | experimental | [文档](../registry/liquid-call-cta/README.md) |
 | 34 | BotAvatars 智能体表情头像 | `@hyjkblj/bot-avatars` | React + 5 个框架入口 | 无 | experimental | [文档](../registry/bot-avatars/README.md) |
 | 35 | ParticleScroll 滚动粒子重组 | `@hyjkblj/particle-scroll` | React | 无 | experimental | [文档](../registry/particle-scroll/README.md) |
+| 36 | AsciiSharks 字符鲨鱼与鱼群 | `@hyjkblj/ascii-sharks` | React + 5 个框架入口 | 无 | experimental | [文档](../registry/ascii-sharks/README.md) |
 | 35 | FanFan 伞状触须扇形 | `@hyjkblj/fan-fan` | React | 无 | experimental | [文档](../registry/fan-fan/README.md) |
 
 **状态说明**：`experimental` → 能用，API 可能变；`stable` → 推荐使用；`deprecated` → 准备移除。
@@ -732,6 +733,25 @@ Three.js 立方体阵列：等距或透视两版，鼠标激起波纹，静置�
 | 源码 | [particle-scroll.tsx](../registry/particle-scroll/particle-scroll.tsx)（981 行，原样收录） |
 | 效果图 | [沙粒消散](images/particle-scroll.png) · [凝结完成](images/particle-scroll-settled.png) |
 | 本地演示 | `pnpm dev` 后打开 `#/particle-scroll`；截图用 `?only=particle-scroll` |
+
+---
+
+## 36 · AsciiSharks 字符鲨鱼与鱼群
+
+[![AsciiSharks](images/ascii-sharks.png)](../registry/ascii-sharks/README.md)
+
+八种鲨鱼在字符网格里俯视游动、摆尾追鱼；五种小鱼成群聚集与逃散。中间有雾和输入框。零依赖，六框架入口。
+
+| 项 | 值 |
+| --- | --- |
+| 包名 | `@hyjkblj/ascii-sharks` |
+| 框架 / 状态 | React（+ Vue / Svelte / Solid / Preact / Vanilla）· experimental |
+| 依赖 | 无 |
+| 安装 | `pnpm add @hyjkblj/ascii-sharks` |
+| 文档 | [registry/ascii-sharks/README.md](../registry/ascii-sharks/README.md) |
+| 源码 | [AsciiSharksEngine.js](../registry/ascii-sharks/AsciiSharksEngine.js)（1483 行） |
+| 效果图 | [字符海洋](images/ascii-sharks.png) |
+| 本地演示 | `pnpm dev` 后打开 `#/ascii-sharks`；截图用 `?only=ascii-sharks` |
 
 ---
 

@@ -34,6 +34,7 @@ import { EyeTrackerDemo } from "./eye-tracker";
 import { LiquidCallCtaDemo } from "./liquid-call-cta";
 import { BotAvatarsDemo } from "./bot-avatars";
 import { ParticleScrollDemo } from "./particle-scroll";
+import { AsciiSharksDemo } from "./ascii-sharks";
 import { FanFanDemo } from "./fan-fan";
 
 import macbookScrollSource from "@registry/macbook-scroll/macbook-scroll.tsx?raw";
@@ -71,6 +72,7 @@ import eyeTrackerSource from "@registry/eye-tracker/eye-tracker.tsx?raw";
 import liquidCallCtaSource from "@registry/liquid-call-cta/LiquidCallCta.tsx?raw";
 import botAvatarsSource from "@registry/bot-avatars/BotAvatars.tsx?raw";
 import particleScrollSource from "@registry/particle-scroll/particle-scroll.tsx?raw";
+import asciiSharksSource from "@registry/ascii-sharks/AsciiSharks.tsx?raw";
 import fanFanSource from "@registry/fan-fan/fan-fan.tsx?raw";
 
 export type DemoMeta = {
@@ -879,6 +881,21 @@ const items: FanItem[] = [
 </ParticleScroll>`,
     source: particleScrollSource,
     Render: ParticleScrollDemo,
+  },
+  {
+    id: "ascii-sharks",
+    index: "36",
+    name: "ascii-sharks",
+    title: "字符鲨鱼与鱼群",
+    summary: "八种鲨鱼在 Canvas 字符网格里摆尾游动，追逐会聚集与逃散的小鱼。中间有雾和输入框。",
+    stack: "React · Canvas 2D",
+    deps: [],
+    install: `pnpm add @hyjkblj/ascii-sharks`,
+    usage: `import { AsciiSharks } from "@hyjkblj/ascii-sharks";
+
+<AsciiSharks height={880} />`,
+    source: asciiSharksSource,
+    Render: AsciiSharksDemo,
   },
 ];
 
