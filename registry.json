@@ -565,6 +565,178 @@
           "type": "registry:ui"
         }
       ]
+    },
+    {
+      "name": "deadwax-vinyl-shelf",
+      "type": "registry:ui",
+      "title": "DeadwaxVinylShelf",
+      "description": "黑胶唱片货架：抽出唱片、封套翻转、唱片盘滑出，可切换横向堆叠，背景随专辑主色过渡。React + GSAP，Shadow DOM 隔离。",
+      "dependencies": [
+        "gsap"
+      ],
+      "files": [
+        {
+          "path": "registry/deadwax-vinyl-shelf/deadwax-vinyl-shelf.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "hanging-art-gallery",
+      "type": "registry:ui",
+      "title": "HangingArtGallery",
+      "description": "3D 悬挂艺术展厅：五幅名画吊在横杆上，按钮 / 方向键切换，镜头飞向选中作品。依赖别名包 hanging-gallery-three（three@0.128.0），Shadow DOM 隔离。",
+      "dependencies": [
+        "hanging-gallery-three"
+      ],
+      "files": [
+        {
+          "path": "registry/hanging-art-gallery/HangingArtGallery.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/hanging-art-gallery/HangingArtGalleryEngine.js",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/hanging-art-gallery/HangingArtGalleryEngine.d.ts",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/hanging-art-gallery/motion-runtime.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "album-cover-tunnel",
+      "type": "registry:ui",
+      "title": "AlbumCoverTunnel",
+      "description": "3D 唱片封套隧道：滚轮 / 上下拖动穿行，悬停吸起，点击飞入中央，方向键切换，空格暂停。内置 55 张封面。React + Three.js，Shadow DOM 隔离。",
+      "dependencies": [
+        "three"
+      ],
+      "files": [
+        {
+          "path": "registry/album-cover-tunnel/AlbumCoverTunnel.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/album-cover-tunnel/AlbumCoverTunnelEngine.js",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/album-cover-tunnel/AlbumCoverTunnelEngine.d.ts",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/album-cover-tunnel/motion-runtime.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "gradient-ring-cards",
+      "type": "registry:ui",
+      "title": "GradientRingCards",
+      "description": "渐变环形卡片：五张渐变卡片围成一圈，拖拽旋转、方向键切换、可自动旋转。WebGL 渲染，字体已内嵌。React + Three.js + GSAP，Shadow DOM 隔离。",
+      "dependencies": [
+        "three",
+        "gsap"
+      ],
+      "files": [
+        {
+          "path": "registry/gradient-ring-cards/GradientRingCards.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/gradient-ring-cards/GradientRingCardsEngine.js",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/gradient-ring-cards/GradientRingCardsEngine.d.ts",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/gradient-ring-cards/motion-runtime.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "card-swap",
+      "type": "registry:ui",
+      "title": "CardSwap",
+      "description": "卡片交换：四张卡片叠成一摞，自动或拖拽交换位置。内置 4 张示例图（base64 内嵌），零依赖，Shadow DOM 隔离。",
+      "dependencies": [],
+      "files": [
+        {
+          "path": "registry/card-swap/CardSwap.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/card-swap/CardSwapEngine.js",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/card-swap/CardSwapEngine.d.ts",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/card-swap/motion-runtime.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "thinking-particles",
+      "type": "registry:ui",
+      "title": "ThinkingParticles",
+      "description": "思考粒子：一句问题配上「思考中」过程，Canvas 粒子在放大镜、方块、砖墙、机械臂和礼物之间形变；拖拽或方向键旋转。零依赖，Shadow DOM 隔离。",
+      "dependencies": [],
+      "files": [
+        {
+          "path": "registry/thinking-particles/ThinkingParticles.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/thinking-particles/ThinkingParticlesEngine.js",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/thinking-particles/ThinkingParticlesEngine.d.ts",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/thinking-particles/motion-runtime.ts",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "crumpled-paper",
+      "type": "registry:ui",
+      "title": "CrumpledPaper",
+      "description": "揉皱的纸：三团纸球（手写信、山景照片、印刷信）用 Canvas 渲染，点击任一纸团展开成平整的纸面。零依赖，Shadow DOM 隔离。",
+      "dependencies": [],
+      "files": [
+        {
+          "path": "registry/crumpled-paper/CrumpledPaper.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/crumpled-paper/CrumpledPaperEngine.js",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/crumpled-paper/CrumpledPaperEngine.d.ts",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/crumpled-paper/motion-runtime.ts",
+          "type": "registry:ui"
+        }
+      ]
     }
   ]
 }

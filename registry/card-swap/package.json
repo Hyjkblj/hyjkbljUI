@@ -1,0 +1,36 @@
+{
+  "name": "@hyjkblj/card-swap",
+  "version": "0.1.0",
+  "description": "卡片交换：四张卡片叠成一摞，自动或拖拽交换位置。内置 4 张示例图（base64 内嵌），零依赖，Shadow DOM 隔离。",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "files": [
+    "dist",
+    "CardSwap.tsx",
+    "CardSwapEngine.js",
+    "CardSwapEngine.d.ts",
+    "motion-runtime.ts",
+    "README.md"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/card-swap.d.ts",
+      "import": "./dist/card-swap.js",
+      "default": "./dist/card-swap.js"
+    },
+    "./source": "./CardSwap.tsx",
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "build": "pnpm -w run build:pkgs",
+    "prepublishOnly": "pnpm -w run build:pkgs"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

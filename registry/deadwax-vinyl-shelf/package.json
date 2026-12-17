@@ -1,0 +1,37 @@
+{
+  "name": "@hyjkblj/deadwax-vinyl-shelf",
+  "version": "0.1.0",
+  "description": "黑胶唱片货架：从货架抽出一张，唱片盘滑出，可切换成横向堆叠，背景随专辑色变化。React + GSAP，Shadow DOM 隔离。",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "main": "./dist/deadwax-vinyl-shelf.js",
+  "module": "./dist/deadwax-vinyl-shelf.js",
+  "types": "./dist/deadwax-vinyl-shelf.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/deadwax-vinyl-shelf.d.ts",
+      "import": "./dist/deadwax-vinyl-shelf.js",
+      "default": "./dist/deadwax-vinyl-shelf.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "build": "pnpm -w run build:pkgs",
+    "prepublishOnly": "pnpm -w run build:pkgs"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18"
+  },
+  "dependencies": {
+    "gsap": "^3.15.1"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

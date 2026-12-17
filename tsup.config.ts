@@ -32,6 +32,24 @@ function pkg(name: string, extraExternal: string[], extraEntries: Record<string,
 export default defineConfig([
   pkg("macbook-scroll", ["motion", "motion/react", "@tabler/icons-react"]),
   pkg("canvas-text", []),
+  pkg("hanging-art-gallery", ["hanging-gallery-three"], {
+    "hanging-art-gallery": "registry/hanging-art-gallery/HangingArtGallery.tsx",
+  }),
+  pkg("gradient-ring-cards", ["three", "gsap"], {
+    "gradient-ring-cards": "registry/gradient-ring-cards/GradientRingCards.tsx",
+  }),
+  pkg("card-swap", [], {
+    "card-swap": "registry/card-swap/CardSwap.tsx",
+  }),
+  pkg("thinking-particles", [], {
+    "thinking-particles": "registry/thinking-particles/ThinkingParticles.tsx",
+  }),
+  pkg("crumpled-paper", [], {
+    "crumpled-paper": "registry/crumpled-paper/CrumpledPaper.tsx",
+  }),
+  pkg("album-cover-tunnel", ["three", "three/*"], {
+    "album-cover-tunnel": "registry/album-cover-tunnel/AlbumCoverTunnel.tsx",
+  }),
   pkg("wobble-card", ["motion", "motion/react"]),
   pkg("typewriter-effect", ["motion", "motion/react"]),
   pkg("floating-dock", ["motion", "motion/react", "@tabler/icons-react"]),
@@ -76,6 +94,7 @@ export default defineConfig([
     "button-magnetic": "registry/button-magnetic/button/magnetic.tsx",
   }),
   pkg("fan-fan", []),
+  pkg("deadwax-vinyl-shelf", ["gsap", "gsap/CustomEase", "react-dom", "react-dom/client"]),
   pkg("particle-scroll", []),
   pkg("ascii-sharks", [], {
     "ascii-sharks": "registry/ascii-sharks/AsciiSharks.tsx",

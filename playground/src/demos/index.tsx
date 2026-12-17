@@ -35,6 +35,13 @@ import { LiquidCallCtaDemo } from "./liquid-call-cta";
 import { BotAvatarsDemo } from "./bot-avatars";
 import { ParticleScrollDemo } from "./particle-scroll";
 import { AsciiSharksDemo } from "./ascii-sharks";
+import { DeadwaxVinylShelfDemo } from "./deadwax-vinyl-shelf";
+import { HangingArtGalleryDemo } from "./hanging-art-gallery";
+import { AlbumCoverTunnelDemo } from "./album-cover-tunnel";
+import { GradientRingCardsDemo } from "./gradient-ring-cards";
+import { CardSwapDemo } from "./card-swap";
+import { ThinkingParticlesDemo } from "./thinking-particles";
+import { CrumpledPaperDemo } from "./crumpled-paper";
 import { FanFanDemo } from "./fan-fan";
 
 import macbookScrollSource from "@registry/macbook-scroll/macbook-scroll.tsx?raw";
@@ -72,6 +79,13 @@ import eyeTrackerSource from "@registry/eye-tracker/eye-tracker.tsx?raw";
 import liquidCallCtaSource from "@registry/liquid-call-cta/LiquidCallCta.tsx?raw";
 import botAvatarsSource from "@registry/bot-avatars/BotAvatars.tsx?raw";
 import particleScrollSource from "@registry/particle-scroll/particle-scroll.tsx?raw";
+import deadwaxSource from "@registry/deadwax-vinyl-shelf/deadwax-vinyl-shelf.tsx?raw";
+import hangingArtSource from "@registry/hanging-art-gallery/HangingArtGallery.tsx?raw";
+import albumCoverTunnelSource from "@registry/album-cover-tunnel/AlbumCoverTunnel.tsx?raw";
+import gradientRingCardsSource from "@registry/gradient-ring-cards/GradientRingCards.tsx?raw";
+import cardSwapSource from "@registry/card-swap/CardSwap.tsx?raw";
+import thinkingParticlesSource from "@registry/thinking-particles/ThinkingParticles.tsx?raw";
+import crumpledPaperSource from "@registry/crumpled-paper/CrumpledPaper.tsx?raw";
 import asciiSharksSource from "@registry/ascii-sharks/AsciiSharks.tsx?raw";
 import fanFanSource from "@registry/fan-fan/fan-fan.tsx?raw";
 
@@ -896,6 +910,120 @@ const items: FanItem[] = [
 <AsciiSharks height={880} />`,
     source: asciiSharksSource,
     Render: AsciiSharksDemo,
+  },
+  {
+    id: "deadwax-vinyl-shelf",
+    index: "38",
+    name: "deadwax-vinyl-shelf",
+    title: "黑胶唱片货架",
+    summary: "从货架抽出一张黑胶，唱片盘滑出并能切换成横向堆叠，背景跟着专辑主色过渡。Shadow DOM 隔离，自带缩放。",
+    stack: "React · GSAP",
+    deps: ["gsap"],
+    install: `pnpm add @hyjkblj/deadwax-vinyl-shelf gsap`,
+    usage: `import { DeadwaxVinylShelf } from "@hyjkblj/deadwax-vinyl-shelf";
+
+<DeadwaxVinylShelf options={{ height: 720, brand: "DEADWAX" }} />`,
+    source: deadwaxSource,
+    Render: DeadwaxVinylShelfDemo,
+  },
+  {
+    id: "hanging-art-gallery",
+    index: "39",
+    name: "hanging-art-gallery",
+    title: "3D 悬挂艺术展厅",
+    summary: "五幅名画吊在横杆上，按钮 / 方向键切换，镜头飞向选中的作品。WebGL 实时渲染，Shadow DOM 隔离。",
+    stack: "React · Three.js",
+    deps: ["hanging-gallery-three"],
+    install: `pnpm add @hyjkblj/hanging-art-gallery hanging-gallery-three@npm:three@0.128.0`,
+    usage: `import { HangingArtGallery } from "@hyjkblj/hanging-art-gallery";
+
+<HangingArtGallery options={{ height: 640, active: 2 }} />`,
+    source: hangingArtSource,
+    Render: HangingArtGalleryDemo,
+  },
+  {
+    id: "album-cover-tunnel",
+    index: "40",
+    name: "album-cover-tunnel",
+    title: "3D 唱片封套隧道",
+    summary: "封套一层层排满隧道，滚轮或上下拖动向前穿行；悬停吸起、点击飞入中央，方向键切换、空格暂停。紫蓝色体积光背景 + Bloom，Shadow DOM 隔离。",
+    stack: "React · Three.js",
+    deps: ["three"],
+    install: `pnpm add @hyjkblj/album-cover-tunnel three`,
+    usage: `import { AlbumCoverTunnel } from "@hyjkblj/album-cover-tunnel";
+
+<AlbumCoverTunnel
+  options={{
+    height: 675,
+    images: ["/covers/1.jpg", "/covers/2.jpg"],
+    theme: "dark",
+    onSelect: (index) => console.log(index),
+  }}
+/>`,
+    source: albumCoverTunnelSource,
+    Render: AlbumCoverTunnelDemo,
+  },
+  {
+    id: "gradient-ring-cards",
+    index: "41",
+    name: "gradient-ring-cards",
+    title: "渐变环形卡片",
+    summary: "五张渐变卡片围成一圈，正面朝向镜头；拖拽旋转、方向键切换，选中卡片转到最前面。WebGL 渲染，字体已内嵌，Shadow DOM 隔离。",
+    stack: "React · Three.js · GSAP",
+    deps: ["three", "gsap"],
+    install: `pnpm add @hyjkblj/gradient-ring-cards three gsap`,
+    usage: `import { GradientRingCards } from "@hyjkblj/gradient-ring-cards";
+
+<GradientRingCards
+  options={{ height: 720, autoRotate: true, speed: 1, distortion: 1, onSelect: (id) => console.log(id) }}
+/>`,
+    source: gradientRingCardsSource,
+    Render: GradientRingCardsDemo,
+  },
+  {
+    id: "card-swap",
+    index: "42",
+    name: "card-swap",
+    title: "卡片交换",
+    summary: "四张卡片叠成一摞，自动或拖拽交换位置；新卡片从底部滑入并顶掉最上面的一张。零依赖，Shadow DOM 隔离。",
+    stack: "React · CSS 3D",
+    deps: [],
+    install: `pnpm add @hyjkblj/card-swap`,
+    usage: `import { CardSwap } from "@hyjkblj/card-swap";
+
+<CardSwap options={{ height: 420, auto: true, every: 4 }} />`,
+    source: cardSwapSource,
+    Render: CardSwapDemo,
+  },
+  {
+    id: "thinking-particles",
+    index: "43",
+    name: "thinking-particles",
+    title: "思考粒子",
+    summary: "一句问题配上完整的「思考中」过程：Canvas 粒子依次形变成放大镜、方块、砖墙、机械臂和礼物，右侧逐步列出思考步骤与计时。零依赖，Shadow DOM 隔离。",
+    stack: "React · Canvas 2D",
+    deps: [],
+    install: `pnpm add @hyjkblj/thinking-particles`,
+    usage: `import { ThinkingParticles } from "@hyjkblj/thinking-particles";
+
+<ThinkingParticles options={{ height: 810 }} />`,
+    source: thinkingParticlesSource,
+    Render: ThinkingParticlesDemo,
+  },
+  {
+    id: "crumpled-paper",
+    index: "44",
+    name: "crumpled-paper",
+    title: "揉皱的纸",
+    summary: "三团揉皱的纸（手写信、山景照片、印刷信）用 Canvas 渲染，悬停或点击任一纸团，展开成平整的纸面。零依赖，Shadow DOM 隔离。",
+    stack: "React · Canvas 2D",
+    deps: [],
+    install: `pnpm add @hyjkblj/crumpled-paper`,
+    usage: `import { CrumpledPaper } from "@hyjkblj/crumpled-paper";
+
+<CrumpledPaper options={{ height: 800 }} />`,
+    source: crumpledPaperSource,
+    Render: CrumpledPaperDemo,
   },
 ];
 

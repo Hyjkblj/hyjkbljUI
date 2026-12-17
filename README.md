@@ -75,6 +75,12 @@
 | [BotAvatars](registry/bot-avatars/README.md) | `@hyjkblj/bot-avatars` | 无 | 十八个会张望的智能体头像 |
 | [ParticleScroll](registry/particle-scroll/README.md) | `@hyjkblj/particle-scroll` | 无 | 滚动时内容碎成沙粒再聚回 |
 | [AsciiSharks](registry/ascii-sharks/README.md) | `@hyjkblj/ascii-sharks` | 无 | 字符海洋里的八种鲨鱼与鱼群 |
+| [AlbumCoverTunnel](registry/album-cover-tunnel/README.md) | `@hyjkblj/album-cover-tunnel` | three | 无限纵深的 3D 唱片封套隧道 |
+| [HangingArtGallery](registry/hanging-art-gallery/README.md) | `@hyjkblj/hanging-art-gallery` | hanging-gallery-three | 五幅名画吊在横杆上的 3D 展厅 |
+| [GradientRingCards](registry/gradient-ring-cards/README.md) | `@hyjkblj/gradient-ring-cards` | three, gsap | 围成一圈的渐变卡片 |
+| [CardSwap](registry/card-swap/README.md) | `@hyjkblj/card-swap` | 无 | 四张卡片叠放与交换 |
+| [ThinkingParticles](registry/thinking-particles/README.md) | `@hyjkblj/thinking-particles` | 无 | 粒子形变的「思考中」演示 |
+| [CrumpledPaper](registry/crumpled-paper/README.md) | `@hyjkblj/crumpled-paper` | 无 | 点击展开的揉皱纸团 |
 
 完整索引（效果图 + 源码链接 + 本地演示方式）：**[docs/COMPONENTS.md](docs/COMPONENTS.md)**
 

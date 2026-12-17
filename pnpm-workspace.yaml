@@ -3,6 +3,10 @@ packages:
   - "registry/*"
   - "playground"
 
+# hanging-art-gallery 的引擎 import 了 npm 别名 hanging-gallery-three（three@0.128.0）。
+# 关掉 peer 自动安装，避免 pnpm 把别名当普通包去 registry 找。
+autoInstallPeers: false
+
 allowBuilds:
   esbuild: set this to true or false
 

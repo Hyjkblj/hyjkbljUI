@@ -43,9 +43,16 @@
 | 32 | EyeTracker 眼球追踪 | `@hyjkblj/eye-tracker` | React | 无 | experimental | [文档](../registry/eye-tracker/README.md) |
 | 33 | LiquidCallCta 液态预约按钮 | `@hyjkblj/liquid-call-cta` | React + 5 个框架入口 | 无 | experimental | [文档](../registry/liquid-call-cta/README.md) |
 | 34 | BotAvatars 智能体表情头像 | `@hyjkblj/bot-avatars` | React + 5 个框架入口 | 无 | experimental | [文档](../registry/bot-avatars/README.md) |
-| 35 | ParticleScroll 滚动粒子重组 | `@hyjkblj/particle-scroll` | React | 无 | experimental | [文档](../registry/particle-scroll/README.md) |
-| 36 | AsciiSharks 字符鲨鱼与鱼群 | `@hyjkblj/ascii-sharks` | React + 5 个框架入口 | 无 | experimental | [文档](../registry/ascii-sharks/README.md) |
+| 36 | ParticleScroll 滚动粒子重组 | `@hyjkblj/particle-scroll` | React | 无 | experimental | [文档](../registry/particle-scroll/README.md) |
+| 37 | AsciiSharks 字符鲨鱼与鱼群 | `@hyjkblj/ascii-sharks` | React + 5 个框架入口 | 无 | experimental | [文档](../registry/ascii-sharks/README.md) |
 | 35 | FanFan 伞状触须扇形 | `@hyjkblj/fan-fan` | React | 无 | experimental | [文档](../registry/fan-fan/README.md) |
+| 38 | DeadwaxVinylShelf 黑胶唱片货架 | `@hyjkblj/deadwax-vinyl-shelf` | React | gsap | experimental | [文档](../registry/deadwax-vinyl-shelf/README.md) |
+| 39 | HangingArtGallery 3D 悬挂艺术展厅 | `@hyjkblj/hanging-art-gallery` | React | hanging-gallery-three | experimental | [文档](../registry/hanging-art-gallery/README.md) |
+| 40 | AlbumCoverTunnel 3D 唱片封套隧道 | `@hyjkblj/album-cover-tunnel` | React | three | experimental | [文档](../registry/album-cover-tunnel/README.md) |
+| 41 | GradientRingCards 渐变环形卡片 | `@hyjkblj/gradient-ring-cards` | React | three, gsap | experimental | [文档](../registry/gradient-ring-cards/README.md) |
+| 42 | CardSwap 卡片交换 | `@hyjkblj/card-swap` | React | 无 | experimental | [文档](../registry/card-swap/README.md) |
+| 43 | ThinkingParticles 思考粒子 | `@hyjkblj/thinking-particles` | React | 无 | experimental | [文档](../registry/thinking-particles/README.md) |
+| 44 | CrumpledPaper 揉皱的纸 | `@hyjkblj/crumpled-paper` | React | 无 | experimental | [文档](../registry/crumpled-paper/README.md) |
 
 **状态说明**：`experimental` → 能用，API 可能变；`stable` → 推荐使用；`deprecated` → 准备移除。
 
@@ -716,7 +723,7 @@ Three.js 立方体阵列：等距或透视两版，鼠标激起波纹，静置�
 
 ---
 
-## 35 · ParticleScroll 滚动粒子重组
+## 36 · ParticleScroll 滚动粒子重组
 
 [![ParticleScroll](images/particle-scroll.png)](../registry/particle-scroll/README.md)
 
@@ -736,7 +743,7 @@ Three.js 立方体阵列：等距或透视两版，鼠标激起波纹，静置�
 
 ---
 
-## 36 · AsciiSharks 字符鲨鱼与鱼群
+## 37 · AsciiSharks 字符鲨鱼与鱼群
 
 [![AsciiSharks](images/ascii-sharks.png)](../registry/ascii-sharks/README.md)
 
@@ -752,6 +759,139 @@ Three.js 立方体阵列：等距或透视两版，鼠标激起波纹，静置�
 | 源码 | [AsciiSharksEngine.js](../registry/ascii-sharks/AsciiSharksEngine.js)（1483 行） |
 | 效果图 | [字符海洋](images/ascii-sharks.png) |
 | 本地演示 | `pnpm dev` 后打开 `#/ascii-sharks`；截图用 `?only=ascii-sharks` |
+
+---
+
+## 38 · DeadwaxVinylShelf 黑胶唱片货架
+
+[![DeadwaxVinylShelf 效果图](images/deadwax-vinyl-shelf.png)](../registry/deadwax-vinyl-shelf/README.md)
+
+整页级别的唱片店场景：货架上一排唱片脊，点一张就抽出来、封套翻转、唱片盘滑出，背景随专辑主色过渡；可切换成横向堆叠的 Pile 视图。整个场景跑在自己的 Shadow DOM 里，样式零污染。
+
+| 项 | 值 |
+| --- | --- |
+| 包名 | `@hyjkblj/deadwax-vinyl-shelf` |
+| 框架 / 状态 | React · experimental |
+| 依赖 | `gsap`（含 CustomEase） |
+| 安装 | `pnpm add @hyjkblj/deadwax-vinyl-shelf gsap` |
+| 文档 | [registry/deadwax-vinyl-shelf/README.md](../registry/deadwax-vinyl-shelf/README.md) |
+| 源码 | [deadwax-vinyl-shelf.tsx](../registry/deadwax-vinyl-shelf/deadwax-vinyl-shelf.tsx) |
+| 效果图 | [docs/images/deadwax-vinyl-shelf.png](images/deadwax-vinyl-shelf.png) |
+| 本地演示 | `pnpm dev` 后打开 `#/deadwax-vinyl-shelf`；截图用 `?only=deadwax-vinyl-shelf` |
+
+---
+
+## 39 · HangingArtGallery 3D 悬挂艺术展厅
+
+[![HangingArtGallery 效果图](images/hanging-art-gallery.png)](../registry/hanging-art-gallery/README.md)
+
+五幅名画用钢缆吊在横杆上，底部按钮 / 方向键切换，镜头沿横杆飞到选中的作品前。WebGL 实时渲染，整块场景跑在自带 Shadow DOM 里。
+
+| 项 | 值 |
+| --- | --- |
+| 包名 | `@hyjkblj/hanging-art-gallery` |
+| 框架 / 状态 | React · experimental |
+| 依赖 | `hanging-gallery-three`（three@0.128.0 的 npm 别名） |
+| 安装 | `pnpm add @hyjkblj/hanging-art-gallery hanging-gallery-three@npm:three@0.128.0` |
+| 文档 | [registry/hanging-art-gallery/README.md](../registry/hanging-art-gallery/README.md) |
+| 源码 | [HangingArtGallery.tsx](../registry/hanging-art-gallery/HangingArtGallery.tsx) |
+| 效果图 | [docs/images/hanging-art-gallery.png](images/hanging-art-gallery.png) |
+| 本地演示 | `pnpm dev` 后打开 `#/hanging-art-gallery`；截图用 `?only=hanging-art-gallery` |
+
+---
+
+## 40 · AlbumCoverTunnel 3D 唱片封套隧道
+
+[![AlbumCoverTunnel 效果图](images/album-cover-tunnel.png)](../registry/album-cover-tunnel/README.md)
+
+封套一层层排满隧道，滚轮或上下拖动向前穿行；悬停吸起、点击飞入中央，方向键切换、空格暂停。紫蓝色体积光背景 + Bloom，**WebGL2 实时渲染，Shadow DOM 隔离**。
+
+| 项 | 值 |
+| --- | --- |
+| 包名 | `@hyjkblj/album-cover-tunnel` |
+| 框架 / 状态 | React · experimental |
+| 依赖 | `three` |
+| 安装 | `pnpm add @hyjkblj/album-cover-tunnel three` |
+| 文档 | [registry/album-cover-tunnel/README.md](../registry/album-cover-tunnel/README.md) |
+| 源码 | [AlbumCoverTunnel.tsx](../registry/album-cover-tunnel/AlbumCoverTunnel.tsx) |
+| 效果图 | [docs/images/album-cover-tunnel.png](images/album-cover-tunnel.png) |
+| 本地演示 | `pnpm dev` 后打开 `#/album-cover-tunnel`；截图用 `?only=album-cover-tunnel` |
+
+---
+
+## 41 · GradientRingCards 渐变环形卡片
+
+[![GradientRingCards 效果图](images/gradient-ring-cards.png)](../registry/gradient-ring-cards/README.md)
+
+五张渐变卡片围成一圈，正面朝向镜头；拖拽或方向键旋转，选中卡片转到最前面。卡片图形由 Canvas 程序化绘制，字体以 base64 内嵌。**WebGL 实时渲染，Shadow DOM 隔离**。
+
+| 项 | 值 |
+| --- | --- |
+| 包名 | `@hyjkblj/gradient-ring-cards` |
+| 框架 / 状态 | React · experimental |
+| 依赖 | `three`、`gsap` |
+| 安装 | `pnpm add @hyjkblj/gradient-ring-cards three gsap` |
+| 文档 | [registry/gradient-ring-cards/README.md](../registry/gradient-ring-cards/README.md) |
+| 源码 | [GradientRingCards.tsx](../registry/gradient-ring-cards/GradientRingCards.tsx) |
+| 效果图 | [docs/images/gradient-ring-cards.png](images/gradient-ring-cards.png) |
+| 本地演示 | `pnpm dev` 后打开 `#/gradient-ring-cards`；截图用 `?only=gradient-ring-cards` |
+
+---
+
+## 42 · CardSwap 卡片交换
+
+[![CardSwap 效果图](images/card-swap.png)](../registry/card-swap/README.md)
+
+四张卡片叠成一摞，每张都稍微旋转、错位；新卡片从底部滑入并顶掉最上面的一张。可以自动交换，也可以直接拖拽卡片。**零依赖，Shadow DOM 隔离**。
+
+| 项 | 值 |
+| --- | --- |
+| 包名 | `@hyjkblj/card-swap` |
+| 框架 / 状态 | React · experimental |
+| 依赖 | 无 |
+| 安装 | `pnpm add @hyjkblj/card-swap` |
+| 文档 | [registry/card-swap/README.md](../registry/card-swap/README.md) |
+| 源码 | [CardSwap.tsx](../registry/card-swap/CardSwap.tsx) |
+| 效果图 | [docs/images/card-swap.png](images/card-swap.png) |
+| 本地演示 | `pnpm dev` 后打开 `#/card-swap`；截图用 `?only=card-swap` |
+
+---
+
+## 43 · ThinkingParticles 思考粒子
+
+[![ThinkingParticles 效果图](images/thinking-particles.png)](../registry/thinking-particles/README.md)
+
+一句问题配上一段完整的「思考中」过程：Canvas 粒子依次形变成放大镜、方块、砖墙、机械臂和礼物，右侧逐步列出思考步骤与计时。**零依赖，Shadow DOM 隔离**。
+
+| 项 | 值 |
+| --- | --- |
+| 包名 | `@hyjkblj/thinking-particles` |
+| 框架 / 状态 | React · experimental |
+| 依赖 | 无 |
+| 安装 | `pnpm add @hyjkblj/thinking-particles` |
+| 文档 | [registry/thinking-particles/README.md](../registry/thinking-particles/README.md) |
+| 源码 | [ThinkingParticles.tsx](../registry/thinking-particles/ThinkingParticles.tsx) |
+| 效果图 | [docs/images/thinking-particles.png](images/thinking-particles.png) |
+| 本地演示 | `pnpm dev` 后打开 `#/thinking-particles`；截图用 `?only=thinking-particles` |
+
+---
+
+## 44 · CrumpledPaper 揉皱的纸
+
+[![CrumpledPaper 效果图](images/crumpled-paper.png)](../registry/crumpled-paper/README.md)
+
+三团揉皱的纸（手写信、山景照片、印刷信）用 Canvas 渲染，悬停或点击任一纸团，展开成平整的纸面。**零依赖，Shadow DOM 隔离**。
+
+| 项 | 值 |
+| --- | --- |
+| 包名 | `@hyjkblj/crumpled-paper` |
+| 框架 / 状态 | React · experimental |
+| 依赖 | 无 |
+| 安装 | `pnpm add @hyjkblj/crumpled-paper` |
+| 文档 | [registry/crumpled-paper/README.md](../registry/crumpled-paper/README.md) |
+| 源码 | [CrumpledPaper.tsx](../registry/crumpled-paper/CrumpledPaper.tsx) |
+| 效果图 | [docs/images/crumpled-paper.png](images/crumpled-paper.png) |
+| 本地演示 | `pnpm dev` 后打开 `#/crumpled-paper`；截图用 `?only=crumpled-paper` |
 
 ---
 
