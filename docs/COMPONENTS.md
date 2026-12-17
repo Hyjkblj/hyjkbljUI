@@ -43,6 +43,7 @@
 | 32 | EyeTracker 眼球追踪 | `@hyjkblj/eye-tracker` | React | 无 | experimental | [文档](../registry/eye-tracker/README.md) |
 | 33 | LiquidCallCta 液态预约按钮 | `@hyjkblj/liquid-call-cta` | React + 5 个框架入口 | 无 | experimental | [文档](../registry/liquid-call-cta/README.md) |
 | 34 | BotAvatars 智能体表情头像 | `@hyjkblj/bot-avatars` | React + 5 个框架入口 | 无 | experimental | [文档](../registry/bot-avatars/README.md) |
+| 35 | FanFan 伞状触须扇形 | `@hyjkblj/fan-fan` | React | 无 | experimental | [文档](../registry/fan-fan/README.md) |
 
 **状态说明**：`experimental` → 能用，API 可能变；`stable` → 推荐使用；`deprecated` → 准备移除。
 
@@ -691,6 +692,25 @@ Three.js 立方体阵列：等距或透视两版，鼠标激起波纹，静置�
 | 源码 | [BotAvatarsEngine.js](../registry/bot-avatars/BotAvatarsEngine.js) |
 | 效果图 | [张望](images/bot-avatars.png) · [睡眠](images/bot-avatars-sleep.png) · [陶土](images/bot-avatars-clay.png) |
 | 本地演示 | `pnpm dev` 后打开 `#/bot-avatars`；截图用 `?only=bot-avatars` |
+
+---
+
+## 35 · FanFan 伞状触须扇形
+
+[![FanFan 效果图](images/fan-fan.png)](../registry/fan-fan/README.md)
+
+从源点向右长出 N 根贝塞尔触须，每根端点挂一张内容卡片，两个光点沿线往返脉冲。自驱动 rAF 循环，每帧直接写 DOM，不触发 React 重渲染。零运行时依赖，主题走 `--ff-*` CSS 变量。
+
+| 项 | 值 |
+| --- | --- |
+| 包名 | `@hyjkblj/fan-fan` |
+| 框架 / 状态 | React · experimental |
+| 依赖 | 无（只需 `react`；需手动引入包内 `fan-fan.css`） |
+| 安装 | `pnpm add @hyjkblj/fan-fan` |
+| 文档 | [registry/fan-fan/README.md](../registry/fan-fan/README.md) |
+| 源码 | [fan-fan.tsx](../registry/fan-fan/fan-fan.tsx) |
+| 效果图 | [docs/images/fan-fan.png](images/fan-fan.png) |
+| 本地演示 | `pnpm dev` 后打开 `#/fan-fan`；截图用 `?only=fan-fan` |
 
 ---
 

@@ -514,6 +514,31 @@
           "type": "registry:ui"
         }
       ]
+    },
+    {
+      "name": "fan-fan",
+      "type": "registry:ui",
+      "title": "FanFan",
+      "description": "伞状触须扇形：从源点向右长出 N 根贝塞尔触须，端点各挂一张内容卡片，两个光点沿线往返脉冲。仅 React，零运行时依赖，自带 CSS 变量主题。",
+      "dependencies": [],
+      "files": [
+        {
+          "path": "registry/fan-fan/fan-fan.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/fan-fan/fanLayout.ts",
+          "type": "registry:lib"
+        },
+        {
+          "path": "registry/fan-fan/fanParams.ts",
+          "type": "registry:lib"
+        },
+        {
+          "path": "registry/fan-fan/fan-fan.css",
+          "type": "registry:ui"
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,96 @@
+/* FanFan 组件样式：类名一律 .ff-*，供 src/neural/fan/FanFan.jsx 使用。
+   观感逐条照搬 neural.css:83（.fan-thread）与 98-108（.fan-item/.fi-*）、471（窄屏 .fi-title）。
+   本文件不留裸色值：所有颜色都写成 var(--主题变量, 字面缺省)，缺省值等于改造前的样子。
+   数值型令牌（线宽、透明度）由 JS 从 fanParams.js 注入，本文件不重复它们的值。 */
+
+.ff {
+  /* —— 配色令牌 —— */
+  /* 主题变量优先，字面值只做缺省，与 --ff-text / --ff-text-2 同一个写法 */
+  --ff-mutual: var(--gold, #e6cf98);                     /* neural.css:9 --gold；原硬编码 #e6cf98 */
+  --ff-text: var(--text, #ecece9);
+  --ff-text-2: var(--text-2, #a5a6a1);
+  --ff-line: var(--line, rgba(228, 228, 222, .11));
+  --ff-bg: var(--glass-strong, rgba(18, 19, 19, .82));   /* 原硬编码 rgba(18,19,19,.82) */
+
+  /* 条目主色：--kc 由组件按 item.color 写在 .ff-item 上。
+     这里给 --kc 兜底，item.color 缺失时 dot / active 态不至于整块失效（此时不渲染）。 */
+  --ff-acc: var(--kc, var(--ff-mutual));
+  --ff-dot-shadow: 0 0 0 3px color-mix(in srgb, var(--ff-acc) 18%, transparent), 0 0 14px var(--ff-acc); /* 原 .fi-dot 的 box-shadow */
+
+  /* 半透明叠加层与脉动渐变（缺省取自 theme.js:14 的 T.pulse） */
+  --ff-item-hover-bg: rgba(255, 255, 255, .05);
+  --ff-chip-bg: rgba(255, 255, 255, .06);
+  --ff-mutual-chip-bg: color-mix(in srgb, var(--ff-mutual) 14%, transparent);
+  --ff-pulse-out-0: var(--pulse-out-0, #fffaf0);
+  --ff-pulse-out-1: var(--pulse-out-1, #ecd39e);
+  --ff-pulse-in-0: var(--pulse-in-0, #ffffff);
+  --ff-pulse-in-1: var(--pulse-in-1, #e3b3c4);
+
+  /* —— 尺寸 / 动效 —— */
+  --ff-item-h: 30px;
+  --ff-enter-duration: .42s;
+  --ff-enter-ease: cubic-bezier(.22, 1, .36, 1);
+
+  position: relative;
+  overflow: hidden;
+  /* 看板里 .scene > * 会把整块 .ff 变成可命中区域，挡住下面的水母。
+     .ff 自己让开命中测试，只把 pointer-events 还给真正要点的卡片和要滚动的滚动列。 */
+  pointer-events: none;
+}
+
+/* 命中的是具体条目，不是整块扇形 */
+.ff .ff-item { pointer-events: auto; }
+/* 滚动列需要自己接滚轮/拖动，光把卡片放出来不够 */
+.ff.ff-scroll { pointer-events: auto; }
+
+/* 滚动时：.ff 裁剪并自行滚动，.ff-inner 撑到 totalHeight。
+   SVG 与 button 都在 .ff-inner 里，共用同一套滚动坐标。
+   不写 scrollbar-gutter：那条会让不滚动的列也预留 gutter，把卡片整体推到触须 x 的左边。 */
+.ff.ff-scroll { overflow-y: auto; overflow-x: hidden; scrollbar-width: thin; }
+.ff-inner { position: relative; min-height: 100%; }
+
+/* 触须层：铺满 .ff-inner，允许画出边界 */
+.ff-threads { position: absolute; left: 0; top: 0; width: 100%; height: 100%; pointer-events: none; overflow: visible; }
+/* 线宽/透明度来自 fanParams.js 的 THREAD，由组件以 --ff-* 注入；这里只留缺省兜底 */
+.ff-thread { fill: none; stroke: currentColor; stroke-width: var(--ff-thread-width, 1); stroke-linecap: round; transition: stroke-width .3s; }
+.ff-thread.ff-on { stroke-width: var(--ff-thread-width-on, 1.8); }
+
+/* 条目：--ff-y 是 layoutFan 给出的触须端点（真实容器 y），
+   卡片本身再上移 --ff-yoff（由组件按 fanParams CARD.yOffset 注入，缺省 0 时不动）。
+   两段位移都在 transform 里算，Task 4 每帧改 --ff-y 也不会跳。 */
+.ff-item {
+  position: absolute; z-index: 3; left: 0; top: 0;
+  display: flex; align-items: center; gap: 9px;
+  height: var(--ff-item-h); padding: 0; border: 0; background: none;
+  color: var(--ff-text); text-align: left;
+  transform: translate3d(var(--ff-x, 0px), calc(var(--ff-y, 0px) + var(--ff-yoff, 0px)), 0);
+  will-change: transform, opacity;
+  animation: ff-enter var(--ff-enter-duration) var(--ff-enter-ease) both;
+}
+.ff-dot { flex: none; width: 9px; height: 9px; margin-left: -4.5px; border-radius: 50%; background: var(--ff-acc); box-shadow: var(--ff-dot-shadow); }
+.ff-body { display: grid; gap: 2px; padding: 3px 10px; border-radius: 9px; border: 1px solid transparent; transition: background .25s, border-color .25s; }
+.ff-title { max-width: 230px; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font-size: 12.5px; line-height: 1.25; }
+.ff-meta { display: flex; gap: 5px; font-size: 9.5px; color: var(--ff-text-2); line-height: 1.2; }
+.ff-meta > span { padding: 1px 5px; border-radius: 4px; background: var(--ff-chip-bg); white-space: nowrap; }
+.ff-meta em { margin-left: 2px; font-size: 1em; }
+.ff-meta b { color: var(--ff-text); font-weight: 500; }
+.ff-meta .ff-mutual { background: var(--ff-mutual-chip-bg); color: var(--ff-mutual); }
+.ff-item:hover .ff-body { background: var(--ff-item-hover-bg); border-color: var(--ff-line); }
+.ff-item.ff-active .ff-body { background: color-mix(in srgb, var(--ff-acc) 14%, var(--ff-bg)); border-color: color-mix(in srgb, var(--ff-acc) 55%, transparent); box-shadow: 0 0 22px color-mix(in srgb, var(--ff-acc) 20%, transparent); }
+
+/* 入场：只做 opacity（静态外壳阶段没有 JS 动画，位置已是终值） */
+@keyframes ff-enter { from { opacity: 0; } }
+
+/* 脉动光点：初始不在原点（组件已在源点写了 cx/cy），这里只给透明度 */
+.ff-pulse { opacity: 0; }
+
+@media (max-width: 760px) {
+  .ff-title { max-width: calc(100vw - 110px); }
+}
+
+/* 减少动态效果：入场与过渡瞬时完成，脉动直接不渲染 */
+@media (prefers-reduced-motion: reduce) {
+  .ff-item { animation: none !important; }
+  .ff-thread, .ff-body { transition: none !important; }
+  .ff-pulse { display: none !important; }
+}

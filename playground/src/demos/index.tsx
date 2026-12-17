@@ -33,6 +33,7 @@ import { CloseButtonDemo } from "./close-button";
 import { EyeTrackerDemo } from "./eye-tracker";
 import { LiquidCallCtaDemo } from "./liquid-call-cta";
 import { BotAvatarsDemo } from "./bot-avatars";
+import { FanFanDemo } from "./fan-fan";
 
 import macbookScrollSource from "@registry/macbook-scroll/macbook-scroll.tsx?raw";
 import canvasTextSource from "@registry/canvas-text/canvas-text.tsx?raw";
@@ -68,6 +69,7 @@ import closeButtonSource from "@registry/close-button/close-button.tsx?raw";
 import eyeTrackerSource from "@registry/eye-tracker/eye-tracker.tsx?raw";
 import liquidCallCtaSource from "@registry/liquid-call-cta/LiquidCallCta.tsx?raw";
 import botAvatarsSource from "@registry/bot-avatars/BotAvatars.tsx?raw";
+import fanFanSource from "@registry/fan-fan/fan-fan.tsx?raw";
 
 export type DemoMeta = {
   /** 路由 key，同时也是 registry 目录名 */
@@ -829,6 +831,35 @@ const [state, setState] = useState<ButtonState>("idle");
 <BotAvatars />`,
     source: botAvatarsSource,
     Render: BotAvatarsDemo,
+  },
+  {
+    id: "fan-fan",
+    index: "35",
+    name: "fan-fan",
+    title: "伞状触须扇形",
+    summary: "从源点向右长出 N 根贝塞尔触须，端点各挂一张内容卡片，两个光点沿线往返脉冲，条目按 160 + i·90ms 依次长出。",
+    stack: "React · rAF",
+    deps: [],
+    install: `pnpm add @hyjkblj/fan-fan`,
+    usage: `import { FanFan, type FanItem } from "@hyjkblj/fan-fan";
+import "@hyjkblj/fan-fan/fan-fan.css";
+
+const items: FanItem[] = [
+  { id: "p1", title: "第一条作品", meta: [{ label: "阅读", en: "views", value: "1.2k" }] },
+  { id: "p2", title: "第二条作品", color: "#ace0cf" },
+];
+
+// .ff 自身没有高度，必须给 height 或包一层有高度的父元素
+<FanFan
+  items={items}
+  source={{ x: 0, y: 90 }}
+  centerY={300}
+  height={620}
+  selectedId={selectedId}
+  onSelect={(item, index) => setSelectedId(item.id)}
+/>`,
+    source: fanFanSource,
+    Render: FanFanDemo,
   },
 ];
 

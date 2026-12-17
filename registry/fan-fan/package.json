@@ -1,0 +1,51 @@
+{
+  "name": "@hyjkblj/fan-fan",
+  "version": "0.1.0",
+  "description": "伞状触须扇形：从源点长出 N 根贝塞尔触须，端点挂内容卡片，光点沿线脉冲。仅 React，零运行时依赖，自带 CSS 变量主题。",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": [
+    "./fan-fan.css"
+  ],
+  "files": [
+    "dist",
+    "fan-fan.tsx",
+    "fan-fan.css",
+    "fanLayout.ts",
+    "fanParams.ts",
+    "README.md"
+  ],
+  "main": "./dist/fan-fan.js",
+  "module": "./dist/fan-fan.js",
+  "types": "./dist/fan-fan.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/fan-fan.d.ts",
+      "import": "./dist/fan-fan.js",
+      "default": "./dist/fan-fan.js"
+    },
+    "./fan-fan.css": "./fan-fan.css",
+    "./layout": {
+      "types": "./dist/fanLayout.d.ts",
+      "import": "./dist/fanLayout.js",
+      "default": "./dist/fanLayout.js"
+    },
+    "./params": {
+      "types": "./dist/fanParams.d.ts",
+      "import": "./dist/fanParams.js",
+      "default": "./dist/fanParams.js"
+    },
+    "./source": "./fan-fan.tsx",
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "build": "pnpm -w run build:pkgs",
+    "prepublishOnly": "pnpm -w run build:pkgs"
+  },
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
