@@ -7,12 +7,9 @@ packages:
 # 关掉 peer 自动安装，避免 pnpm 把别名当普通包去 registry 找。
 autoInstallPeers: false
 
-allowBuilds:
-  esbuild: set this to true or false
-
 # esbuild 用可选依赖拿平台二进制，不需要安装脚本
-ignoredBuiltDependencies:
-  - esbuild
+allowBuilds:
+  esbuild: false
 
 # 不在每次 pnpm run 前自动跑 install（否则会被上面的 ignored builds 卡住）
 verifyDepsBeforeRun: false
