@@ -76,6 +76,7 @@ export default defineConfig([
     "button-magnetic": "registry/button-magnetic/button/magnetic.tsx",
   }),
   pkg("fan-fan", []),
+  pkg("particle-scroll", []),
   pkg("select", ["motion", "motion/react", "lucide-react"], {
     "select-morph": "registry/select/select-morph.tsx",
   }),

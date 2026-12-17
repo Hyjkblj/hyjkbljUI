@@ -33,6 +33,7 @@ import { CloseButtonDemo } from "./close-button";
 import { EyeTrackerDemo } from "./eye-tracker";
 import { LiquidCallCtaDemo } from "./liquid-call-cta";
 import { BotAvatarsDemo } from "./bot-avatars";
+import { ParticleScrollDemo } from "./particle-scroll";
 import { FanFanDemo } from "./fan-fan";
 
 import macbookScrollSource from "@registry/macbook-scroll/macbook-scroll.tsx?raw";
@@ -69,6 +70,7 @@ import closeButtonSource from "@registry/close-button/close-button.tsx?raw";
 import eyeTrackerSource from "@registry/eye-tracker/eye-tracker.tsx?raw";
 import liquidCallCtaSource from "@registry/liquid-call-cta/LiquidCallCta.tsx?raw";
 import botAvatarsSource from "@registry/bot-avatars/BotAvatars.tsx?raw";
+import particleScrollSource from "@registry/particle-scroll/particle-scroll.tsx?raw";
 import fanFanSource from "@registry/fan-fan/fan-fan.tsx?raw";
 
 export type DemoMeta = {
@@ -860,6 +862,23 @@ const items: FanItem[] = [
 />`,
     source: fanFanSource,
     Render: FanFanDemo,
+  },
+  {
+    id: "particle-scroll",
+    index: "35",
+    name: "particle-scroll",
+    title: "滚动粒子重组",
+    summary: "滚动时内容按行凝结成沙粒、再聚合成字；往回滚又会散开。WebGL2 + HTML-in-Canvas。",
+    stack: "React · WebGL2",
+    deps: [],
+    install: `pnpm add @hyjkblj/particle-scroll`,
+    usage: `import { ParticleScroll } from "@hyjkblj/particle-scroll";
+
+<ParticleScroll className="h-[560px] w-full">
+  <article>...</article>
+</ParticleScroll>`,
+    source: particleScrollSource,
+    Render: ParticleScrollDemo,
   },
 ];
 

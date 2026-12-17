@@ -1,0 +1,37 @@
+{
+  "name": "@hyjkblj/particle-scroll",
+  "version": "0.1.0",
+  "description": "滚动粒子重组：任意 HTML 内容滚动到视口某条线时，按行凝结成沙粒、再聚合成字。WebGL2 + HTML-in-Canvas，不支持时优雅降级。",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "files": [
+    "dist",
+    "particle-scroll.tsx",
+    "README.md"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/particle-scroll.d.ts",
+      "import": "./dist/particle-scroll.js",
+      "default": "./dist/particle-scroll.js"
+    },
+    "./source": "./particle-scroll.tsx",
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "build": "pnpm -w run build:pkgs",
+    "prepublishOnly": "pnpm -w run build:pkgs"
+  },
+  "dependencies": {
+    "clsx": "^2.1.1",
+    "tailwind-merge": "^3.7.1"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

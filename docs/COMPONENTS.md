@@ -43,6 +43,7 @@
 | 32 | EyeTracker 眼球追踪 | `@hyjkblj/eye-tracker` | React | 无 | experimental | [文档](../registry/eye-tracker/README.md) |
 | 33 | LiquidCallCta 液态预约按钮 | `@hyjkblj/liquid-call-cta` | React + 5 个框架入口 | 无 | experimental | [文档](../registry/liquid-call-cta/README.md) |
 | 34 | BotAvatars 智能体表情头像 | `@hyjkblj/bot-avatars` | React + 5 个框架入口 | 无 | experimental | [文档](../registry/bot-avatars/README.md) |
+| 35 | ParticleScroll 滚动粒子重组 | `@hyjkblj/particle-scroll` | React | 无 | experimental | [文档](../registry/particle-scroll/README.md) |
 | 35 | FanFan 伞状触须扇形 | `@hyjkblj/fan-fan` | React | 无 | experimental | [文档](../registry/fan-fan/README.md) |
 
 **状态说明**：`experimental` → 能用，API 可能变；`stable` → 推荐使用；`deprecated` → 准备移除。
@@ -711,6 +712,26 @@ Three.js 立方体阵列：等距或透视两版，鼠标激起波纹，静置�
 | 源码 | [fan-fan.tsx](../registry/fan-fan/fan-fan.tsx) |
 | 效果图 | [docs/images/fan-fan.png](images/fan-fan.png) |
 | 本地演示 | `pnpm dev` 后打开 `#/fan-fan`；截图用 `?only=fan-fan` |
+
+---
+
+## 35 · ParticleScroll 滚动粒子重组
+
+[![ParticleScroll](images/particle-scroll.png)](../registry/particle-scroll/README.md)
+
+滚动时内容按行切成沙粒，滚过形成线再聚合成实心文字。WebGL2 + HTML-in-Canvas，不支持时退化成普通滚动内容。
+
+| 项 | 值 |
+| --- | --- |
+| 包名 | `@hyjkblj/particle-scroll` |
+| 来源 | [Canvas UI](https://canvasui.dev/docs/components/particle-scroll)（MIT） |
+| 框架 / 状态 | 仅 React · experimental |
+| 依赖 | 无 |
+| 安装 | `pnpm add @hyjkblj/particle-scroll` |
+| 文档 | [registry/particle-scroll/README.md](../registry/particle-scroll/README.md) |
+| 源码 | [particle-scroll.tsx](../registry/particle-scroll/particle-scroll.tsx)（981 行，原样收录） |
+| 效果图 | [沙粒消散](images/particle-scroll.png) · [凝结完成](images/particle-scroll-settled.png) |
+| 本地演示 | `pnpm dev` 后打开 `#/particle-scroll`；截图用 `?only=particle-scroll` |
 
 ---
 
