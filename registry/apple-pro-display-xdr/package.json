@@ -1,5 +1,5 @@
 {
-  "name": "@hyjkblji/apple-pro-display-xdr",
+  "name": "@hyjkblj/apple-pro-display-xdr",
   "version": "0.1.0",
   "description": "Apple Pro Display XDR 的 CSS/SVG 复刻：可换屏幕内容与底座。仅 React。",
   "license": "MIT",

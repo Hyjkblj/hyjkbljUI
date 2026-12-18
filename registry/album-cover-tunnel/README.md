@@ -14,7 +14,7 @@
 ## 安装
 
 ```bash
-pnpm add @hyjkblji/album-cover-tunnel three
+pnpm add @hyjkblj/album-cover-tunnel three
 ```
 
 或者把 `registry/album-cover-tunnel/` 下的四个文件放到同一目录：
@@ -24,7 +24,7 @@ pnpm add @hyjkblji/album-cover-tunnel three
 ## 基础用法
 
 ```tsx
-import { AlbumCoverTunnel } from "@hyjkblji/album-cover-tunnel";
+import { AlbumCoverTunnel } from "@hyjkblj/album-cover-tunnel";
 
 export function Tunnel() {
   return (

@@ -14,7 +14,7 @@
 ## 安装
 
 ```bash
-pnpm add @hyjkblji/button-base motion lucide-react
+pnpm add @hyjkblj/button-base motion lucide-react
 ```
 
 **7 个文件**（只保留 base 链路）：
@@ -29,7 +29,7 @@ registry/button-base/
 
 ```tsx
 import { ArrowRight } from "lucide-react";
-import { Button, ButtonLink } from "@hyjkblji/button-base";
+import { Button, ButtonLink } from "@hyjkblj/button-base";
 
 <Button variant="primary" size="md" onClick={save}>
   继续 <ArrowRight className="h-4 w-4" />

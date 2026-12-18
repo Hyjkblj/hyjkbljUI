@@ -24,7 +24,7 @@
 ### 方式一：装包（推荐）
 
 ```bash
-pnpm add @hyjkblji/macbook-scroll
+pnpm add @hyjkblj/macbook-scroll
 ```
 
 （会一并装上 `motion @tabler/icons-react`；它们是 peerDependency，装过一次就够）
@@ -33,7 +33,7 @@ pnpm add @hyjkblji/macbook-scroll
 
 ```css
 @import "tailwindcss";
-@source "../node_modules/@hyjkblji";
+@source "../node_modules/@hyjkblj";
 ```
 
 漏了这句，组件会看起来"完全没有样式"。

@@ -1,5 +1,5 @@
 {
-  "name": "@hyjkblji/images-badge",
+  "name": "@hyjkblj/images-badge",
   "version": "0.1.0",
   "description": "带折叠图片堆的胶囊徽章，hover 展开成图片扇形。仅 React，依赖 motion。",
   "license": "MIT",

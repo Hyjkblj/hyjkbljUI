@@ -16,12 +16,12 @@
 **一个包，两个入口**：
 
 ```bash
-pnpm add @hyjkblji/select motion lucide-react
+pnpm add @hyjkblj/select motion lucide-react
 ```
 
 ```tsx
-import { Select } from "@hyjkblji/select";        // 默认版
-import { MorphSelect } from "@hyjkblji/select/morph"; // morph 版
+import { Select } from "@hyjkblj/select";        // 默认版
+import { MorphSelect } from "@hyjkblj/select/morph"; // morph 版
 ```
 
 ### 文件结构（17 个文件，不是单文件组件）
@@ -55,7 +55,7 @@ registry/select/
 import { useState } from "react";
 import {
   Select, SelectTrigger, SelectValue, SelectContent, SelectItem,
-} from "@hyjkblji/select";
+} from "@hyjkblj/select";
 
 export function FrameworkPicker() {
   const [value, setValue] = useState("next");
@@ -81,7 +81,7 @@ Morph 变体只换组件名：
 import {
   MorphSelect, MorphSelectTrigger, MorphSelectValue,
   MorphSelectContent, MorphSelectItem,
-} from "@hyjkblji/select/morph";
+} from "@hyjkblj/select/morph";
 
 <MorphSelect value={value} onValueChange={setValue}>
   <MorphSelectTrigger>

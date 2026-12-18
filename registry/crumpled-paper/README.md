@@ -14,7 +14,7 @@
 ## 安装
 
 ```bash
-pnpm add @hyjkblji/crumpled-paper
+pnpm add @hyjkblj/crumpled-paper
 ```
 
 或者把 `registry/crumpled-paper/` 下的四个文件放到同一目录：
@@ -23,7 +23,7 @@ pnpm add @hyjkblji/crumpled-paper
 ## 基础用法
 
 ```tsx
-import { CrumpledPaper } from "@hyjkblji/crumpled-paper";
+import { CrumpledPaper } from "@hyjkblj/crumpled-paper";
 
 export function Demo() {
   return <CrumpledPaper options={{ height: 800 }} />;

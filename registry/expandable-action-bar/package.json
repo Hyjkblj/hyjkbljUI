@@ -1,5 +1,5 @@
 {
-  "name": "@hyjkblji/expandable-action-bar",
+  "name": "@hyjkblj/expandable-action-bar",
   "version": "0.1.0",
   "description": "紧凑图标工具条，hover / 聚焦时展开成带文字的控件，共享 layout 滑动高亮。仅 React，依赖 motion 与 lucide-react。",
   "license": "MIT",

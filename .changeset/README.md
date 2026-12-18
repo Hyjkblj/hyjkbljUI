@@ -8,7 +8,7 @@
 pnpm changeset
 ```
 
-选择要发版的包（`registry/*` 下的 `@hyjkblji/*`）、选择 bump 级别（patch / minor / major）、写一句变更说明。
+选择要发版的包（`registry/*` 下的 `@hyjkblj/*`）、选择 bump 级别（patch / minor / major）、写一句变更说明。
 会在 `.changeset/` 下生成一个 markdown 文件，提交时一起带上。
 
 ## 自动发布流程（GitHub Actions）
@@ -26,8 +26,8 @@ pnpm changeset
 
 ## 需要的仓库配置
 
-- Settings → Secrets → Actions 里添加 `NPM_TOKEN`（npm 账号的 publish token，需要有 `@hyjkblji` scope 的发布权限）
-- `@hyjkblji` scope 必须已经存在于 npm（组织或个人 scope）
+- Settings → Secrets → Actions 里添加 `NPM_TOKEN`（npm 账号的 publish token，需要有 `@hyjkblj` scope 的发布权限）
+- `@hyjkblj` scope 必须已经存在于 npm（组织或个人 scope）
 - 仓库 Settings → Actions → General 允许 workflow 创建 PR 并写入（`contents: write` / `pull-requests: write` 已在 workflow 里声明）
 
 ## 本地手动发布
@@ -37,4 +37,4 @@ pnpm build
 pnpm release        # = pnpm run build && changeset publish
 ```
 
-本地发布需要先 `npm login` 且对 `@hyjkblji` scope 有权限。
+本地发布需要先 `npm login` 且对 `@hyjkblj` scope 有权限。

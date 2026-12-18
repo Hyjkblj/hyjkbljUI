@@ -14,7 +14,7 @@
 ## 安装
 
 ```bash
-pnpm add @hyjkblji/loader motion
+pnpm add @hyjkblj/loader motion
 ```
 
 4 个文件：`loader.tsx`（645L）+ `lib/{ease,i18n,utils}`。
@@ -22,7 +22,7 @@ pnpm add @hyjkblji/loader motion
 ## 基础用法
 
 ```tsx
-import { Loader } from "@hyjkblji/loader";
+import { Loader } from "@hyjkblj/loader";
 
 <Loader variant="spinner" size={32} label="正在加载" />
 ```

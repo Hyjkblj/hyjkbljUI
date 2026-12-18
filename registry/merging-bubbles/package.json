@@ -1,5 +1,5 @@
 {
-  "name": "@hyjkblji/merging-bubbles",
+  "name": "@hyjkblj/merging-bubbles",
   "version": "0.1.0",
   "description": "两个图标泡靠近、融合、再分开的过渡动画。仅 React，零运行时依赖。",
   "license": "MIT",

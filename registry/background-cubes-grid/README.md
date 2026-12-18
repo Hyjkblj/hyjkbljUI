@@ -16,7 +16,7 @@ Three.js 画的立方体阵列背景，两个变体：**等距**（斜 45° 的�
 ## 安装
 
 ```bash
-pnpm add @hyjkblji/background-cubes-grid three motion
+pnpm add @hyjkblj/background-cubes-grid three motion
 ```
 
 单文件 938 行，含两个变体各自的着色器与场景搭建。
@@ -24,7 +24,7 @@ pnpm add @hyjkblji/background-cubes-grid three motion
 ## 基础用法
 
 ```tsx
-import { BackgroundCubesGrid } from "@hyjkblji/background-cubes-grid";
+import { BackgroundCubesGrid } from "@hyjkblj/background-cubes-grid";
 
 <div className="relative isolate min-h-[40rem]">
   <BackgroundCubesGrid className="-z-10" />

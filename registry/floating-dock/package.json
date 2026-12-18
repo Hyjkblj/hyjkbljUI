@@ -1,5 +1,5 @@
 {
-  "name": "@hyjkblji/floating-dock",
+  "name": "@hyjkblj/floating-dock",
   "version": "0.1.0",
   "description": "macOS 风格 Dock，鼠标扫过按距离放大，窄屏切成弹出菜单。仅 React，依赖 motion 与 @tabler/icons-react。",
   "license": "MIT",

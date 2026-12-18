@@ -1,5 +1,5 @@
 {
-  "name": "@hyjkblji/animated-theme-toggler",
+  "name": "@hyjkblj/animated-theme-toggler",
   "version": "0.1.0",
   "description": "带 View Transitions 形变动画的主题切换按钮（circle / 多边形 / 星形）。仅 React，依赖 lucide-react。",
   "license": "MIT",

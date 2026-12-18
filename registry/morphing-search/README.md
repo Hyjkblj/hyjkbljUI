@@ -16,7 +16,7 @@
 ## 安装
 
 ```bash
-pnpm add @hyjkblji/morphing-search motion lucide-react
+pnpm add @hyjkblj/morphing-search motion lucide-react
 ```
 
 **8 个文件**：
@@ -39,7 +39,7 @@ registry/morphing-search/
 
 ```tsx
 import { FolderOpen } from "lucide-react";
-import { MorphingSearch, type MorphingSearchItem } from "@hyjkblji/morphing-search";
+import { MorphingSearch, type MorphingSearchItem } from "@hyjkblj/morphing-search";
 
 const items: MorphingSearchItem[] = [
   {

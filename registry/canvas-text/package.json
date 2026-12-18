@@ -1,5 +1,5 @@
 {
-  "name": "@hyjkblji/canvas-text",
+  "name": "@hyjkblj/canvas-text",
   "version": "0.1.0",
   "description": "用 canvas 合成模式把文字抠成彩色扫线。仅 React，零外部运行时依赖。",
   "license": "MIT",

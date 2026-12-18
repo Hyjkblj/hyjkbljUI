@@ -24,7 +24,7 @@
 ## 安装
 
 ```bash
-pnpm add @hyjkblji/liquid-call-cta
+pnpm add @hyjkblj/liquid-call-cta
 ```
 
 **六个文件，都在本包里**：
@@ -47,7 +47,7 @@ registry/liquid-call-cta/
 ## 基础用法
 
 ```tsx
-import { LiquidCallCta } from "@hyjkblji/liquid-call-cta";
+import { LiquidCallCta } from "@hyjkblj/liquid-call-cta";
 
 export default function App() {
   return <LiquidCallCta />;

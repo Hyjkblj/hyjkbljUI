@@ -1,5 +1,5 @@
 {
-  "name": "@hyjkblji/morphing-search",
+  "name": "@hyjkblj/morphing-search",
   "version": "0.1.0",
   "description": "从输入框或图标形变成玻璃质感结果面板的搜索组件，支持快捷键唤起与键盘操作。仅 React，依赖 motion 与 lucide-react。",
   "license": "MIT",

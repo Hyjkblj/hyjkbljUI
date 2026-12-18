@@ -1,5 +1,5 @@
 {
-  "name": "@hyjkblji/wobble-card",
+  "name": "@hyjkblj/wobble-card",
   "version": "0.1.0",
   "description": "跟随鼠标轻微位移的卡片。仅 React，依赖 motion。",
   "license": "MIT",

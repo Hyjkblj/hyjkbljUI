@@ -14,7 +14,7 @@
 ## 安装
 
 ```bash
-pnpm add @hyjkblji/liquid-glass
+pnpm add @hyjkblj/liquid-glass
 ```
 
 单文件 400 行，只依赖 `react` 与 `cn`。
@@ -22,7 +22,7 @@ pnpm add @hyjkblji/liquid-glass
 ## 基础用法
 
 ```tsx
-import { LiquidGlass } from "@hyjkblji/liquid-glass";
+import { LiquidGlass } from "@hyjkblj/liquid-glass";
 
 <div className="relative h-96 w-full bg-[radial-gradient(...)]">
   <LiquidGlass

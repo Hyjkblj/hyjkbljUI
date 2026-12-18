@@ -1,5 +1,5 @@
 {
-  "name": "@hyjkblji/wave-reveal",
+  "name": "@hyjkblj/wave-reveal",
   "version": "0.1.0",
   "description": "彩色波纹转场：卡片朝按下的按钮收拢，波纹从按点扩散并弯曲画面。仅 React，依赖 motion。",
   "license": "MIT",

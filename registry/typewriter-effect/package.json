@@ -1,5 +1,5 @@
 {
-  "name": "@hyjkblji/typewriter-effect",
+  "name": "@hyjkblj/typewriter-effect",
   "version": "0.1.0",
   "description": "打字机文字，含逐字与平滑擦除两个版本。仅 React，依赖 motion。",
   "license": "MIT",

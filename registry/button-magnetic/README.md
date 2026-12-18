@@ -16,7 +16,7 @@
 ## 安装
 
 ```bash
-pnpm add @hyjkblji/button-magnetic motion lucide-react
+pnpm add @hyjkblj/button-magnetic motion lucide-react
 ```
 
 **11 个文件**（只保留磁吸变体所需的）：
@@ -38,7 +38,7 @@ registry/button-magnetic/
 
 ```tsx
 import { ArrowRight } from "lucide-react";
-import { MagneticButton } from "@hyjkblji/button-magnetic";
+import { MagneticButton } from "@hyjkblj/button-magnetic";
 
 <MagneticButton variant="primary" size="md" strength={0.35}>
   主按钮

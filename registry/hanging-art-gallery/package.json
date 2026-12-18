@@ -1,5 +1,5 @@
 {
-  "name": "@hyjkblji/hanging-art-gallery",
+  "name": "@hyjkblj/hanging-art-gallery",
   "version": "0.1.0",
   "description": "3D 悬挂艺术展厅：五幅名画吊在横杆上，按钮 / 方向键切换，镜头飞向选中作品。依赖别名包 hanging-gallery-three（three@0.128.0）。React + Three.js，Shadow DOM 隔离。",
   "license": "MIT",

@@ -1,5 +1,5 @@
 {
-  "name": "@hyjkblji/gradient-ring-cards",
+  "name": "@hyjkblj/gradient-ring-cards",
   "version": "0.1.0",
   "description": "渐变环形卡片：五张渐变卡片围成一圈，拖拽旋转、方向键切换、可自动旋转。WebGL 渲染，字体已内嵌。React + Three.js + GSAP，Shadow DOM 隔离。",
   "license": "MIT",

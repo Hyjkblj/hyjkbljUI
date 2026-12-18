@@ -1,5 +1,5 @@
 {
-  "name": "@hyjkblji/hero-video-dialog",
+  "name": "@hyjkblj/hero-video-dialog",
   "version": "0.1.0",
   "description": "缩略图点开成视频弹窗，7 种展开动画。仅 React，依赖 motion 与 lucide-react。",
   "license": "MIT",

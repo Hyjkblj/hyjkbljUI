@@ -14,13 +14,13 @@
 ## 安装
 
 ```bash
-pnpm add @hyjkblji/chip
+pnpm add @hyjkblj/chip
 ```
 
 ## 基础用法
 
 ```tsx
-import { Chip } from "@hyjkblji/chip";
+import { Chip } from "@hyjkblj/chip";
 
 <Chip variant="bold" color="lime">+12.5%</Chip>
 <Chip variant="subtle" color="cyan">$3.252</Chip>

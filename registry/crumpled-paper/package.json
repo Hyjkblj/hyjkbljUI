@@ -1,5 +1,5 @@
 {
-  "name": "@hyjkblji/crumpled-paper",
+  "name": "@hyjkblj/crumpled-paper",
   "version": "0.1.0",
   "description": "揉皱的纸：三团纸球（手写信、山景照片、印刷信）用 Canvas 渲染，点击任一纸团展开成平整的纸面。零依赖，Shadow DOM 隔离。",
   "license": "MIT",

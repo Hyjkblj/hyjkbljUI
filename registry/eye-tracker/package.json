@@ -1,5 +1,5 @@
 {
-  "name": "@hyjkblji/eye-tracker",
+  "name": "@hyjkblj/eye-tracker",
   "version": "0.1.0",
   "description": "会盯着光标的眼球：眼睛是球面上的点，转动带透视缩短与偶发眨眼，戳它还会回话。零依赖，只需 React。",
   "license": "MIT",

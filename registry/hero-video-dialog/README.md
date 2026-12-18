@@ -16,7 +16,7 @@
 ## 安装
 
 ```bash
-pnpm add @hyjkblji/hero-video-dialog motion lucide-react
+pnpm add @hyjkblj/hero-video-dialog motion lucide-react
 ```
 
 单文件，151 行。
@@ -24,7 +24,7 @@ pnpm add @hyjkblji/hero-video-dialog motion lucide-react
 ## 基础用法
 
 ```tsx
-import { HeroVideoDialog } from "@hyjkblji/hero-video-dialog";
+import { HeroVideoDialog } from "@hyjkblj/hero-video-dialog";
 
 <HeroVideoDialog
   animationStyle="from-center"

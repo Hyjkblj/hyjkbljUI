@@ -14,7 +14,7 @@
 ## 安装
 
 ```bash
-pnpm add @hyjkblji/multi-select motion lucide-react
+pnpm add @hyjkblj/multi-select motion lucide-react
 ```
 
 **16 个文件、约 1850 行**：
@@ -43,7 +43,7 @@ import {
   MultiSelect, MultiSelectTrigger, MultiSelectValue, MultiSelectInput,
   MultiSelectContent, MultiSelectList, MultiSelectGroup, MultiSelectLabel,
   MultiSelectItem, MultiSelectEmpty,
-} from "@hyjkblji/multi-select";
+} from "@hyjkblj/multi-select";
 
 <MultiSelect defaultValue={["design"]} onValueChange={setValues}>
   <MultiSelectTrigger>

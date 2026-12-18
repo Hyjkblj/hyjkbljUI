@@ -16,7 +16,7 @@
 ## 安装
 
 ```bash
-pnpm add @hyjkblji/expandable-action-bar motion lucide-react
+pnpm add @hyjkblj/expandable-action-bar motion lucide-react
 ```
 
 **8 个文件，不是单文件组件**：
@@ -41,7 +41,7 @@ registry/expandable-action-bar/
 import {
   ExpandableActionBar,
   type ExpandableActionBarItem,
-} from "@hyjkblji/expandable-action-bar";
+} from "@hyjkblj/expandable-action-bar";
 
 const items: ExpandableActionBarItem[] = [
   { id: "send", label: "发送", icon: <Send className="h-4 w-4" />, shortcut: "S" },

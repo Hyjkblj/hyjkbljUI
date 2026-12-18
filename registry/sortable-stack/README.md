@@ -14,7 +14,7 @@
 ## 安装
 
 ```bash
-pnpm add @hyjkblji/sortable-stack motion lucide-react
+pnpm add @hyjkblj/sortable-stack motion lucide-react
 ```
 
 5 个文件：`sortable-list.tsx`（473L，真正实现）、`sortable-stack.tsx`（25L，含 `SortableStack` 别名再导出）、`lib/{ease,i18n,utils}`。
@@ -25,7 +25,7 @@ pnpm add @hyjkblji/sortable-stack motion lucide-react
 import {
   SortableList, SortableListGroup, SortableListItem,
   SortableListHandle, SortableListItemContent, SortableListUndo,
-} from "@hyjkblji/sortable-stack";
+} from "@hyjkblj/sortable-stack";
 
 <SortableList defaultItems={tasks} getItemLabel={(t) => t.title}>
   {(items) => (
