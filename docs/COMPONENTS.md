@@ -55,6 +55,7 @@
 | 44 | CrumpledPaper 揉皱的纸 | `@hyjkblj/crumpled-paper` | React | 无 | experimental | [文档](../registry/crumpled-paper/README.md) |
 | 45 | Bookshelf 书架 | `@hyjkblj/bookshelf` | React | motion, clsx, tailwind-merge | experimental | [文档](../registry/bookshelf/README.md) |
 | 46 | ThreeDPhotoCarousel 3D 照片轮播 | `@hyjkblj/three-d-carousel` | React | motion | experimental | [文档](../registry/three-d-carousel/README.md) |
+| 47 | PlaceholdersAndVanishInput 占位符轮播输入框 | `@hyjkblj/placeholders-and-vanish-input` | React | motion | experimental | [文档](../registry/placeholders-and-vanish-input/README.md) |
 
 **状态说明**：`experimental` → 能用，API 可能变；`stable` → 推荐使用；`deprecated` → 准备移除。
 
@@ -932,6 +933,25 @@ Three.js 立方体阵列：等距或透视两版，鼠标激起波纹，静置�
 | 源码 | [three-d-carousel.tsx](../registry/three-d-carousel/three-d-carousel.tsx) |
 | 效果图 | [docs/images/three-d-carousel.png](images/three-d-carousel.png) |
 | 本地演示 | `pnpm dev` 后打开 `#/three-d-carousel`；截图用 `?only=three-d-carousel` |
+
+---
+
+## 47 · PlaceholdersAndVanishInput 占位符轮播输入框
+
+[![PlaceholdersAndVanishInput 效果图](images/placeholders-and-vanish-input.png)](../registry/placeholders-and-vanish-input/README.md)
+
+占位文字轮播的输入框：输入时占位文字从画布上逐字消失，回车提交后表单收起清空。React + motion。
+
+| 项 | 值 |
+| --- | --- |
+| 包名 | `@hyjkblj/placeholders-and-vanish-input` |
+| 框架 / 状态 | React · experimental |
+| 依赖 | `motion` |
+| 安装 | `pnpm add @hyjkblj/placeholders-and-vanish-input motion` |
+| 文档 | [registry/placeholders-and-vanish-input/README.md](../registry/placeholders-and-vanish-input/README.md) |
+| 源码 | [placeholders-and-vanish-input.tsx](../registry/placeholders-and-vanish-input/placeholders-and-vanish-input.tsx) |
+| 效果图 | [docs/images/placeholders-and-vanish-input.png](images/placeholders-and-vanish-input.png) |
+| 本地演示 | `pnpm dev` 后打开 `#/placeholders-and-vanish-input`；截图用 `?only=placeholders-and-vanish-input` |
 
 ---
 

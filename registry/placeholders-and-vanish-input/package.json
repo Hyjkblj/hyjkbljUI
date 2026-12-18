@@ -1,0 +1,34 @@
+{
+  "name": "@hyjkblj/placeholders-and-vanish-input",
+  "version": "0.1.0",
+  "description": "占位符轮播输入框：占位文字轮换，输入后文字逐字消失，提交时表单收起。React + motion。",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "files": [
+    "dist",
+    "placeholders-and-vanish-input.tsx",
+    "README.md"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/placeholders-and-vanish-input.d.ts",
+      "import": "./dist/placeholders-and-vanish-input.js",
+      "default": "./dist/placeholders-and-vanish-input.js"
+    },
+    "./source": "./placeholders-and-vanish-input.tsx",
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "build": "pnpm -w run build:pkgs",
+    "prepublishOnly": "pnpm -w run build:pkgs"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18",
+    "motion": ">=11"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

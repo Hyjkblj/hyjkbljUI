@@ -770,6 +770,18 @@
       "files": [
         { "path": "registry/three-d-carousel/three-d-carousel.tsx", "type": "registry:ui" }
       ]
+    },
+    {
+      "name": "placeholders-and-vanish-input",
+      "type": "registry:ui",
+      "title": "PlaceholdersAndVanishInput",
+      "description": "占位符轮播输入框：占位文字轮换，输入后文字逐字消失，提交时表单收起。React + motion。",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        { "path": "registry/placeholders-and-vanish-input/placeholders-and-vanish-input.tsx", "type": "registry:ui" }
+      ]
     }
   ]
 }

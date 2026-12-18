@@ -44,6 +44,7 @@ import { ThinkingParticlesDemo } from "./thinking-particles";
 import { CrumpledPaperDemo } from "./crumpled-paper";
 import { BookshelfDemo } from "./bookshelf";
 import { ThreeDPhotoCarouselDemo } from "./three-d-carousel";
+import { PlaceholdersAndVanishInputDemo } from "./placeholders-and-vanish-input";
 import { FanFanDemo } from "./fan-fan";
 
 import macbookScrollSource from "@registry/macbook-scroll/macbook-scroll.tsx?raw";
@@ -90,6 +91,7 @@ import thinkingParticlesSource from "@registry/thinking-particles/ThinkingPartic
 import crumpledPaperSource from "@registry/crumpled-paper/CrumpledPaper.tsx?raw";
 import bookshelfSource from "@registry/bookshelf/bookshelf.tsx?raw";
 import threeDCarouselSource from "@registry/three-d-carousel/three-d-carousel.tsx?raw";
+import placeholdersAndVanishInputSource from "@registry/placeholders-and-vanish-input/placeholders-and-vanish-input.tsx?raw";
 import asciiSharksSource from "@registry/ascii-sharks/AsciiSharks.tsx?raw";
 import fanFanSource from "@registry/fan-fan/fan-fan.tsx?raw";
 
@@ -1065,6 +1067,25 @@ const items: FanItem[] = [
 <ThreeDPhotoCarousel />`,
     source: threeDCarouselSource,
     Render: ThreeDPhotoCarouselDemo,
+  },
+  {
+    id: "placeholders-and-vanish-input",
+    index: "47",
+    name: "placeholders-and-vanish-input",
+    title: "占位符轮播输入框",
+    summary: "占位文字轮播的输入框：输入时占位文字从画布上逐字消失，回车提交后表单收起清空。React + motion。",
+    stack: "React · motion",
+    deps: ["motion"],
+    install: `pnpm add @hyjkblj/placeholders-and-vanish-input motion`,
+    usage: `import { PlaceholdersAndVanishInput } from "@hyjkblj/placeholders-and-vanish-input";
+
+<PlaceholdersAndVanishInput
+  placeholders={["What's the first rule of Fight Club?", "Who is Tyler Durden?"]}
+  onChange={(e) => console.log(e.target.value)}
+  onSubmit={(e) => { e.preventDefault(); console.log("submitted"); }}
+/>`,
+    source: placeholdersAndVanishInputSource,
+    Render: PlaceholdersAndVanishInputDemo,
   },
 ];
 
