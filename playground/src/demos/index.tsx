@@ -45,6 +45,7 @@ import { CrumpledPaperDemo } from "./crumpled-paper";
 import { BookshelfDemo } from "./bookshelf";
 import { ThreeDPhotoCarouselDemo } from "./three-d-carousel";
 import { PlaceholdersAndVanishInputDemo } from "./placeholders-and-vanish-input";
+import { GooeyInputDemo } from "./gooey-input";
 import { FanFanDemo } from "./fan-fan";
 
 import macbookScrollSource from "@registry/macbook-scroll/macbook-scroll.tsx?raw";
@@ -92,6 +93,7 @@ import crumpledPaperSource from "@registry/crumpled-paper/CrumpledPaper.tsx?raw"
 import bookshelfSource from "@registry/bookshelf/bookshelf.tsx?raw";
 import threeDCarouselSource from "@registry/three-d-carousel/three-d-carousel.tsx?raw";
 import placeholdersAndVanishInputSource from "@registry/placeholders-and-vanish-input/placeholders-and-vanish-input.tsx?raw";
+import gooeyInputSource from "@registry/gooey-input/gooey-input.tsx?raw";
 import asciiSharksSource from "@registry/ascii-sharks/AsciiSharks.tsx?raw";
 import fanFanSource from "@registry/fan-fan/fan-fan.tsx?raw";
 
@@ -1086,6 +1088,21 @@ const items: FanItem[] = [
 />`,
     source: placeholdersAndVanishInputSource,
     Render: PlaceholdersAndVanishInputDemo,
+  },
+  {
+    id: "gooey-input",
+    index: "48",
+    name: "gooey-input",
+    title: "胶状搜索输入框",
+    summary: "收起是一颗带搜索图标的胶囊，点击展开成输入框，图标与输入框用 SVG goo 滤镜和 motion 布局动画融合。React + motion。",
+    stack: "React · motion",
+    deps: ["motion", "clsx", "tailwind-merge"],
+    install: `pnpm add @hyjkblj/gooey-input motion clsx tailwind-merge`,
+    usage: `import { GooeyInput } from "@hyjkblj/gooey-input";
+
+<GooeyInput placeholder="Search..." />`,
+    source: gooeyInputSource,
+    Render: GooeyInputDemo,
   },
 ];
 

@@ -84,6 +84,7 @@
 | [Bookshelf](registry/bookshelf/README.md) | `@hyjkblj/bookshelf` | motion, clsx, tailwind-merge | 抽出来翻转封面的书架 |
 | [ThreeDPhotoCarousel](registry/three-d-carousel/README.md) | `@hyjkblj/three-d-carousel` | motion | 拖拽旋转的 3D 照片圆柱 |
 | [PlaceholdersAndVanishInput](registry/placeholders-and-vanish-input/README.md) | `@hyjkblj/placeholders-and-vanish-input` | motion | 占位符轮播、输入时文字消失的输入框 |
+| [GooeyInput](registry/gooey-input/README.md) | `@hyjkblj/gooey-input` | motion, clsx, tailwind-merge | 胶囊展开成输入框的胶状搜索框 |
 
 完整索引（效果图 + 源码链接 + 本地演示方式）：**[docs/COMPONENTS.md](docs/COMPONENTS.md)**
 

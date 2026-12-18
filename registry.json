@@ -782,6 +782,20 @@
       "files": [
         { "path": "registry/placeholders-and-vanish-input/placeholders-and-vanish-input.tsx", "type": "registry:ui" }
       ]
+    },
+    {
+      "name": "gooey-input",
+      "type": "registry:ui",
+      "title": "GooeyInput",
+      "description": "胶状搜索输入框：收起时是一颗带搜索图标的胶囊，点击展开成输入框，图标与输入框用 SVG goo 滤镜和 motion 布局动画融合。React + motion。",
+      "dependencies": [
+        "motion",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "files": [
+        { "path": "registry/gooey-input/gooey-input.tsx", "type": "registry:ui" }
+      ]
     }
   ]
 }

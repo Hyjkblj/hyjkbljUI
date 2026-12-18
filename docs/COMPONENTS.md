@@ -56,6 +56,7 @@
 | 45 | Bookshelf 书架 | `@hyjkblj/bookshelf` | React | motion, clsx, tailwind-merge | experimental | [文档](../registry/bookshelf/README.md) |
 | 46 | ThreeDPhotoCarousel 3D 照片轮播 | `@hyjkblj/three-d-carousel` | React | motion | experimental | [文档](../registry/three-d-carousel/README.md) |
 | 47 | PlaceholdersAndVanishInput 占位符轮播输入框 | `@hyjkblj/placeholders-and-vanish-input` | React | motion | experimental | [文档](../registry/placeholders-and-vanish-input/README.md) |
+| 48 | GooeyInput 胶状搜索输入框 | `@hyjkblj/gooey-input` | React | motion, clsx, tailwind-merge | experimental | [文档](../registry/gooey-input/README.md) |
 
 **状态说明**：`experimental` → 能用，API 可能变；`stable` → 推荐使用；`deprecated` → 准备移除。
 
@@ -952,6 +953,25 @@ Three.js 立方体阵列：等距或透视两版，鼠标激起波纹，静置�
 | 源码 | [placeholders-and-vanish-input.tsx](../registry/placeholders-and-vanish-input/placeholders-and-vanish-input.tsx) |
 | 效果图 | [docs/images/placeholders-and-vanish-input.png](images/placeholders-and-vanish-input.png) |
 | 本地演示 | `pnpm dev` 后打开 `#/placeholders-and-vanish-input`；截图用 `?only=placeholders-and-vanish-input` |
+
+---
+
+## 48 · GooeyInput 胶状搜索输入框
+
+[![GooeyInput 效果图](images/gooey-input.png)](../registry/gooey-input/README.md)
+
+收起时是一颗带搜索图标的胶囊，点击展开成输入框，图标与输入框用 SVG goo 滤镜和 motion 布局动画融合。React + motion，Tailwind 类名。
+
+| 项 | 值 |
+| --- | --- |
+| 包名 | `@hyjkblj/gooey-input` |
+| 框架 / 状态 | React · experimental |
+| 依赖 | `motion`、`clsx`、`tailwind-merge` |
+| 安装 | `pnpm add @hyjkblj/gooey-input motion clsx tailwind-merge` |
+| 文档 | [registry/gooey-input/README.md](../registry/gooey-input/README.md) |
+| 源码 | [gooey-input.tsx](../registry/gooey-input/gooey-input.tsx) |
+| 效果图 | [docs/images/gooey-input.png](images/gooey-input.png) |
+| 本地演示 | `pnpm dev` 后打开 `#/gooey-input`；截图用 `?only=gooey-input` |
 
 ---
 

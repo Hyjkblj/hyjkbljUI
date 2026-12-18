@@ -50,6 +50,7 @@ export default defineConfig([
   pkg("bookshelf", ["motion", "motion/react", "clsx", "tailwind-merge"]),
   pkg("three-d-carousel", ["motion", "motion/react"]),
   pkg("placeholders-and-vanish-input", ["motion", "motion/react"]),
+  pkg("gooey-input", ["motion", "motion/react", "clsx", "tailwind-merge"]),
   pkg("album-cover-tunnel", ["three", "three/*"], {
     "album-cover-tunnel": "registry/album-cover-tunnel/AlbumCoverTunnel.tsx",
   }),
