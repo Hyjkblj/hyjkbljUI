@@ -1,0 +1,34 @@
+{
+  "name": "@hyjkblj/three-d-carousel",
+  "version": "0.1.0",
+  "description": "3D 照片轮播：照片排成一个可拖拽旋转的圆柱，点击任意照片放大查看。React + motion，默认图片来自 picsum.photos。",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "files": [
+    "dist",
+    "three-d-carousel.tsx",
+    "README.md"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/three-d-carousel.d.ts",
+      "import": "./dist/three-d-carousel.js",
+      "default": "./dist/three-d-carousel.js"
+    },
+    "./source": "./three-d-carousel.tsx",
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "build": "pnpm -w run build:pkgs",
+    "prepublishOnly": "pnpm -w run build:pkgs"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18",
+    "motion": ">=11"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

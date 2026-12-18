@@ -82,6 +82,7 @@
 | [ThinkingParticles](registry/thinking-particles/README.md) | `@hyjkblj/thinking-particles` | 无 | 粒子形变的「思考中」演示 |
 | [CrumpledPaper](registry/crumpled-paper/README.md) | `@hyjkblj/crumpled-paper` | 无 | 点击展开的揉皱纸团 |
 | [Bookshelf](registry/bookshelf/README.md) | `@hyjkblj/bookshelf` | motion, clsx, tailwind-merge | 抽出来翻转封面的书架 |
+| [ThreeDPhotoCarousel](registry/three-d-carousel/README.md) | `@hyjkblj/three-d-carousel` | motion | 拖拽旋转的 3D 照片圆柱 |
 
 完整索引（效果图 + 源码链接 + 本地演示方式）：**[docs/COMPONENTS.md](docs/COMPONENTS.md)**
 

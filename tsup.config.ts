@@ -48,6 +48,7 @@ export default defineConfig([
     "crumpled-paper": "registry/crumpled-paper/CrumpledPaper.tsx",
   }),
   pkg("bookshelf", ["motion", "motion/react", "clsx", "tailwind-merge"]),
+  pkg("three-d-carousel", ["motion", "motion/react"]),
   pkg("album-cover-tunnel", ["three", "three/*"], {
     "album-cover-tunnel": "registry/album-cover-tunnel/AlbumCoverTunnel.tsx",
   }),

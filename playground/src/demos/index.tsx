@@ -43,6 +43,7 @@ import { CardSwapDemo } from "./card-swap";
 import { ThinkingParticlesDemo } from "./thinking-particles";
 import { CrumpledPaperDemo } from "./crumpled-paper";
 import { BookshelfDemo } from "./bookshelf";
+import { ThreeDPhotoCarouselDemo } from "./three-d-carousel";
 import { FanFanDemo } from "./fan-fan";
 
 import macbookScrollSource from "@registry/macbook-scroll/macbook-scroll.tsx?raw";
@@ -88,6 +89,7 @@ import cardSwapSource from "@registry/card-swap/CardSwap.tsx?raw";
 import thinkingParticlesSource from "@registry/thinking-particles/ThinkingParticles.tsx?raw";
 import crumpledPaperSource from "@registry/crumpled-paper/CrumpledPaper.tsx?raw";
 import bookshelfSource from "@registry/bookshelf/bookshelf.tsx?raw";
+import threeDCarouselSource from "@registry/three-d-carousel/three-d-carousel.tsx?raw";
 import asciiSharksSource from "@registry/ascii-sharks/AsciiSharks.tsx?raw";
 import fanFanSource from "@registry/fan-fan/fan-fan.tsx?raw";
 
@@ -1048,6 +1050,21 @@ const items: FanItem[] = [
 />`,
     source: bookshelfSource,
     Render: BookshelfDemo,
+  },
+  {
+    id: "three-d-carousel",
+    index: "46",
+    name: "three-d-carousel",
+    title: "3D 照片轮播",
+    summary: "照片排成一个可拖拽旋转的 3D 圆柱，点击任意照片放大查看；桌面端圆柱更大，移动端自动缩小。React + motion。",
+    stack: "React · motion",
+    deps: ["motion"],
+    install: `pnpm add @hyjkblj/three-d-carousel motion`,
+    usage: `import ThreeDPhotoCarousel from "@hyjkblj/three-d-carousel";
+
+<ThreeDPhotoCarousel />`,
+    source: threeDCarouselSource,
+    Render: ThreeDPhotoCarouselDemo,
   },
 ];
 

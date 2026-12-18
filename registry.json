@@ -758,6 +758,18 @@
         { "path": "registry/bookshelf/lib/utils.ts", "type": "registry:ui" },
         { "path": "registry/bookshelf/lib/hooks/use-hover-capable.ts", "type": "registry:ui" }
       ]
+    },
+    {
+      "name": "three-d-carousel",
+      "type": "registry:ui",
+      "title": "ThreeDPhotoCarousel",
+      "description": "3D 照片轮播：照片排成一个可拖拽旋转的圆柱，点击任意照片放大查看。React + motion，默认图片来自 picsum.photos。",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        { "path": "registry/three-d-carousel/three-d-carousel.tsx", "type": "registry:ui" }
+      ]
     }
   ]
 }
