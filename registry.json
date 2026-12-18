@@ -737,6 +737,27 @@
           "type": "registry:ui"
         }
       ]
+    },
+    {
+      "name": "bookshelf",
+      "type": "registry:ui",
+      "title": "Bookshelf",
+      "description": "书架：一排书脊，点一本抽出来并 3D 翻到封面，其他书让位；方向键浏览、Esc 放回、减弱动态时改为淡入。React + motion。",
+      "dependencies": [
+        "motion",
+        "clsx",
+        "tailwind-merge"
+      ],
+      "files": [
+        { "path": "registry/bookshelf/bookshelf.tsx", "type": "registry:ui" },
+        { "path": "registry/bookshelf/lib/book-sounds.ts", "type": "registry:ui" },
+        { "path": "registry/bookshelf/lib/audio-context.ts", "type": "registry:ui" },
+        { "path": "registry/bookshelf/lib/ease.ts", "type": "registry:ui" },
+        { "path": "registry/bookshelf/lib/i18n.tsx", "type": "registry:ui" },
+        { "path": "registry/bookshelf/lib/touch.ts", "type": "registry:ui" },
+        { "path": "registry/bookshelf/lib/utils.ts", "type": "registry:ui" },
+        { "path": "registry/bookshelf/lib/hooks/use-hover-capable.ts", "type": "registry:ui" }
+      ]
     }
   ]
 }

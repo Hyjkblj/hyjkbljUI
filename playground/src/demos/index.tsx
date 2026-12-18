@@ -42,6 +42,7 @@ import { GradientRingCardsDemo } from "./gradient-ring-cards";
 import { CardSwapDemo } from "./card-swap";
 import { ThinkingParticlesDemo } from "./thinking-particles";
 import { CrumpledPaperDemo } from "./crumpled-paper";
+import { BookshelfDemo } from "./bookshelf";
 import { FanFanDemo } from "./fan-fan";
 
 import macbookScrollSource from "@registry/macbook-scroll/macbook-scroll.tsx?raw";
@@ -86,6 +87,7 @@ import gradientRingCardsSource from "@registry/gradient-ring-cards/GradientRingC
 import cardSwapSource from "@registry/card-swap/CardSwap.tsx?raw";
 import thinkingParticlesSource from "@registry/thinking-particles/ThinkingParticles.tsx?raw";
 import crumpledPaperSource from "@registry/crumpled-paper/CrumpledPaper.tsx?raw";
+import bookshelfSource from "@registry/bookshelf/bookshelf.tsx?raw";
 import asciiSharksSource from "@registry/ascii-sharks/AsciiSharks.tsx?raw";
 import fanFanSource from "@registry/fan-fan/fan-fan.tsx?raw";
 
@@ -1024,6 +1026,28 @@ const items: FanItem[] = [
 <CrumpledPaper options={{ height: 800 }} />`,
     source: crumpledPaperSource,
     Render: CrumpledPaperDemo,
+  },
+  {
+    id: "bookshelf",
+    index: "45",
+    name: "bookshelf",
+    title: "书架",
+    summary: "一排书脊，点一本抽出来并 3D 翻到封面，旁边的书自动让位；方向键浏览、Esc 放回、减弱动态下翻转变淡入。React + motion。",
+    stack: "React · motion",
+    deps: ["motion", "clsx", "tailwind-merge"],
+    install: `pnpm add @hyjkblj/bookshelf motion clsx tailwind-merge`,
+    usage: `import { Bookshelf } from "@hyjkblj/bookshelf";
+
+<Bookshelf
+  books={[
+    { id: "walden", title: "Walden", author: "Henry David Thoreau", color: "#5b6248", thickness: 38 },
+    { id: "meditations", title: "Meditations", author: "Marcus Aurelius", color: "#2f3a4a", thickness: 34 },
+  ]}
+  defaultValue="walden"
+  sound
+/>`,
+    source: bookshelfSource,
+    Render: BookshelfDemo,
   },
 ];
 

@@ -53,6 +53,7 @@
 | 42 | CardSwap 卡片交换 | `@hyjkblj/card-swap` | React | 无 | experimental | [文档](../registry/card-swap/README.md) |
 | 43 | ThinkingParticles 思考粒子 | `@hyjkblj/thinking-particles` | React | 无 | experimental | [文档](../registry/thinking-particles/README.md) |
 | 44 | CrumpledPaper 揉皱的纸 | `@hyjkblj/crumpled-paper` | React | 无 | experimental | [文档](../registry/crumpled-paper/README.md) |
+| 45 | Bookshelf 书架 | `@hyjkblj/bookshelf` | React | motion, clsx, tailwind-merge | experimental | [文档](../registry/bookshelf/README.md) |
 
 **状态说明**：`experimental` → 能用，API 可能变；`stable` → 推荐使用；`deprecated` → 准备移除。
 
@@ -892,6 +893,25 @@ Three.js 立方体阵列：等距或透视两版，鼠标激起波纹，静置�
 | 源码 | [CrumpledPaper.tsx](../registry/crumpled-paper/CrumpledPaper.tsx) |
 | 效果图 | [docs/images/crumpled-paper.png](images/crumpled-paper.png) |
 | 本地演示 | `pnpm dev` 后打开 `#/crumpled-paper`；截图用 `?only=crumpled-paper` |
+
+---
+
+## 45 · Bookshelf 书架
+
+[![Bookshelf 效果图](images/bookshelf.png)](../registry/bookshelf/README.md)
+
+一排书脊立在书架上，点一本抽出来并 3D 翻到封面，旁边的书自动让位；方向键浏览、Esc 放回、减弱动态时翻转变淡入。React + motion，Tailwind 类名。
+
+| 项 | 值 |
+| --- | --- |
+| 包名 | `@hyjkblj/bookshelf` |
+| 框架 / 状态 | React · experimental |
+| 依赖 | `motion`、`clsx`、`tailwind-merge` |
+| 安装 | `pnpm add @hyjkblj/bookshelf motion clsx tailwind-merge` |
+| 文档 | [registry/bookshelf/README.md](../registry/bookshelf/README.md) |
+| 源码 | [bookshelf.tsx](../registry/bookshelf/bookshelf.tsx) |
+| 效果图 | [docs/images/bookshelf.png](images/bookshelf.png) |
+| 本地演示 | `pnpm dev` 后打开 `#/bookshelf`；截图用 `?only=bookshelf` |
 
 ---
 
