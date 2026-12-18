@@ -1,5 +1,5 @@
 {
-  "name": "@hyjkblj/macbook-scroll",
+  "name": "@hyjkblji/macbook-scroll",
   "version": "0.1.0",
   "description": "滚动驱动的 MacBook 开盖动效。仅 React，依赖 motion 与 @tabler/icons-react。",
   "license": "MIT",

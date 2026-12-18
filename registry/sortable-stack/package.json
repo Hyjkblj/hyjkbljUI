@@ -1,5 +1,5 @@
 {
-  "name": "@hyjkblj/sortable-stack",
+  "name": "@hyjkblji/sortable-stack",
   "version": "0.1.0",
   "description": "拖拽排序列表：弹簧归位、键盘上下移动、位置播报、可撤销。仅 React，依赖 motion 与 lucide-react。",
   "license": "MIT",

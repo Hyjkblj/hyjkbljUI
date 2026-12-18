@@ -1,5 +1,5 @@
 {
-  "name": "@hyjkblj/shared-layout-bg",
+  "name": "@hyjkblji/shared-layout-bg",
   "version": "0.1.0",
   "description": "列表 hover 高亮：一个胶囊在行间共享 layout 滑动，进出带模糊。仅 React，依赖 motion。",
   "license": "MIT",

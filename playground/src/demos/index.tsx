@@ -118,8 +118,8 @@ export const DEMOS: DemoMeta[] = [
     summary: "页面往下滚，一台 MacBook 从合盖倾斜的状态慢慢「开盖」转正，屏幕里的内容随之展开。",
     stack: "React · motion",
     deps: ["motion", "@tabler/icons-react"],
-    install: `pnpm add @hyjkblj/macbook-scroll motion @tabler/icons-react`,
-    usage: `import { MacbookScroll } from "@hyjkblj/macbook-scroll";
+    install: `pnpm add @hyjkblji/macbook-scroll motion @tabler/icons-react`,
+    usage: `import { MacbookScroll } from "@hyjkblji/macbook-scroll";
 
 export function Hero() {
   return (
@@ -143,8 +143,8 @@ export function Hero() {
     summary: "用 canvas 合成模式把文字抠成洞，再往洞里画彩色正弦曲线。零外部依赖。",
     stack: "React · canvas",
     deps: [],
-    install: `pnpm add @hyjkblj/canvas-text`,
-    usage: `import { CanvasText } from "@hyjkblj/canvas-text";
+    install: `pnpm add @hyjkblji/canvas-text`,
+    usage: `import { CanvasText } from "@hyjkblji/canvas-text";
 
 export function Hero() {
   return (
@@ -171,8 +171,8 @@ export function Hero() {
     summary: "鼠标在卡片里移动时朝光标方向轻微位移，离开即弹回。适合 Bento 网格。",
     stack: "React · motion",
     deps: ["motion"],
-    install: `pnpm add @hyjkblj/wobble-card motion`,
-    usage: `import { WobbleCard } from "@hyjkblj/wobble-card";
+    install: `pnpm add @hyjkblji/wobble-card motion`,
+    usage: `import { WobbleCard } from "@hyjkblji/wobble-card";
 
 export function Cards() {
   return (
@@ -193,8 +193,8 @@ export function Cards() {
     summary: "文字像被「打」出来一样出场，末尾跟一个闪烁光标。导出逐字与平滑两个版本。",
     stack: "React · motion",
     deps: ["motion"],
-    install: `pnpm add @hyjkblj/typewriter-effect motion`,
-    usage: `import { TypewriterEffectSmooth } from "@hyjkblj/typewriter-effect";
+    install: `pnpm add @hyjkblji/typewriter-effect motion`,
+    usage: `import { TypewriterEffectSmooth } from "@hyjkblji/typewriter-effect";
 
 export function Hero() {
   return (
@@ -218,8 +218,8 @@ export function Hero() {
     summary: "macOS 那种 Dock：鼠标横向扫过时，离光标最近的图标被弹簧放大；窄屏切成弹出菜单。",
     stack: "React · motion",
     deps: ["motion", "@tabler/icons-react"],
-    install: `pnpm add @hyjkblj/floating-dock motion @tabler/icons-react`,
-    usage: `import { FloatingDock } from "@hyjkblj/floating-dock";
+    install: `pnpm add @hyjkblji/floating-dock motion @tabler/icons-react`,
+    usage: `import { FloatingDock } from "@hyjkblji/floating-dock";
 import { IconHome, IconTerminal2 } from "@tabler/icons-react";
 
 const items = [
@@ -241,8 +241,8 @@ export function Nav() {
     summary: "点一下，配色从按钮中心以 clip-path 形变铺满整页。七种形状，走 View Transitions API。",
     stack: "React · View Transitions",
     deps: ["lucide-react"],
-    install: `pnpm add @hyjkblj/animated-theme-toggler lucide-react`,
-    usage: `import { AnimatedThemeToggler } from "@hyjkblj/animated-theme-toggler";
+    install: `pnpm add @hyjkblji/animated-theme-toggler lucide-react`,
+    usage: `import { AnimatedThemeToggler } from "@hyjkblji/animated-theme-toggler";
 
 export function Header() {
   return (
@@ -264,8 +264,8 @@ export function Header() {
     summary: "按字 / 词 / 行切分，10 种出场预设，滚进视口才播，可选只播一次。",
     stack: "React · motion",
     deps: ["motion"],
-    install: `pnpm add @hyjkblj/text-animate motion`,
-    usage: `import { TextAnimate } from "@hyjkblj/text-animate";
+    install: `pnpm add @hyjkblji/text-animate motion`,
+    usage: `import { TextAnimate } from "@hyjkblji/text-animate";
 
 export function Hero() {
   return (
@@ -285,8 +285,8 @@ export function Hero() {
     summary: "扫光式占位块，用渐变 + 位移动画模拟加载中。零运行时依赖。",
     stack: "React · Tailwind",
     deps: [],
-    install: `pnpm add @hyjkblj/skeleton`,
-    usage: `import { Skeleton } from "@hyjkblj/skeleton";
+    install: `pnpm add @hyjkblji/skeleton`,
+    usage: `import { Skeleton } from "@hyjkblji/skeleton";
 
 export function CardSkeleton() {
   return (
@@ -310,7 +310,7 @@ export function CardSkeleton() {
     summary: "从触发按钮位置展开的面板，layoutId 形变 + 模糊遮罩，可组合成表单 / 取色器 / 快捷菜单。",
     stack: "React · motion",
     deps: ["motion", "lucide-react"],
-    install: `pnpm add @hyjkblj/floating-panel motion lucide-react`,
+    install: `pnpm add @hyjkblji/floating-panel motion lucide-react`,
     usage: `import {
   FloatingPanelRoot,
   FloatingPanelTrigger,
@@ -318,7 +318,7 @@ export function CardSkeleton() {
   FloatingPanelBody,
   FloatingPanelFooter,
   FloatingPanelCloseButton,
-} from "@hyjkblj/floating-panel";
+} from "@hyjkblji/floating-panel";
 
 export function Actions() {
   return (
@@ -346,14 +346,14 @@ export function Actions() {
     summary: "可组合的 select：面板从触发器弹出再分离；morph 变体则让触发器直接长成面板。含可关闭的音效。",
     stack: "React · motion",
     deps: ["motion", "lucide-react"],
-    install: `pnpm add @hyjkblj/select motion lucide-react`,
+    install: `pnpm add @hyjkblji/select motion lucide-react`,
     usage: `import {
   Select,
   SelectTrigger,
   SelectValue,
   SelectContent,
   SelectItem,
-} from "@hyjkblj/select";
+} from "@hyjkblji/select";
 
 const [value, setValue] = useState("next");
 
@@ -368,7 +368,7 @@ const [value, setValue] = useState("next");
 </Select>
 
 // morph 变体
-import { MorphSelect, MorphSelectTrigger, MorphSelectValue, MorphSelectContent, MorphSelectItem } from "@hyjkblj/select/morph";`,
+import { MorphSelect, MorphSelectTrigger, MorphSelectValue, MorphSelectContent, MorphSelectItem } from "@hyjkblji/select/morph";`,
     source: selectSource,
     Render: SelectDemo,
   },
@@ -380,11 +380,11 @@ import { MorphSelect, MorphSelectTrigger, MorphSelectValue, MorphSelectContent, 
     summary: "一排图标按钮，hover 或聚焦时展开成带文字与快捷键提示的控件，高亮块共享 layout 滑动。",
     stack: "React · motion",
     deps: ["motion", "lucide-react"],
-    install: `pnpm add @hyjkblj/expandable-action-bar motion lucide-react`,
+    install: `pnpm add @hyjkblji/expandable-action-bar motion lucide-react`,
     usage: `import {
   ExpandableActionBar,
   type ExpandableActionBarItem,
-} from "@hyjkblj/expandable-action-bar";
+} from "@hyjkblji/expandable-action-bar";
 
 const items: ExpandableActionBarItem[] = [
   { id: "send", label: "发送", icon: <Send className="h-4 w-4" />, shortcut: "S" },
@@ -407,8 +407,8 @@ const items: ExpandableActionBarItem[] = [
     summary: "输入框或图标点开就形变成玻璃质感结果面板，支持快捷键唤起、键盘导航与关键词匹配。",
     stack: "React · motion",
     deps: ["motion", "lucide-react"],
-    install: `pnpm add @hyjkblj/morphing-search motion lucide-react`,
-    usage: `import { MorphingSearch, type MorphingSearchItem } from "@hyjkblj/morphing-search";
+    install: `pnpm add @hyjkblji/morphing-search motion lucide-react`,
+    usage: `import { MorphingSearch, type MorphingSearchItem } from "@hyjkblji/morphing-search";
 
 const items: MorphingSearchItem[] = [
   { id: "a", title: "Project Folder", description: "Block · Files", keywords: ["files"], icon: FolderOpen },
@@ -429,8 +429,8 @@ const items: MorphingSearchItem[] = [
     summary: "主操作常驻的胶囊工具条，点「更多」用弹簧把次级操作展开出来，可选执行后自动收起。",
     stack: "React · motion",
     deps: ["motion", "lucide-react"],
-    install: `pnpm add @hyjkblj/overflow-actions motion lucide-react`,
-    usage: `import { OverflowActions, type OverflowActionItem } from "@hyjkblj/overflow-actions";
+    install: `pnpm add @hyjkblji/overflow-actions motion lucide-react`,
+    usage: `import { OverflowActions, type OverflowActionItem } from "@hyjkblji/overflow-actions";
 
 <OverflowActions
   primaryActions={[{ id: "preview", label: "预览", icon: <Eye /> }]}
@@ -449,8 +449,8 @@ const items: MorphingSearchItem[] = [
     summary: "缩略图点开成视频弹窗，7 种展开动画，背后压模糊遮罩。",
     stack: "React · motion",
     deps: ["motion", "lucide-react"],
-    install: `pnpm add @hyjkblj/hero-video-dialog motion lucide-react`,
-    usage: `import { HeroVideoDialog } from "@hyjkblj/hero-video-dialog";
+    install: `pnpm add @hyjkblji/hero-video-dialog motion lucide-react`,
+    usage: `import { HeroVideoDialog } from "@hyjkblji/hero-video-dialog";
 
 <HeroVideoDialog
   animationStyle="from-center"
@@ -469,8 +469,8 @@ const items: MorphingSearchItem[] = [
     summary: "SVG 位移滤镜 + 背景模糊做出来的玻璃材质，可拖动，能折射背后的内容。零依赖。",
     stack: "React · SVG filter",
     deps: [],
-    install: `pnpm add @hyjkblj/liquid-glass`,
-    usage: `import { LiquidGlass } from "@hyjkblj/liquid-glass";
+    install: `pnpm add @hyjkblji/liquid-glass`,
+    usage: `import { LiquidGlass } from "@hyjkblji/liquid-glass";
 
 <LiquidGlass
   radius={100}
@@ -492,8 +492,8 @@ const items: MorphingSearchItem[] = [
     summary: "两个图标泡靠近、融合成一个、再分开的循环动画。纯 SVG 路径，零依赖。",
     stack: "React · SVG",
     deps: [],
-    install: `pnpm add @hyjkblj/merging-bubbles`,
-    usage: `import { MergingBubbles, NextLogo, VercelLogo } from "@hyjkblj/merging-bubbles";
+    install: `pnpm add @hyjkblji/merging-bubbles`,
+    usage: `import { MergingBubbles, NextLogo, VercelLogo } from "@hyjkblji/merging-bubbles";
 
 <MergingBubbles size="md" startIcon={<NextLogo />} endIcon={<VercelLogo />} />;`,
     source: mergingBubblesSource,
@@ -507,8 +507,8 @@ const items: MorphingSearchItem[] = [
     summary: "纯 CSS/SVG 复刻的 Apple 显示器：铝框、倒角、摄像头、录制灯，屏幕内容可换。",
     stack: "React · motion",
     deps: ["motion", "@tabler/icons-react"],
-    install: `pnpm add @hyjkblj/apple-pro-display-xdr motion @tabler/icons-react`,
-    usage: `import { AppleProDisplayXDR } from "@hyjkblj/apple-pro-display-xdr";
+    install: `pnpm add @hyjkblji/apple-pro-display-xdr motion @tabler/icons-react`,
+    usage: `import { AppleProDisplayXDR } from "@hyjkblji/apple-pro-display-xdr";
 
 // 用内置屏幕内容
 <AppleProDisplayXDR initialMode="gradient" />;
@@ -526,8 +526,8 @@ const items: MorphingSearchItem[] = [
     summary: "胶囊徽章里塞一叠缩略图，hover 展开成扇形。可配 href 变成链接。",
     stack: "React · motion",
     deps: ["motion"],
-    install: `pnpm add @hyjkblj/images-badge motion`,
-    usage: `import { ImagesBadge } from "@hyjkblj/images-badge";
+    install: `pnpm add @hyjkblji/images-badge motion`,
+    usage: `import { ImagesBadge } from "@hyjkblji/images-badge";
 
 <ImagesBadge
   text="Introducing Agenforce Marketing Template"
@@ -545,8 +545,8 @@ const items: MorphingSearchItem[] = [
     summary: "光标靠近时按钮朝光标方向位移，离开弹簧回弹。触屏与减少动态下自动关闭。",
     stack: "React · motion",
     deps: ["motion", "lucide-react"],
-    install: `pnpm add @hyjkblj/button-magnetic motion lucide-react`,
-    usage: `import { MagneticButton } from "@hyjkblj/button-magnetic";
+    install: `pnpm add @hyjkblji/button-magnetic motion lucide-react`,
+    usage: `import { MagneticButton } from "@hyjkblji/button-magnetic";
 
 <MagneticButton variant="primary" size="md" strength={0.35}>
   主按钮 <ArrowRight className="h-4 w-4" />
@@ -562,8 +562,8 @@ const items: MorphingSearchItem[] = [
     summary: "idle / loading / success / error 四态切换，文字模糊淡入、宽度自适应。",
     stack: "React · motion",
     deps: ["motion", "lucide-react"],
-    install: `pnpm add @hyjkblj/button-stateful motion lucide-react`,
-    usage: `import { StatefulButton, type ButtonState } from "@hyjkblj/button-stateful";
+    install: `pnpm add @hyjkblji/button-stateful motion lucide-react`,
+    usage: `import { StatefulButton, type ButtonState } from "@hyjkblji/button-stateful";
 
 const [state, setState] = useState<ButtonState>("idle");
 
@@ -587,8 +587,8 @@ const [state, setState] = useState<ButtonState>("idle");
     summary: "弹簧按压、可选水波与音效、四种变体与尺寸，另附 ButtonLink。",
     stack: "React · motion",
     deps: ["motion", "lucide-react"],
-    install: `pnpm add @hyjkblj/button-base motion lucide-react`,
-    usage: `import { Button, ButtonLink } from "@hyjkblj/button-base";
+    install: `pnpm add @hyjkblji/button-base motion lucide-react`,
+    usage: `import { Button, ButtonLink } from "@hyjkblji/button-base";
 
 <Button variant="primary" size="md" ripple>
   继续 <ArrowRight className="h-4 w-4" />
@@ -606,8 +606,8 @@ const [state, setState] = useState<ButtonState>("idle");
     summary: "17 种变体：spinner / dots / bars / 点阵 / dither / metaballs / comet / helix / percent / 5 种 ASCII。",
     stack: "React · motion",
     deps: ["motion"],
-    install: `pnpm add @hyjkblj/loader motion`,
-    usage: `import { Loader } from "@hyjkblj/loader";
+    install: `pnpm add @hyjkblji/loader motion`,
+    usage: `import { Loader } from "@hyjkblji/loader";
 
 <Loader variant="spinner" size={32} label="正在加载" />;
 <Loader variant="metaballs" size={48} speed={1.2} />;`,
@@ -622,11 +622,11 @@ const [state, setState] = useState<ButtonState>("idle");
     summary: "可搜索多选：选中项变 token，面板弹簧展开并避让碰撞，支持分组与子序列匹配。",
     stack: "React · motion",
     deps: ["motion", "lucide-react"],
-    install: `pnpm add @hyjkblj/multi-select motion lucide-react`,
+    install: `pnpm add @hyjkblji/multi-select motion lucide-react`,
     usage: `import {
   MultiSelect, MultiSelectTrigger, MultiSelectValue, MultiSelectInput,
   MultiSelectContent, MultiSelectList, MultiSelectItem,
-} from "@hyjkblj/multi-select";
+} from "@hyjkblji/multi-select";
 
 <MultiSelect defaultValue={["design"]} onValueChange={setValues}>
   <MultiSelectTrigger>
@@ -650,8 +650,8 @@ const [state, setState] = useState<ButtonState>("idle");
     title: "共享布局高亮",
     stack: "React · motion",
     deps: ["motion"],
-    install: `pnpm add @hyjkblj/shared-layout-bg motion`,
-    usage: `import { SharedLayoutBg } from "@hyjkblj/shared-layout-bg";
+    install: `pnpm add @hyjkblji/shared-layout-bg motion`,
+    usage: `import { SharedLayoutBg } from "@hyjkblji/shared-layout-bg";
 
 <SharedLayoutBg>
   {items.map((it) => (
@@ -671,11 +671,11 @@ const [state, setState] = useState<ButtonState>("idle");
     summary: "拖动手柄换顺序，弹簧归位；键盘可移动、位置有播报、支持撤销。",
     stack: "React · motion",
     deps: ["motion", "lucide-react"],
-    install: `pnpm add @hyjkblj/sortable-stack motion lucide-react`,
+    install: `pnpm add @hyjkblji/sortable-stack motion lucide-react`,
     usage: `import {
   SortableList, SortableListGroup, SortableListItem,
   SortableListHandle, SortableListItemContent, SortableListUndo,
-} from "@hyjkblj/sortable-stack";
+} from "@hyjkblji/sortable-stack";
 
 <SortableList defaultItems={tasks} getItemLabel={(t) => t.title}>
   {(items) => (
@@ -700,8 +700,8 @@ const [state, setState] = useState<ButtonState>("idle");
     summary: "弹簧指示器的标签页：pill / segment / underline，可选图标，长列表横向滚动。",
     stack: "React · motion",
     deps: ["motion", "lucide-react"],
-    install: `pnpm add @hyjkblj/tabs motion lucide-react`,
-    usage: `import { Tabs, TabsList, TabsTrigger, TabsContent } from "@hyjkblj/tabs";
+    install: `pnpm add @hyjkblji/tabs motion lucide-react`,
+    usage: `import { Tabs, TabsList, TabsTrigger, TabsContent } from "@hyjkblji/tabs";
 
 <Tabs defaultValue="overview" variant="pill">
   <TabsList>
@@ -722,8 +722,8 @@ const [state, setState] = useState<ButtonState>("idle");
     summary: "两道界面之间用彩色波纹过渡：卡片收拢、波纹扩散并弯曲画面，边缘留彩光。",
     stack: "React · motion",
     deps: ["motion"],
-    install: `pnpm add @hyjkblj/wave-reveal motion`,
-    usage: `import { WaveReveal } from "@hyjkblj/wave-reveal";
+    install: `pnpm add @hyjkblji/wave-reveal motion`,
+    usage: `import { WaveReveal } from "@hyjkblji/wave-reveal";
 
 <WaveReveal
   revealed={sent}
@@ -746,8 +746,8 @@ const [state, setState] = useState<ButtonState>("idle");
     summary: "Three.js 立方体阵列：等距/透视两版，波纹从指针扩散，闲置时自动滴落涟漪。",
     stack: "React · three · motion",
     deps: ["three", "motion"],
-    install: `pnpm add @hyjkblj/background-cubes-grid three motion`,
-    usage: `import { BackgroundCubesGrid } from "@hyjkblj/background-cubes-grid";
+    install: `pnpm add @hyjkblji/background-cubes-grid three motion`,
+    usage: `import { BackgroundCubesGrid } from "@hyjkblji/background-cubes-grid";
 
 <div className="relative isolate">
   <BackgroundCubesGrid className="-z-10" />
@@ -764,8 +764,8 @@ const [state, setState] = useState<ButtonState>("idle");
     summary: "拖放上传：键盘可访问、扩展名与大小校验、四周环形进度、完成回调。",
     stack: "React · remixicon",
     deps: ["@remixicon/react"],
-    install: `pnpm add @hyjkblj/file-upload @remixicon/react`,
-    usage: `import { FileUpload } from "@hyjkblj/file-upload";
+    install: `pnpm add @hyjkblji/file-upload @remixicon/react`,
+    usage: `import { FileUpload } from "@hyjkblji/file-upload";
 
 <FileUpload onUploadComplete={(file) => save(file)} />;`,
     source: fileUploadSource,
@@ -779,8 +779,8 @@ const [state, setState] = useState<ButtonState>("idle");
     summary: "彩色标签：三档强调（bold / subtle / caption）× 十种颜色，零依赖。",
     stack: "React",
     deps: [],
-    install: `pnpm add @hyjkblj/chip`,
-    usage: `import { Chip } from "@hyjkblj/chip";
+    install: `pnpm add @hyjkblji/chip`,
+    usage: `import { Chip } from "@hyjkblji/chip";
 
 <Chip variant="bold" color="lime">+12.5%</Chip>
 <Chip variant="subtle" color="cyan">$3.252</Chip>
@@ -796,8 +796,8 @@ const [state, setState] = useState<ButtonState>("idle");
     summary: "圆形 ✕：四种尺寸各用真实笔画宽度，零依赖。",
     stack: "React",
     deps: [],
-    install: `pnpm add @hyjkblj/close-button`,
-    usage: `import { CloseButton } from "@hyjkblj/close-button";
+    install: `pnpm add @hyjkblji/close-button`,
+    usage: `import { CloseButton } from "@hyjkblji/close-button";
 
 <CloseButton size="md" aria-label="关闭" onClick={onClose} />;`,
     source: closeButtonSource,
@@ -811,8 +811,8 @@ const [state, setState] = useState<ButtonState>("idle");
     summary: "会盯着光标的眼球：眼睛是球面上的点，转动带透视缩短与眨眼，戳它会回话。",
     stack: "React · SVG",
     deps: [],
-    install: `pnpm add @hyjkblj/eye-tracker`,
-    usage: `import { EyeTracker } from "@hyjkblj/eye-tracker";
+    install: `pnpm add @hyjkblji/eye-tracker`,
+    usage: `import { EyeTracker } from "@hyjkblji/eye-tracker";
 
 <EyeTracker size={100} shape="Cube" eyes="Slant" />;
 <EyeTracker size={72} shape="Pill" eyes="Dots" follow={80} bounce={50} />;
@@ -828,8 +828,8 @@ const [state, setState] = useState<ButtonState>("idle");
     summary: "胶囊受指针吸引形成连续液颈，拉远断开独立液滴；悬停出虹彩网状渐变与彩色外晕。",
     stack: "React · WebGL",
     deps: [],
-    install: `pnpm add @hyjkblj/liquid-call-cta`,
-    usage: `import { LiquidCallCta } from "@hyjkblj/liquid-call-cta";
+    install: `pnpm add @hyjkblji/liquid-call-cta`,
+    usage: `import { LiquidCallCta } from "@hyjkblji/liquid-call-cta";
 
 <LiquidCallCta label="Book a call" onAction={(a) => console.log(a)} />`,
     source: liquidCallCtaSource,
@@ -843,8 +843,8 @@ const [state, setState] = useState<ButtonState>("idle");
     summary: "十八个 Canvas 2D 头像：张望 / 工作 / 睡眠，六造型 × 三材质。",
     stack: "React · Canvas 2D",
     deps: [],
-    install: `pnpm add @hyjkblj/bot-avatars`,
-    usage: `import { BotAvatars } from "@hyjkblj/bot-avatars";
+    install: `pnpm add @hyjkblji/bot-avatars`,
+    usage: `import { BotAvatars } from "@hyjkblji/bot-avatars";
 
 <BotAvatars />`,
     source: botAvatarsSource,
@@ -858,9 +858,9 @@ const [state, setState] = useState<ButtonState>("idle");
     summary: "从源点向右长出 N 根贝塞尔触须，端点各挂一张内容卡片，两个光点沿线往返脉冲，条目按 160 + i·90ms 依次长出。",
     stack: "React · rAF",
     deps: [],
-    install: `pnpm add @hyjkblj/fan-fan`,
-    usage: `import { FanFan, type FanItem } from "@hyjkblj/fan-fan";
-import "@hyjkblj/fan-fan/fan-fan.css";
+    install: `pnpm add @hyjkblji/fan-fan`,
+    usage: `import { FanFan, type FanItem } from "@hyjkblji/fan-fan";
+import "@hyjkblji/fan-fan/fan-fan.css";
 
 const items: FanItem[] = [
   { id: "p1", title: "第一条作品", meta: [{ label: "阅读", en: "views", value: "1.2k" }] },
@@ -887,8 +887,8 @@ const items: FanItem[] = [
     summary: "滚动时内容按行凝结成沙粒、再聚合成字；往回滚又会散开。WebGL2 + HTML-in-Canvas。",
     stack: "React · WebGL2",
     deps: [],
-    install: `pnpm add @hyjkblj/particle-scroll`,
-    usage: `import { ParticleScroll } from "@hyjkblj/particle-scroll";
+    install: `pnpm add @hyjkblji/particle-scroll`,
+    usage: `import { ParticleScroll } from "@hyjkblji/particle-scroll";
 
 <ParticleScroll className="h-[560px] w-full">
   <article>...</article>
@@ -904,8 +904,8 @@ const items: FanItem[] = [
     summary: "八种鲨鱼在 Canvas 字符网格里摆尾游动，追逐会聚集与逃散的小鱼。中间有雾和输入框。",
     stack: "React · Canvas 2D",
     deps: [],
-    install: `pnpm add @hyjkblj/ascii-sharks`,
-    usage: `import { AsciiSharks } from "@hyjkblj/ascii-sharks";
+    install: `pnpm add @hyjkblji/ascii-sharks`,
+    usage: `import { AsciiSharks } from "@hyjkblji/ascii-sharks";
 
 <AsciiSharks height={880} />`,
     source: asciiSharksSource,
@@ -919,8 +919,8 @@ const items: FanItem[] = [
     summary: "从货架抽出一张黑胶，唱片盘滑出并能切换成横向堆叠，背景跟着专辑主色过渡。Shadow DOM 隔离，自带缩放。",
     stack: "React · GSAP",
     deps: ["gsap"],
-    install: `pnpm add @hyjkblj/deadwax-vinyl-shelf gsap`,
-    usage: `import { DeadwaxVinylShelf } from "@hyjkblj/deadwax-vinyl-shelf";
+    install: `pnpm add @hyjkblji/deadwax-vinyl-shelf gsap`,
+    usage: `import { DeadwaxVinylShelf } from "@hyjkblji/deadwax-vinyl-shelf";
 
 <DeadwaxVinylShelf options={{ height: 720, brand: "DEADWAX" }} />`,
     source: deadwaxSource,
@@ -934,8 +934,8 @@ const items: FanItem[] = [
     summary: "五幅名画吊在横杆上，按钮 / 方向键切换，镜头飞向选中的作品。WebGL 实时渲染，Shadow DOM 隔离。",
     stack: "React · Three.js",
     deps: ["hanging-gallery-three"],
-    install: `pnpm add @hyjkblj/hanging-art-gallery hanging-gallery-three@npm:three@0.128.0`,
-    usage: `import { HangingArtGallery } from "@hyjkblj/hanging-art-gallery";
+    install: `pnpm add @hyjkblji/hanging-art-gallery hanging-gallery-three@npm:three@0.128.0`,
+    usage: `import { HangingArtGallery } from "@hyjkblji/hanging-art-gallery";
 
 <HangingArtGallery options={{ height: 640, active: 2 }} />`,
     source: hangingArtSource,
@@ -949,8 +949,8 @@ const items: FanItem[] = [
     summary: "封套一层层排满隧道，滚轮或上下拖动向前穿行；悬停吸起、点击飞入中央，方向键切换、空格暂停。紫蓝色体积光背景 + Bloom，Shadow DOM 隔离。",
     stack: "React · Three.js",
     deps: ["three"],
-    install: `pnpm add @hyjkblj/album-cover-tunnel three`,
-    usage: `import { AlbumCoverTunnel } from "@hyjkblj/album-cover-tunnel";
+    install: `pnpm add @hyjkblji/album-cover-tunnel three`,
+    usage: `import { AlbumCoverTunnel } from "@hyjkblji/album-cover-tunnel";
 
 <AlbumCoverTunnel
   options={{
@@ -971,8 +971,8 @@ const items: FanItem[] = [
     summary: "五张渐变卡片围成一圈，正面朝向镜头；拖拽旋转、方向键切换，选中卡片转到最前面。WebGL 渲染，字体已内嵌，Shadow DOM 隔离。",
     stack: "React · Three.js · GSAP",
     deps: ["three", "gsap"],
-    install: `pnpm add @hyjkblj/gradient-ring-cards three gsap`,
-    usage: `import { GradientRingCards } from "@hyjkblj/gradient-ring-cards";
+    install: `pnpm add @hyjkblji/gradient-ring-cards three gsap`,
+    usage: `import { GradientRingCards } from "@hyjkblji/gradient-ring-cards";
 
 <GradientRingCards
   options={{ height: 720, autoRotate: true, speed: 1, distortion: 1, onSelect: (id) => console.log(id) }}
@@ -988,8 +988,8 @@ const items: FanItem[] = [
     summary: "四张卡片叠成一摞，自动或拖拽交换位置；新卡片从底部滑入并顶掉最上面的一张。零依赖，Shadow DOM 隔离。",
     stack: "React · CSS 3D",
     deps: [],
-    install: `pnpm add @hyjkblj/card-swap`,
-    usage: `import { CardSwap } from "@hyjkblj/card-swap";
+    install: `pnpm add @hyjkblji/card-swap`,
+    usage: `import { CardSwap } from "@hyjkblji/card-swap";
 
 <CardSwap options={{ height: 420, auto: true, every: 4 }} />`,
     source: cardSwapSource,
@@ -1003,8 +1003,8 @@ const items: FanItem[] = [
     summary: "一句问题配上完整的「思考中」过程：Canvas 粒子依次形变成放大镜、方块、砖墙、机械臂和礼物，右侧逐步列出思考步骤与计时。零依赖，Shadow DOM 隔离。",
     stack: "React · Canvas 2D",
     deps: [],
-    install: `pnpm add @hyjkblj/thinking-particles`,
-    usage: `import { ThinkingParticles } from "@hyjkblj/thinking-particles";
+    install: `pnpm add @hyjkblji/thinking-particles`,
+    usage: `import { ThinkingParticles } from "@hyjkblji/thinking-particles";
 
 <ThinkingParticles options={{ height: 810 }} />`,
     source: thinkingParticlesSource,
@@ -1018,8 +1018,8 @@ const items: FanItem[] = [
     summary: "三团揉皱的纸（手写信、山景照片、印刷信）用 Canvas 渲染，悬停或点击任一纸团，展开成平整的纸面。零依赖，Shadow DOM 隔离。",
     stack: "React · Canvas 2D",
     deps: [],
-    install: `pnpm add @hyjkblj/crumpled-paper`,
-    usage: `import { CrumpledPaper } from "@hyjkblj/crumpled-paper";
+    install: `pnpm add @hyjkblji/crumpled-paper`,
+    usage: `import { CrumpledPaper } from "@hyjkblji/crumpled-paper";
 
 <CrumpledPaper options={{ height: 800 }} />`,
     source: crumpledPaperSource,

@@ -14,7 +14,7 @@
 ## 安装
 
 ```bash
-pnpm add @hyjkblj/close-button
+pnpm add @hyjkblji/close-button
 ```
 
 单文件 115 行，零运行时依赖。
@@ -22,7 +22,7 @@ pnpm add @hyjkblj/close-button
 ## 基础用法
 
 ```tsx
-import { CloseButton } from "@hyjkblj/close-button";
+import { CloseButton } from "@hyjkblji/close-button";
 
 <CloseButton size="md" aria-label="关闭" onClick={onClose} />
 ```

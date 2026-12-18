@@ -38,7 +38,7 @@
 ## 安装
 
 ```bash
-pnpm add @hyjkblj/button
+pnpm add @hyjkblji/button
 ```
 
 ## 基础用法
@@ -46,7 +46,7 @@ pnpm add @hyjkblj/button
 ### React
 
 ```tsx
-import { Button } from "@hyjkblj/button/react";
+import { Button } from "@hyjkblji/button/react";
 
 <Button variant="primary" onClick={() => console.log("hi")}>
   确定
@@ -57,7 +57,7 @@ import { Button } from "@hyjkblj/button/react";
 
 ```vue
 <script setup lang="ts">
-import { Button } from "@hyjkblj/button/vue";
+import { Button } from "@hyjkblji/button/vue";
 </script>
 
 <template>

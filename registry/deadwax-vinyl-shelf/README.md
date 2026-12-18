@@ -16,7 +16,7 @@
 ## 安装
 
 ```bash
-pnpm add @hyjkblj/deadwax-vinyl-shelf gsap
+pnpm add @hyjkblji/deadwax-vinyl-shelf gsap
 ```
 
 peer 依赖是 `react >= 18` 与 `react-dom >= 18`。gsap 用了 `CustomEase` 插件，它随 gsap 主体分发、不需要额外付费。
@@ -26,7 +26,7 @@ peer 依赖是 `react >= 18` 与 `react-dom >= 18`。gsap 用了 `CustomEase` �
 ## 基础用法
 
 ```tsx
-import { DeadwaxVinylShelf } from "@hyjkblj/deadwax-vinyl-shelf";
+import { DeadwaxVinylShelf } from "@hyjkblji/deadwax-vinyl-shelf";
 
 export default function Page() {
   return <DeadwaxVinylShelf options={{ height: 720 }} />;
@@ -36,7 +36,7 @@ export default function Page() {
 传入自己的唱片数据：
 
 ```tsx
-import { DeadwaxVinylShelf, type DeadwaxRecord } from "@hyjkblj/deadwax-vinyl-shelf";
+import { DeadwaxVinylShelf, type DeadwaxRecord } from "@hyjkblji/deadwax-vinyl-shelf";
 
 const records: DeadwaxRecord[] = [
   {

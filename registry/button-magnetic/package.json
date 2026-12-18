@@ -1,5 +1,5 @@
 {
-  "name": "@hyjkblj/button-magnetic",
+  "name": "@hyjkblji/button-magnetic",
   "version": "0.1.0",
   "description": "磁吸按钮：光标靠近时按钮朝光标方向轻微位移，离开回弹。仅 React，依赖 motion 与 lucide-react。",
   "license": "MIT",

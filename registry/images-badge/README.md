@@ -16,7 +16,7 @@
 ## 安装
 
 ```bash
-pnpm add @hyjkblj/images-badge motion
+pnpm add @hyjkblji/images-badge motion
 ```
 
 单文件 178 行。
@@ -24,7 +24,7 @@ pnpm add @hyjkblj/images-badge motion
 ## 基础用法
 
 ```tsx
-import { ImagesBadge } from "@hyjkblj/images-badge";
+import { ImagesBadge } from "@hyjkblji/images-badge";
 
 <ImagesBadge
   text="Introducing Agenforce Marketing Template"

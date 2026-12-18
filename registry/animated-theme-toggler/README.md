@@ -18,7 +18,7 @@
 ## 安装
 
 ```bash
-pnpm add @hyjkblj/animated-theme-toggler lucide-react
+pnpm add @hyjkblji/animated-theme-toggler lucide-react
 ```
 
 前置条件：
@@ -29,7 +29,7 @@ pnpm add @hyjkblj/animated-theme-toggler lucide-react
 ## 基础用法
 
 ```tsx
-import { AnimatedThemeToggler } from "@hyjkblj/animated-theme-toggler";
+import { AnimatedThemeToggler } from "@hyjkblji/animated-theme-toggler";
 
 export function Header() {
   return (

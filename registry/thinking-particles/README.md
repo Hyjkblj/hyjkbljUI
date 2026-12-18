@@ -14,7 +14,7 @@
 ## 安装
 
 ```bash
-pnpm add @hyjkblj/thinking-particles
+pnpm add @hyjkblji/thinking-particles
 ```
 
 或者把 `registry/thinking-particles/` 下的四个文件放到同一目录：
@@ -23,7 +23,7 @@ pnpm add @hyjkblj/thinking-particles
 ## 基础用法
 
 ```tsx
-import { ThinkingParticles } from "@hyjkblj/thinking-particles";
+import { ThinkingParticles } from "@hyjkblji/thinking-particles";
 
 export function Demo() {
   return <ThinkingParticles options={{ height: 810 }} />;

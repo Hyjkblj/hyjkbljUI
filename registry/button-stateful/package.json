@@ -1,5 +1,5 @@
 {
-  "name": "@hyjkblj/button-stateful",
+  "name": "@hyjkblji/button-stateful",
   "version": "0.1.0",
   "description": "带状态切换的按钮：idle / loading / success / error 之间用模糊淡入切换，宽度自适应。仅 React。",
   "license": "MIT",

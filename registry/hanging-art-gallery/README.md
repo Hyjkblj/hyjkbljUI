@@ -14,7 +14,7 @@
 ## 安装
 
 ```bash
-pnpm add @hyjkblj/hanging-art-gallery hanging-gallery-three@npm:three@0.128.0
+pnpm add @hyjkblji/hanging-art-gallery hanging-gallery-three@npm:three@0.128.0
 ```
 
 或者把 `registry/hanging-art-gallery/` 下的四个文件放到同一目录：
@@ -26,7 +26,7 @@ pnpm add @hyjkblj/hanging-art-gallery hanging-gallery-three@npm:three@0.128.0
 ## 基础用法
 
 ```tsx
-import { HangingArtGallery } from "@hyjkblj/hanging-art-gallery";
+import { HangingArtGallery } from "@hyjkblji/hanging-art-gallery";
 
 export function Gallery() {
   return <HangingArtGallery options={{ height: 640, active: 2 }} />;

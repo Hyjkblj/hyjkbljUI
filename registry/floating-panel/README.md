@@ -16,7 +16,7 @@
 ## 安装
 
 ```bash
-pnpm add @hyjkblj/floating-panel motion lucide-react
+pnpm add @hyjkblji/floating-panel motion lucide-react
 ```
 
 样式只用 Tailwind 的 zinc 色板 + `dark:` 变体，**不需要 shadcn 的语义色变量**（`--primary` 之类）。
@@ -31,7 +31,7 @@ import {
   FloatingPanelBody,
   FloatingPanelFooter,
   FloatingPanelCloseButton,
-} from "@hyjkblj/floating-panel";
+} from "@hyjkblji/floating-panel";
 
 export function Actions() {
   return (

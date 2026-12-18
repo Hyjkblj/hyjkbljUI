@@ -1,5 +1,5 @@
 {
-  "name": "@hyjkblj/particle-scroll",
+  "name": "@hyjkblji/particle-scroll",
   "version": "0.1.0",
   "description": "滚动粒子重组：任意 HTML 内容滚动到视口某条线时，按行凝结成沙粒、再聚合成字。WebGL2 + HTML-in-Canvas，不支持时优雅降级。",
   "license": "MIT",

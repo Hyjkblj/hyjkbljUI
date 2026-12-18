@@ -1,5 +1,5 @@
 {
-  "name": "@hyjkblj/liquid-glass",
+  "name": "@hyjkblji/liquid-glass",
   "version": "0.1.0",
   "description": "液态玻璃材质：SVG 位移滤镜 + 背景模糊，可拖动的玻璃片。仅 React，零运行时依赖。",
   "license": "MIT",

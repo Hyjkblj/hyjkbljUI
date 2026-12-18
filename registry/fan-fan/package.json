@@ -1,5 +1,5 @@
 {
-  "name": "@hyjkblj/fan-fan",
+  "name": "@hyjkblji/fan-fan",
   "version": "0.1.0",
   "description": "伞状触须扇形：从源点长出 N 根贝塞尔触须，端点挂内容卡片，光点沿线脉冲。仅 React，零运行时依赖，自带 CSS 变量主题。",
   "license": "MIT",

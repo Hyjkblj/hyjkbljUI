@@ -16,7 +16,7 @@
 ## 安装
 
 ```bash
-pnpm add @hyjkblj/shared-layout-bg motion
+pnpm add @hyjkblji/shared-layout-bg motion
 ```
 
 3 个文件：`shared-layout-bg.tsx`（182L）+ `lib/{ease,utils}`。
@@ -24,7 +24,7 @@ pnpm add @hyjkblj/shared-layout-bg motion
 ## 基础用法
 
 ```tsx
-import { SharedLayoutBg } from "@hyjkblj/shared-layout-bg";
+import { SharedLayoutBg } from "@hyjkblji/shared-layout-bg";
 
 <SharedLayoutBg>
   {items.map((it) => (

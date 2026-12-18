@@ -24,14 +24,14 @@
 ### 方式一：装包（推荐）
 
 ```bash
-pnpm add @hyjkblj/canvas-text
+pnpm add @hyjkblji/canvas-text
 ```
 
 **Tailwind v4 必看**：类名写在包的 `dist` 里，v4 的自动扫描找不到它，必须在入口 CSS 里显式声明：
 
 ```css
 @import "tailwindcss";
-@source "../node_modules/@hyjkblj";
+@source "../node_modules/@hyjkblji";
 ```
 
 漏了这句，组件会看起来"完全没有样式"。

@@ -1,5 +1,5 @@
 {
-  "name": "@hyjkblj/background-cubes-grid",
+  "name": "@hyjkblji/background-cubes-grid",
   "version": "0.1.0",
   "description": "Three.js 立方体网格背景：等距或透视两版，波纹从指针扩散、可自动滴落涟漪。仅 React。",
   "license": "MIT",

@@ -18,7 +18,7 @@ macOS 那种 Dock：一排圆形图标，鼠标横向扫过去时，离光标最
 ### 方式一：装包（推荐）
 
 ```bash
-pnpm add @hyjkblj/floating-dock
+pnpm add @hyjkblji/floating-dock
 ```
 
 （会一并装上 `motion @tabler/icons-react`；它们是 peerDependency，装过一次就够）
@@ -27,7 +27,7 @@ pnpm add @hyjkblj/floating-dock
 
 ```css
 @import "tailwindcss";
-@source "../node_modules/@hyjkblj";
+@source "../node_modules/@hyjkblji";
 ```
 
 漏了这句，组件会看起来"完全没有样式"。

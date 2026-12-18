@@ -16,7 +16,7 @@
 ## 安装
 
 ```bash
-pnpm add @hyjkblj/wave-reveal motion
+pnpm add @hyjkblji/wave-reveal motion
 ```
 
 4 个文件：`wave-reveal.tsx`（734L）+ `lib/{ease,focusable,utils}`。
@@ -27,7 +27,7 @@ pnpm add @hyjkblj/wave-reveal motion
 
 ```tsx
 import { useRef, useState } from "react";
-import { WaveReveal } from "@hyjkblj/wave-reveal";
+import { WaveReveal } from "@hyjkblji/wave-reveal";
 
 const [sent, setSent] = useState(false);
 const sendRef = useRef<HTMLButtonElement>(null);

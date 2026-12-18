@@ -1,5 +1,5 @@
 {
-  "name": "@hyjkblj/overflow-actions",
+  "name": "@hyjkblji/overflow-actions",
   "version": "0.1.0",
   "description": "连体胶囊工具条：主操作常驻，点「更多」用弹簧展开次级操作。仅 React，依赖 motion 与 lucide-react。",
   "license": "MIT",

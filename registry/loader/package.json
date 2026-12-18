@@ -1,5 +1,5 @@
 {
-  "name": "@hyjkblj/loader",
+  "name": "@hyjkblji/loader",
   "version": "0.1.0",
   "description": "17 种变体的加载指示器：spinner / dots / bars / dot-matrix / dither / morph / comet / metaballs / newton / helix / percent / 5 种 ASCII。仅 React，依赖 motion。",
   "license": "MIT",

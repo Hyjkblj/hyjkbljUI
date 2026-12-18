@@ -18,7 +18,7 @@
 ## 安装
 
 ```bash
-pnpm add @hyjkblj/particle-scroll
+pnpm add @hyjkblji/particle-scroll
 ```
 
 或直接取源码：`registry/particle-scroll/particle-scroll.tsx`（981 行，单文件，零依赖）。
@@ -30,7 +30,7 @@ npx shadcn@latest add @canvas-ui/particle-scroll-react
 ## 基础用法
 
 ```tsx
-import { ParticleScroll } from "@hyjkblj/particle-scroll";
+import { ParticleScroll } from "@hyjkblji/particle-scroll";
 
 export default function App() {
   return (

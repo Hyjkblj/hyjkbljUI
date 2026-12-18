@@ -16,13 +16,13 @@ Demo 里三段分别是：`blurInUp` + 按字、`slideUp` + 按字、`scaleUp` +
 ## 安装
 
 ```bash
-pnpm add @hyjkblj/text-animate motion
+pnpm add @hyjkblji/text-animate motion
 ```
 
 ## 基础用法
 
 ```tsx
-import { TextAnimate } from "@hyjkblj/text-animate";
+import { TextAnimate } from "@hyjkblji/text-animate";
 
 export function Hero() {
   return (

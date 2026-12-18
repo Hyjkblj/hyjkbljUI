@@ -14,7 +14,7 @@
 ## 安装
 
 ```bash
-pnpm add @hyjkblj/apple-pro-display-xdr motion @tabler/icons-react
+pnpm add @hyjkblji/apple-pro-display-xdr motion @tabler/icons-react
 ```
 
 **3 个文件**（主文件 1129 行 + 两个替身）：
@@ -30,7 +30,7 @@ registry/apple-pro-display-xdr/
 ## 基础用法
 
 ```tsx
-import { AppleProDisplayXDR } from "@hyjkblj/apple-pro-display-xdr";
+import { AppleProDisplayXDR } from "@hyjkblji/apple-pro-display-xdr";
 
 // 用内置屏幕内容
 <AppleProDisplayXDR initialMode="gradient" />

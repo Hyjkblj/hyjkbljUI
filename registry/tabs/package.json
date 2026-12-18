@@ -1,5 +1,5 @@
 {
-  "name": "@hyjkblj/tabs",
+  "name": "@hyjkblji/tabs",
   "version": "0.1.0",
   "description": "弹簧指示器的标签页：pill / segment / underline 三种样式，可选图标，长列表横向滚动。仅 React。",
   "license": "MIT",

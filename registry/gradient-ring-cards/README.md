@@ -14,7 +14,7 @@
 ## 安装
 
 ```bash
-pnpm add @hyjkblj/gradient-ring-cards three gsap
+pnpm add @hyjkblji/gradient-ring-cards three gsap
 ```
 
 或者把 `registry/gradient-ring-cards/` 下的四个文件放到同一目录：
@@ -23,7 +23,7 @@ pnpm add @hyjkblj/gradient-ring-cards three gsap
 ## 基础用法
 
 ```tsx
-import { GradientRingCards } from "@hyjkblj/gradient-ring-cards";
+import { GradientRingCards } from "@hyjkblji/gradient-ring-cards";
 
 export function Cards() {
   return (

@@ -1,5 +1,5 @@
 {
-  "name": "@hyjkblj/select",
+  "name": "@hyjkblji/select",
   "version": "0.1.0",
   "description": "可组合的动画下拉选择：面板从触发器弹出并分离，另有 morph 变体（触发器长成面板）。含可关闭的 Web Audio 音效。",
   "license": "MIT",

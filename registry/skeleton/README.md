@@ -42,13 +42,13 @@ html.dark {
 用 `npx shadcn@latest add @coss/skeleton` 安装时，这些会自动写进你的 globals.css（registry 的 `cssVars` / `css` 字段）；手动拷源码的话要自己贴。
 
 ```bash
-pnpm add @hyjkblj/skeleton
+pnpm add @hyjkblji/skeleton
 ```
 
 ## 基础用法
 
 ```tsx
-import { Skeleton } from "@hyjkblj/skeleton";
+import { Skeleton } from "@hyjkblji/skeleton";
 
 export function CardSkeleton() {
   return (

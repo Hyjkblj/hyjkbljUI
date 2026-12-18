@@ -1,5 +1,5 @@
 {
-  "name": "@hyjkblj/deadwax-vinyl-shelf",
+  "name": "@hyjkblji/deadwax-vinyl-shelf",
   "version": "0.1.0",
   "description": "黑胶唱片货架：从货架抽出一张，唱片盘滑出，可切换成横向堆叠，背景随专辑色变化。React + GSAP，Shadow DOM 隔离。",
   "license": "MIT",

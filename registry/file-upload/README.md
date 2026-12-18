@@ -14,7 +14,7 @@
 ## 安装
 
 ```bash
-pnpm add @hyjkblj/file-upload @remixicon/react
+pnpm add @hyjkblji/file-upload @remixicon/react
 ```
 
 单文件约 370 行。**还需要 boardui 的主题令牌**，见下一节。
@@ -22,7 +22,7 @@ pnpm add @hyjkblj/file-upload @remixicon/react
 ## 基础用法
 
 ```tsx
-import { FileUpload } from "@hyjkblj/file-upload";
+import { FileUpload } from "@hyjkblji/file-upload";
 
 <FileUpload onUploadComplete={(file) => save(file)} />
 ```

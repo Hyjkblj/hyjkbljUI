@@ -14,7 +14,7 @@
 ## 安装
 
 ```bash
-pnpm add @hyjkblj/tabs motion lucide-react
+pnpm add @hyjkblji/tabs motion lucide-react
 ```
 
 8 个文件：`tabs.tsx`（707L）+ `lib/{ease,i18n,utils}` + 音效链路 `lib/{sound,audio-context}.tsx` 与 `lib/sounds/{select,engine}.ts`。
@@ -22,7 +22,7 @@ pnpm add @hyjkblj/tabs motion lucide-react
 ## 基础用法
 
 ```tsx
-import { Tabs, TabsList, TabsTrigger, TabsContent } from "@hyjkblj/tabs";
+import { Tabs, TabsList, TabsTrigger, TabsContent } from "@hyjkblji/tabs";
 
 <Tabs defaultValue="overview" variant="pill">
   <TabsList>

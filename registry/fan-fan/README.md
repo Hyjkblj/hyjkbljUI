@@ -18,14 +18,14 @@ Demo 里两组条目分两列，各用一个 `<FanFan>` 实例（每列 8 条，
 ## 安装
 
 ```bash
-pnpm add @hyjkblj/fan-fan
+pnpm add @hyjkblji/fan-fan
 ```
 
 **样式要单独引入一行。** 组件是强动效组件，样式放在独立的 `fan-fan.css` 里，而不是塞进 JS：
 
 ```ts
-import { FanFan } from "@hyjkblj/fan-fan";
-import "@hyjkblj/fan-fan/fan-fan.css";
+import { FanFan } from "@hyjkblji/fan-fan";
+import "@hyjkblji/fan-fan/fan-fan.css";
 ```
 
 > 为什么不改成 Tailwind：15 个 `--ff-*` 主题变量每个都要「宿主定义了就跟宿主走、没定义就用字面默认」，这种层层降级的写法用工具类表达不了。CSS 变量是它主题化能力的本体。
@@ -44,8 +44,8 @@ registry/fan-fan/
 
 ```tsx
 import { useState } from "react";
-import { FanFan, type FanItem } from "@hyjkblj/fan-fan";
-import "@hyjkblj/fan-fan/fan-fan.css";
+import { FanFan, type FanItem } from "@hyjkblji/fan-fan";
+import "@hyjkblji/fan-fan/fan-fan.css";
 
 const ITEMS: FanItem[] = [
   {
@@ -117,14 +117,14 @@ export function FanPage() {
 
 ### 纯函数与常量
 
-主入口一并导出，也可以从子路径取：`@hyjkblj/fan-fan/layout` / `@hyjkblj/fan-fan/params`。
+主入口一并导出，也可以从子路径取：`@hyjkblji/fan-fan/layout` / `@hyjkblji/fan-fan/params`。
 
 ```ts
-import { layoutFan } from "@hyjkblj/fan-fan";
+import { layoutFan } from "@hyjkblji/fan-fan";
 // layoutFan({count, height, centerY, gapMin, gapMax})
 //   -> { ys: number[]; gap: number; scroll: boolean; totalHeight: number }
 
-import { SPRING, THREAD, PULSE, CARD, spring, bez, enterDelayMs } from "@hyjkblj/fan-fan";
+import { SPRING, THREAD, PULSE, CARD, spring, bez, enterDelayMs } from "@hyjkblji/fan-fan";
 ```
 
 `layoutFan` 是纯函数，只算纵向落位，可以脱离组件单独调用（用它反推 `centerY` 很好使，见第 7 节）。

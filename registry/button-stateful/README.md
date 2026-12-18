@@ -14,7 +14,7 @@
 ## 安装
 
 ```bash
-pnpm add @hyjkblj/button-stateful motion lucide-react
+pnpm add @hyjkblji/button-stateful motion lucide-react
 ```
 
 **9 个文件**（只保留 stateful 链路）：
@@ -30,7 +30,7 @@ registry/button-stateful/
 
 ```tsx
 import { useState } from "react";
-import { StatefulButton, type ButtonState } from "@hyjkblj/button-stateful";
+import { StatefulButton, type ButtonState } from "@hyjkblji/button-stateful";
 
 const [state, setState] = useState<ButtonState>("idle");
 
@@ -77,7 +77,7 @@ const [state, setState] = useState<ButtonState>("idle");
 - **loading 时自动 `disabled`**，避免重复点击；success / error 态**不会**自动禁用，需要的话自己传 `disabled`。
 - **宽度会随文案变化**，一排放多个按钮时，状态切换会让邻居位置跳动。介意的话给按钮固定 `className="w-40"`。
 - **音效引擎占 450 行**（`engine.ts` + `audio-context.ts`），只为 `sound` 一个 prop 服务，不用可整组删掉。
-- **和 `@hyjkblj/button-magnetic` 共用同一份 `base.tsx`**，但两个包各自带一份副本——registry 是"装哪个用哪个"的模型，重复是刻意的。
+- **和 `@hyjkblji/button-magnetic` 共用同一份 `base.tsx`**，但两个包各自带一份副本——registry 是"装哪个用哪个"的模型，重复是刻意的。
 - 无障碍：loading 时按钮被禁用但**没有 `aria-busy`**，屏幕阅读器不会播报"正在加载"。需要的话在外层补 `aria-live`。
 
 ## 变更记录

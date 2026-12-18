@@ -14,7 +14,7 @@
 ## 安装
 
 ```bash
-pnpm add @hyjkblj/card-swap
+pnpm add @hyjkblji/card-swap
 ```
 
 或者把 `registry/card-swap/` 下的四个文件放到同一目录：
@@ -23,7 +23,7 @@ pnpm add @hyjkblj/card-swap
 ## 基础用法
 
 ```tsx
-import { CardSwap } from "@hyjkblj/card-swap";
+import { CardSwap } from "@hyjkblji/card-swap";
 
 export function Cards() {
   return <CardSwap options={{ height: 420, auto: true, every: 4 }} />;

@@ -12,7 +12,7 @@
 ## 安装
 
 ```bash
-pnpm add @hyjkblj/ascii-sharks
+pnpm add @hyjkblji/ascii-sharks
 ```
 
 **四个交付文件**：
@@ -28,7 +28,7 @@ registry/ascii-sharks/
 ## 基础用法
 
 ```tsx
-import { AsciiSharks } from "@hyjkblj/ascii-sharks";
+import { AsciiSharks } from "@hyjkblji/ascii-sharks";
 
 export default function App() {
   return <AsciiSharks />;

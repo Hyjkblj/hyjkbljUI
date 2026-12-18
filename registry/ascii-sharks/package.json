@@ -1,5 +1,5 @@
 {
-  "name": "@hyjkblj/ascii-sharks",
+  "name": "@hyjkblji/ascii-sharks",
   "version": "0.1.0",
   "description": "字符鲨鱼与鱼群：8 种鲨鱼在 Canvas 2D 字符网格里游动、追逐成群小鱼。零依赖，六框架入口。",
   "license": "MIT",

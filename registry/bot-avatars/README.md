@@ -24,7 +24,7 @@
 ## 安装
 
 ```bash
-pnpm add @hyjkblj/bot-avatars
+pnpm add @hyjkblji/bot-avatars
 ```
 
 **四个文件**：
@@ -42,7 +42,7 @@ Vue / Svelte / Solid / Preact / Vanilla 各有一个入口文件，共享同一�
 ## 基础用法
 
 ```tsx
-import { BotAvatars } from "@hyjkblj/bot-avatars";
+import { BotAvatars } from "@hyjkblji/bot-avatars";
 
 export default function App() {
   return <BotAvatars />;

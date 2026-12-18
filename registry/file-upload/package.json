@@ -1,5 +1,5 @@
 {
-  "name": "@hyjkblj/file-upload",
+  "name": "@hyjkblji/file-upload",
   "version": "0.1.0",
   "description": "拖放上传：键盘可访问、扩展名与大小校验、四周环形进度、完成回调。仅 React。",
   "license": "MIT",

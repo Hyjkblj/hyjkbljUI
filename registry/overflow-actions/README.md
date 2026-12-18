@@ -16,7 +16,7 @@
 ## 安装
 
 ```bash
-pnpm add @hyjkblj/overflow-actions motion lucide-react
+pnpm add @hyjkblji/overflow-actions motion lucide-react
 ```
 
 **5 个文件**：
@@ -35,7 +35,7 @@ registry/overflow-actions/
 
 ```tsx
 import { CalendarClock, Eye, GitBranch, Pin } from "lucide-react";
-import { OverflowActions, type OverflowActionItem } from "@hyjkblj/overflow-actions";
+import { OverflowActions, type OverflowActionItem } from "@hyjkblji/overflow-actions";
 
 const primary: OverflowActionItem[] = [
   { id: "preview", label: "预览", icon: <Eye className="h-4 w-4" /> },

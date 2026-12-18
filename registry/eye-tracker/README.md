@@ -14,7 +14,7 @@
 ## 安装
 
 ```bash
-pnpm add @hyjkblj/eye-tracker
+pnpm add @hyjkblji/eye-tracker
 ```
 
 单文件 518 行，外加 90 行 CSS（见下方「样式与主题」）。
@@ -22,7 +22,7 @@ pnpm add @hyjkblj/eye-tracker
 ## 基础用法
 
 ```tsx
-import { EyeTracker } from "@hyjkblj/eye-tracker";
+import { EyeTracker } from "@hyjkblji/eye-tracker";
 
 <EyeTracker size={100} shape="Cube" eyes="Slant" />
 ```

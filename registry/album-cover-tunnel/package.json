@@ -1,5 +1,5 @@
 {
-  "name": "@hyjkblj/album-cover-tunnel",
+  "name": "@hyjkblji/album-cover-tunnel",
   "version": "0.1.0",
   "description": "3D 唱片封套隧道：滚轮 / 上下拖动穿行，悬停吸起，点击飞入中央，方向键切换，空格暂停。内置 55 张封面（base64 内嵌）。React + Three.js，Shadow DOM 隔离。",
   "license": "MIT",

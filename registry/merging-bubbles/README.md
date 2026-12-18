@@ -14,7 +14,7 @@
 ## 安装
 
 ```bash
-pnpm add @hyjkblj/merging-bubbles
+pnpm add @hyjkblji/merging-bubbles
 ```
 
 单文件 208 行，零运行时依赖。
@@ -22,7 +22,7 @@ pnpm add @hyjkblj/merging-bubbles
 ## 基础用法
 
 ```tsx
-import { MergingBubbles, NextLogo, VercelLogo } from "@hyjkblj/merging-bubbles";
+import { MergingBubbles, NextLogo, VercelLogo } from "@hyjkblji/merging-bubbles";
 
 <MergingBubbles size="md" startIcon={<NextLogo />} endIcon={<VercelLogo />} />
 ```

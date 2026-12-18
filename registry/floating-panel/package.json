@@ -1,5 +1,5 @@
 {
-  "name": "@hyjkblj/floating-panel",
+  "name": "@hyjkblji/floating-panel",
   "version": "0.1.0",
   "description": "从触发按钮位置展开的浮动面板，layoutId 形变 + 模糊遮罩。仅 React，依赖 motion 与 lucide-react。",
   "license": "MIT",

@@ -9,50 +9,50 @@
 
 | # | 组件 | 包名 | 框架 | 依赖 | 状态 | 文档 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | MacbookScroll 笔记本滚动 | `@hyjkblj/macbook-scroll` | React | motion, @tabler/icons-react | experimental | [文档](../registry/macbook-scroll/README.md) |
-| 02 | CanvasText 画布扫线文字 | `@hyjkblj/canvas-text` | React | 无 | experimental | [文档](../registry/canvas-text/README.md) |
-| 03 | WobbleCard 摇摆卡片 | `@hyjkblj/wobble-card` | React | motion（可拆） | experimental | [文档](../registry/wobble-card/README.md) |
-| 04 | TypewriterEffect 打字机 | `@hyjkblj/typewriter-effect` | React | motion | experimental | [文档](../registry/typewriter-effect/README.md) |
-| 05 | FloatingDock 浮动 Dock | `@hyjkblj/floating-dock` | React | motion, @tabler/icons-react | experimental | [文档](../registry/floating-dock/README.md) |
-| 06 | AnimatedThemeToggler 动画主题切换 | `@hyjkblj/animated-theme-toggler` | React | lucide-react | experimental | [文档](../registry/animated-theme-toggler/README.md) |
-| 07 | TextAnimate 文字出场动画 | `@hyjkblj/text-animate` | React | motion | experimental | [文档](../registry/text-animate/README.md) |
-| 08 | Skeleton 骨架屏 | `@hyjkblj/skeleton` | React | 无 | experimental | [文档](../registry/skeleton/README.md) |
-| 09 | FloatingPanel 浮动面板 | `@hyjkblj/floating-panel` | React | motion, lucide-react | experimental | [文档](../registry/floating-panel/README.md) |
-| 10 | Select 动画下拉选择 | `@hyjkblj/select` | React | motion, lucide-react | experimental | [文档](../registry/select/README.md) |
-| 11 | ExpandableActionBar 可展开工具条 | `@hyjkblj/expandable-action-bar` | React | motion, lucide-react | experimental | [文档](../registry/expandable-action-bar/README.md) |
-| 12 | MorphingSearch 形变搜索 | `@hyjkblj/morphing-search` | React | motion, lucide-react | experimental | [文档](../registry/morphing-search/README.md) |
-| 13 | OverflowActions 溢出操作条 | `@hyjkblj/overflow-actions` | React | motion, lucide-react | experimental | [文档](../registry/overflow-actions/README.md) |
-| 14 | HeroVideoDialog 视频弹窗 | `@hyjkblj/hero-video-dialog` | React | motion, lucide-react | experimental | [文档](../registry/hero-video-dialog/README.md) |
-| 15 | LiquidGlass 液态玻璃 | `@hyjkblj/liquid-glass` | React | 无 | experimental | [文档](../registry/liquid-glass/README.md) |
-| 16 | MergingBubbles 融合气泡 | `@hyjkblj/merging-bubbles` | React | 无 | experimental | [文档](../registry/merging-bubbles/README.md) |
-| 17 | AppleProDisplayXDR 显示器 | `@hyjkblj/apple-pro-display-xdr` | React | motion, @tabler/icons-react | experimental | [文档](../registry/apple-pro-display-xdr/README.md) |
-| 18 | ImagesBadge 图片堆徽章 | `@hyjkblj/images-badge` | React | motion | experimental | [文档](../registry/images-badge/README.md) |
-| 19 | MagneticButton 磁吸按钮 | `@hyjkblj/button-magnetic` | React | motion, lucide-react | experimental | [文档](../registry/button-magnetic/README.md) |
-| 20 | StatefulButton 状态按钮 | `@hyjkblj/button-stateful` | React | motion, lucide-react | experimental | [文档](../registry/button-stateful/README.md) |
-| 21 | Button 基础按钮 | `@hyjkblj/button-base` | React | motion, lucide-react | experimental | [文档](../registry/button-base/README.md) |
-| 22 | Loader 加载指示器 | `@hyjkblj/loader` | React | motion | experimental | [文档](../registry/loader/README.md) |
-| 23 | MultiSelect 多选下拉 | `@hyjkblj/multi-select` | React | motion, lucide-react | experimental | [文档](../registry/multi-select/README.md) |
-| 24 | SharedLayoutBg 共享布局高亮 | `@hyjkblj/shared-layout-bg` | React | motion | experimental | [文档](../registry/shared-layout-bg/README.md) |
-| 25 | SortableList 拖拽排序列表 | `@hyjkblj/sortable-stack` | React | motion, lucide-react | experimental | [文档](../registry/sortable-stack/README.md) |
-| 26 | Tabs 标签页 | `@hyjkblj/tabs` | React | motion, lucide-react | experimental | [文档](../registry/tabs/README.md) |
-| 27 | WaveReveal 波纹转场 | `@hyjkblj/wave-reveal` | React | motion | experimental | [文档](../registry/wave-reveal/README.md) |
-| 28 | BackgroundCubesGrid 立方体网格 | `@hyjkblj/background-cubes-grid` | React | three, motion | experimental | [文档](../registry/background-cubes-grid/README.md) |
-| 29 | FileUpload 文件上传 | `@hyjkblj/file-upload` | React | @remixicon/react | experimental | [文档](../registry/file-upload/README.md) |
-| 30 | Chip 标签 | `@hyjkblj/chip` | React | 无 | experimental | [文档](../registry/chip/README.md) |
-| 31 | CloseButton 关闭按钮 | `@hyjkblj/close-button` | React | 无 | experimental | [文档](../registry/close-button/README.md) |
-| 32 | EyeTracker 眼球追踪 | `@hyjkblj/eye-tracker` | React | 无 | experimental | [文档](../registry/eye-tracker/README.md) |
-| 33 | LiquidCallCta 液态预约按钮 | `@hyjkblj/liquid-call-cta` | React + 5 个框架入口 | 无 | experimental | [文档](../registry/liquid-call-cta/README.md) |
-| 34 | BotAvatars 智能体表情头像 | `@hyjkblj/bot-avatars` | React + 5 个框架入口 | 无 | experimental | [文档](../registry/bot-avatars/README.md) |
-| 36 | ParticleScroll 滚动粒子重组 | `@hyjkblj/particle-scroll` | React | 无 | experimental | [文档](../registry/particle-scroll/README.md) |
-| 37 | AsciiSharks 字符鲨鱼与鱼群 | `@hyjkblj/ascii-sharks` | React + 5 个框架入口 | 无 | experimental | [文档](../registry/ascii-sharks/README.md) |
-| 35 | FanFan 伞状触须扇形 | `@hyjkblj/fan-fan` | React | 无 | experimental | [文档](../registry/fan-fan/README.md) |
-| 38 | DeadwaxVinylShelf 黑胶唱片货架 | `@hyjkblj/deadwax-vinyl-shelf` | React | gsap | experimental | [文档](../registry/deadwax-vinyl-shelf/README.md) |
-| 39 | HangingArtGallery 3D 悬挂艺术展厅 | `@hyjkblj/hanging-art-gallery` | React | hanging-gallery-three | experimental | [文档](../registry/hanging-art-gallery/README.md) |
-| 40 | AlbumCoverTunnel 3D 唱片封套隧道 | `@hyjkblj/album-cover-tunnel` | React | three | experimental | [文档](../registry/album-cover-tunnel/README.md) |
-| 41 | GradientRingCards 渐变环形卡片 | `@hyjkblj/gradient-ring-cards` | React | three, gsap | experimental | [文档](../registry/gradient-ring-cards/README.md) |
-| 42 | CardSwap 卡片交换 | `@hyjkblj/card-swap` | React | 无 | experimental | [文档](../registry/card-swap/README.md) |
-| 43 | ThinkingParticles 思考粒子 | `@hyjkblj/thinking-particles` | React | 无 | experimental | [文档](../registry/thinking-particles/README.md) |
-| 44 | CrumpledPaper 揉皱的纸 | `@hyjkblj/crumpled-paper` | React | 无 | experimental | [文档](../registry/crumpled-paper/README.md) |
+| 01 | MacbookScroll 笔记本滚动 | `@hyjkblji/macbook-scroll` | React | motion, @tabler/icons-react | experimental | [文档](../registry/macbook-scroll/README.md) |
+| 02 | CanvasText 画布扫线文字 | `@hyjkblji/canvas-text` | React | 无 | experimental | [文档](../registry/canvas-text/README.md) |
+| 03 | WobbleCard 摇摆卡片 | `@hyjkblji/wobble-card` | React | motion（可拆） | experimental | [文档](../registry/wobble-card/README.md) |
+| 04 | TypewriterEffect 打字机 | `@hyjkblji/typewriter-effect` | React | motion | experimental | [文档](../registry/typewriter-effect/README.md) |
+| 05 | FloatingDock 浮动 Dock | `@hyjkblji/floating-dock` | React | motion, @tabler/icons-react | experimental | [文档](../registry/floating-dock/README.md) |
+| 06 | AnimatedThemeToggler 动画主题切换 | `@hyjkblji/animated-theme-toggler` | React | lucide-react | experimental | [文档](../registry/animated-theme-toggler/README.md) |
+| 07 | TextAnimate 文字出场动画 | `@hyjkblji/text-animate` | React | motion | experimental | [文档](../registry/text-animate/README.md) |
+| 08 | Skeleton 骨架屏 | `@hyjkblji/skeleton` | React | 无 | experimental | [文档](../registry/skeleton/README.md) |
+| 09 | FloatingPanel 浮动面板 | `@hyjkblji/floating-panel` | React | motion, lucide-react | experimental | [文档](../registry/floating-panel/README.md) |
+| 10 | Select 动画下拉选择 | `@hyjkblji/select` | React | motion, lucide-react | experimental | [文档](../registry/select/README.md) |
+| 11 | ExpandableActionBar 可展开工具条 | `@hyjkblji/expandable-action-bar` | React | motion, lucide-react | experimental | [文档](../registry/expandable-action-bar/README.md) |
+| 12 | MorphingSearch 形变搜索 | `@hyjkblji/morphing-search` | React | motion, lucide-react | experimental | [文档](../registry/morphing-search/README.md) |
+| 13 | OverflowActions 溢出操作条 | `@hyjkblji/overflow-actions` | React | motion, lucide-react | experimental | [文档](../registry/overflow-actions/README.md) |
+| 14 | HeroVideoDialog 视频弹窗 | `@hyjkblji/hero-video-dialog` | React | motion, lucide-react | experimental | [文档](../registry/hero-video-dialog/README.md) |
+| 15 | LiquidGlass 液态玻璃 | `@hyjkblji/liquid-glass` | React | 无 | experimental | [文档](../registry/liquid-glass/README.md) |
+| 16 | MergingBubbles 融合气泡 | `@hyjkblji/merging-bubbles` | React | 无 | experimental | [文档](../registry/merging-bubbles/README.md) |
+| 17 | AppleProDisplayXDR 显示器 | `@hyjkblji/apple-pro-display-xdr` | React | motion, @tabler/icons-react | experimental | [文档](../registry/apple-pro-display-xdr/README.md) |
+| 18 | ImagesBadge 图片堆徽章 | `@hyjkblji/images-badge` | React | motion | experimental | [文档](../registry/images-badge/README.md) |
+| 19 | MagneticButton 磁吸按钮 | `@hyjkblji/button-magnetic` | React | motion, lucide-react | experimental | [文档](../registry/button-magnetic/README.md) |
+| 20 | StatefulButton 状态按钮 | `@hyjkblji/button-stateful` | React | motion, lucide-react | experimental | [文档](../registry/button-stateful/README.md) |
+| 21 | Button 基础按钮 | `@hyjkblji/button-base` | React | motion, lucide-react | experimental | [文档](../registry/button-base/README.md) |
+| 22 | Loader 加载指示器 | `@hyjkblji/loader` | React | motion | experimental | [文档](../registry/loader/README.md) |
+| 23 | MultiSelect 多选下拉 | `@hyjkblji/multi-select` | React | motion, lucide-react | experimental | [文档](../registry/multi-select/README.md) |
+| 24 | SharedLayoutBg 共享布局高亮 | `@hyjkblji/shared-layout-bg` | React | motion | experimental | [文档](../registry/shared-layout-bg/README.md) |
+| 25 | SortableList 拖拽排序列表 | `@hyjkblji/sortable-stack` | React | motion, lucide-react | experimental | [文档](../registry/sortable-stack/README.md) |
+| 26 | Tabs 标签页 | `@hyjkblji/tabs` | React | motion, lucide-react | experimental | [文档](../registry/tabs/README.md) |
+| 27 | WaveReveal 波纹转场 | `@hyjkblji/wave-reveal` | React | motion | experimental | [文档](../registry/wave-reveal/README.md) |
+| 28 | BackgroundCubesGrid 立方体网格 | `@hyjkblji/background-cubes-grid` | React | three, motion | experimental | [文档](../registry/background-cubes-grid/README.md) |
+| 29 | FileUpload 文件上传 | `@hyjkblji/file-upload` | React | @remixicon/react | experimental | [文档](../registry/file-upload/README.md) |
+| 30 | Chip 标签 | `@hyjkblji/chip` | React | 无 | experimental | [文档](../registry/chip/README.md) |
+| 31 | CloseButton 关闭按钮 | `@hyjkblji/close-button` | React | 无 | experimental | [文档](../registry/close-button/README.md) |
+| 32 | EyeTracker 眼球追踪 | `@hyjkblji/eye-tracker` | React | 无 | experimental | [文档](../registry/eye-tracker/README.md) |
+| 33 | LiquidCallCta 液态预约按钮 | `@hyjkblji/liquid-call-cta` | React + 5 个框架入口 | 无 | experimental | [文档](../registry/liquid-call-cta/README.md) |
+| 34 | BotAvatars 智能体表情头像 | `@hyjkblji/bot-avatars` | React + 5 个框架入口 | 无 | experimental | [文档](../registry/bot-avatars/README.md) |
+| 36 | ParticleScroll 滚动粒子重组 | `@hyjkblji/particle-scroll` | React | 无 | experimental | [文档](../registry/particle-scroll/README.md) |
+| 37 | AsciiSharks 字符鲨鱼与鱼群 | `@hyjkblji/ascii-sharks` | React + 5 个框架入口 | 无 | experimental | [文档](../registry/ascii-sharks/README.md) |
+| 35 | FanFan 伞状触须扇形 | `@hyjkblji/fan-fan` | React | 无 | experimental | [文档](../registry/fan-fan/README.md) |
+| 38 | DeadwaxVinylShelf 黑胶唱片货架 | `@hyjkblji/deadwax-vinyl-shelf` | React | gsap | experimental | [文档](../registry/deadwax-vinyl-shelf/README.md) |
+| 39 | HangingArtGallery 3D 悬挂艺术展厅 | `@hyjkblji/hanging-art-gallery` | React | hanging-gallery-three | experimental | [文档](../registry/hanging-art-gallery/README.md) |
+| 40 | AlbumCoverTunnel 3D 唱片封套隧道 | `@hyjkblji/album-cover-tunnel` | React | three | experimental | [文档](../registry/album-cover-tunnel/README.md) |
+| 41 | GradientRingCards 渐变环形卡片 | `@hyjkblji/gradient-ring-cards` | React | three, gsap | experimental | [文档](../registry/gradient-ring-cards/README.md) |
+| 42 | CardSwap 卡片交换 | `@hyjkblji/card-swap` | React | 无 | experimental | [文档](../registry/card-swap/README.md) |
+| 43 | ThinkingParticles 思考粒子 | `@hyjkblji/thinking-particles` | React | 无 | experimental | [文档](../registry/thinking-particles/README.md) |
+| 44 | CrumpledPaper 揉皱的纸 | `@hyjkblji/crumpled-paper` | React | 无 | experimental | [文档](../registry/crumpled-paper/README.md) |
 
 **状态说明**：`experimental` → 能用，API 可能变；`stable` → 推荐使用；`deprecated` → 准备移除。
 
@@ -66,10 +66,10 @@
 
 | 项 | 值 |
 | --- | --- |
-| 包名 | `@hyjkblj/macbook-scroll` |
+| 包名 | `@hyjkblji/macbook-scroll` |
 | 框架 / 状态 | React · experimental |
 | 依赖 | `motion`、`@tabler/icons-react` |
-| 安装 | `pnpm add @hyjkblj/macbook-scroll` |
+| 安装 | `pnpm add @hyjkblji/macbook-scroll` |
 | 文档 | [registry/macbook-scroll/README.md](../registry/macbook-scroll/README.md) |
 | 源码 | [macbook-scroll.tsx](../registry/macbook-scroll/macbook-scroll.tsx) |
 | 效果图 | [docs/images/macbook-scroll.png](images/macbook-scroll.png) |
@@ -85,10 +85,10 @@
 
 | 项 | 值 |
 | --- | --- |
-| 包名 | `@hyjkblj/canvas-text` |
+| 包名 | `@hyjkblji/canvas-text` |
 | 框架 / 状态 | React · experimental |
 | 依赖 | 无（只需 `react` 与包内自带的 `cn`） |
-| 安装 | `pnpm add @hyjkblj/canvas-text` |
+| 安装 | `pnpm add @hyjkblji/canvas-text` |
 | 文档 | [registry/canvas-text/README.md](../registry/canvas-text/README.md) |
 | 源码 | [canvas-text.tsx](../registry/canvas-text/canvas-text.tsx) |
 | 效果图 | [docs/images/canvas-text.png](images/canvas-text.png) |
@@ -104,10 +104,10 @@
 
 | 项 | 值 |
 | --- | --- |
-| 包名 | `@hyjkblj/wobble-card` |
+| 包名 | `@hyjkblji/wobble-card` |
 | 框架 / 状态 | React · experimental |
 | 依赖 | `motion`（实际可拆掉，见文档注意事项） |
-| 安装 | `pnpm add @hyjkblj/wobble-card` |
+| 安装 | `pnpm add @hyjkblji/wobble-card` |
 | 文档 | [registry/wobble-card/README.md](../registry/wobble-card/README.md) |
 | 源码 | [wobble-card.tsx](../registry/wobble-card/wobble-card.tsx) |
 | 效果图 | [docs/images/wobble-card.png](images/wobble-card.png) |
@@ -123,10 +123,10 @@
 
 | 项 | 值 |
 | --- | --- |
-| 包名 | `@hyjkblj/typewriter-effect` |
+| 包名 | `@hyjkblji/typewriter-effect` |
 | 框架 / 状态 | React · experimental |
 | 依赖 | `motion` |
-| 安装 | `pnpm add @hyjkblj/typewriter-effect` |
+| 安装 | `pnpm add @hyjkblji/typewriter-effect` |
 | 文档 | [registry/typewriter-effect/README.md](../registry/typewriter-effect/README.md) |
 | 源码 | [typewriter-effect.tsx](../registry/typewriter-effect/typewriter-effect.tsx) |
 | 效果图 | [docs/images/typewriter-effect.png](images/typewriter-effect.png) |
@@ -142,10 +142,10 @@ macOS 那种 Dock：鼠标横向扫过时，离光标最近的图标被弹簧放
 
 | 项 | 值 |
 | --- | --- |
-| 包名 | `@hyjkblj/floating-dock` |
+| 包名 | `@hyjkblji/floating-dock` |
 | 框架 / 状态 | React · experimental |
 | 依赖 | `motion`、`@tabler/icons-react` |
-| 安装 | `pnpm add @hyjkblj/floating-dock` |
+| 安装 | `pnpm add @hyjkblji/floating-dock` |
 | 文档 | [registry/floating-dock/README.md](../registry/floating-dock/README.md) |
 | 源码 | [floating-dock.tsx](../registry/floating-dock/floating-dock.tsx) |
 | 效果图 | [docs/images/floating-dock.png](images/floating-dock.png) |
@@ -161,10 +161,10 @@ macOS 那种 Dock：鼠标横向扫过时，离光标最近的图标被弹簧放
 
 | 项 | 值 |
 | --- | --- |
-| 包名 | `@hyjkblj/animated-theme-toggler` |
+| 包名 | `@hyjkblji/animated-theme-toggler` |
 | 框架 / 状态 | React · experimental |
 | 依赖 | `lucide-react` |
-| 安装 | `pnpm add @hyjkblj/animated-theme-toggler lucide-react` |
+| 安装 | `pnpm add @hyjkblji/animated-theme-toggler lucide-react` |
 | 文档 | [registry/animated-theme-toggler/README.md](../registry/animated-theme-toggler/README.md) |
 | 源码 | [animated-theme-toggler.tsx](../registry/animated-theme-toggler/animated-theme-toggler.tsx) |
 | 效果图 | [docs/images/animated-theme-toggler.png](images/animated-theme-toggler.png) |
@@ -180,10 +180,10 @@ macOS 那种 Dock：鼠标横向扫过时，离光标最近的图标被弹簧放
 
 | 项 | 值 |
 | --- | --- |
-| 包名 | `@hyjkblj/text-animate` |
+| 包名 | `@hyjkblji/text-animate` |
 | 框架 / 状态 | React · experimental |
 | 依赖 | `motion` |
-| 安装 | `pnpm add @hyjkblj/text-animate motion` |
+| 安装 | `pnpm add @hyjkblji/text-animate motion` |
 | 文档 | [registry/text-animate/README.md](../registry/text-animate/README.md) |
 | 源码 | [text-animate.tsx](../registry/text-animate/text-animate.tsx) |
 | 效果图 | [docs/images/text-animate.png](images/text-animate.png) |
@@ -199,10 +199,10 @@ macOS 那种 Dock：鼠标横向扫过时，离光标最近的图标被弹簧放
 
 | 项 | 值 |
 | --- | --- |
-| 包名 | `@hyjkblj/skeleton` |
+| 包名 | `@hyjkblji/skeleton` |
 | 框架 / 状态 | React · experimental |
 | 依赖 | 无（需 Tailwind v4 的 `--color-muted` 与 `--animate-skeleton`） |
-| 安装 | `pnpm add @hyjkblj/skeleton` |
+| 安装 | `pnpm add @hyjkblji/skeleton` |
 | 文档 | [registry/skeleton/README.md](../registry/skeleton/README.md) |
 | 源码 | [skeleton.tsx](../registry/skeleton/skeleton.tsx) |
 | 效果图 | [docs/images/skeleton.png](images/skeleton.png) |
@@ -218,10 +218,10 @@ macOS 那种 Dock：鼠标横向扫过时，离光标最近的图标被弹簧放
 
 | 项 | 值 |
 | --- | --- |
-| 包名 | `@hyjkblj/floating-panel` |
+| 包名 | `@hyjkblji/floating-panel` |
 | 框架 / 状态 | React · experimental |
 | 依赖 | `motion`、`lucide-react` |
-| 安装 | `pnpm add @hyjkblj/floating-panel motion lucide-react` |
+| 安装 | `pnpm add @hyjkblji/floating-panel motion lucide-react` |
 | 文档 | [registry/floating-panel/README.md](../registry/floating-panel/README.md) |
 | 源码 | [floating-panel.tsx](../registry/floating-panel/floating-panel.tsx) |
 | 效果图 | [docs/images/floating-panel.png](images/floating-panel.png) |
@@ -237,10 +237,10 @@ macOS 那种 Dock：鼠标横向扫过时，离光标最近的图标被弹簧放
 
 | 项 | 值 |
 | --- | --- |
-| 包名 | `@hyjkblj/select`（morph 走 `/morph` 子路径） |
+| 包名 | `@hyjkblji/select`（morph 走 `/morph` 子路径） |
 | 框架 / 状态 | React · experimental |
 | 依赖 | `motion`、`lucide-react` |
-| 安装 | `pnpm add @hyjkblj/select motion lucide-react` |
+| 安装 | `pnpm add @hyjkblji/select motion lucide-react` |
 | 文档 | [registry/select/README.md](../registry/select/README.md) |
 | 源码 | [select.tsx](../registry/select/select.tsx) · [select-morph.tsx](../registry/select/select-morph.tsx) |
 | 效果图 | [docs/images/select.png](images/select.png) |
@@ -256,10 +256,10 @@ macOS 那种 Dock：鼠标横向扫过时，离光标最近的图标被弹簧放
 
 | 项 | 值 |
 | --- | --- |
-| 包名 | `@hyjkblj/expandable-action-bar` |
+| 包名 | `@hyjkblji/expandable-action-bar` |
 | 框架 / 状态 | React · experimental |
 | 依赖 | `motion`、`lucide-react` |
-| 安装 | `pnpm add @hyjkblj/expandable-action-bar motion lucide-react` |
+| 安装 | `pnpm add @hyjkblji/expandable-action-bar motion lucide-react` |
 | 文档 | [registry/expandable-action-bar/README.md](../registry/expandable-action-bar/README.md) |
 | 源码 | [expandable-action-bar.tsx](../registry/expandable-action-bar/expandable-action-bar.tsx) |
 | 效果图 | [docs/images/expandable-action-bar.png](images/expandable-action-bar.png) |
@@ -275,10 +275,10 @@ macOS 那种 Dock：鼠标横向扫过时，离光标最近的图标被弹簧放
 
 | 项 | 值 |
 | --- | --- |
-| 包名 | `@hyjkblj/morphing-search` |
+| 包名 | `@hyjkblji/morphing-search` |
 | 框架 / 状态 | React · experimental |
 | 依赖 | `motion`、`lucide-react` |
-| 安装 | `pnpm add @hyjkblj/morphing-search motion lucide-react` |
+| 安装 | `pnpm add @hyjkblji/morphing-search motion lucide-react` |
 | 文档 | [registry/morphing-search/README.md](../registry/morphing-search/README.md) |
 | 源码 | [morphing-search.tsx](../registry/morphing-search/morphing-search.tsx) |
 | 效果图 | [docs/images/morphing-search.png](images/morphing-search.png) |
@@ -294,10 +294,10 @@ macOS 那种 Dock：鼠标横向扫过时，离光标最近的图标被弹簧放
 
 | 项 | 值 |
 | --- | --- |
-| 包名 | `@hyjkblj/overflow-actions` |
+| 包名 | `@hyjkblji/overflow-actions` |
 | 框架 / 状态 | React · experimental |
 | 依赖 | `motion`、`lucide-react` |
-| 安装 | `pnpm add @hyjkblj/overflow-actions motion lucide-react` |
+| 安装 | `pnpm add @hyjkblji/overflow-actions motion lucide-react` |
 | 文档 | [registry/overflow-actions/README.md](../registry/overflow-actions/README.md) |
 | 源码 | [overflow-actions.tsx](../registry/overflow-actions/overflow-actions.tsx) |
 | 效果图 | [docs/images/overflow-actions.png](images/overflow-actions.png) |
@@ -313,10 +313,10 @@ macOS 那种 Dock：鼠标横向扫过时，离光标最近的图标被弹簧放
 
 | 项 | 值 |
 | --- | --- |
-| 包名 | `@hyjkblj/hero-video-dialog` |
+| 包名 | `@hyjkblji/hero-video-dialog` |
 | 框架 / 状态 | React · experimental |
 | 依赖 | `motion`、`lucide-react` |
-| 安装 | `pnpm add @hyjkblj/hero-video-dialog motion lucide-react` |
+| 安装 | `pnpm add @hyjkblji/hero-video-dialog motion lucide-react` |
 | 文档 | [registry/hero-video-dialog/README.md](../registry/hero-video-dialog/README.md) |
 | 源码 | [hero-video-dialog.tsx](../registry/hero-video-dialog/hero-video-dialog.tsx) |
 | 效果图 | [docs/images/hero-video-dialog.png](images/hero-video-dialog.png) |
@@ -332,10 +332,10 @@ SVG 位移滤镜做成的玻璃：折射背后内容，边缘带色散。仅 Chr
 
 | 项 | 值 |
 | --- | --- |
-| 包名 | `@hyjkblj/liquid-glass` |
+| 包名 | `@hyjkblji/liquid-glass` |
 | 框架 / 状态 | React · experimental |
 | 依赖 | 无 |
-| 安装 | `pnpm add @hyjkblj/liquid-glass` |
+| 安装 | `pnpm add @hyjkblji/liquid-glass` |
 | 文档 | [registry/liquid-glass/README.md](../registry/liquid-glass/README.md) |
 | 源码 | [liquid-glass.tsx](../registry/liquid-glass/liquid-glass.tsx) |
 | 效果图 | [docs/images/liquid-glass.png](images/liquid-glass.png) |
@@ -351,10 +351,10 @@ SVG 位移滤镜做成的玻璃：折射背后内容，边缘带色散。仅 Chr
 
 | 项 | 值 |
 | --- | --- |
-| 包名 | `@hyjkblj/merging-bubbles` |
+| 包名 | `@hyjkblji/merging-bubbles` |
 | 框架 / 状态 | React · experimental |
 | 依赖 | 无（需要 shadcn 的 `foreground` / `muted` 语义色） |
-| 安装 | `pnpm add @hyjkblj/merging-bubbles` |
+| 安装 | `pnpm add @hyjkblji/merging-bubbles` |
 | 文档 | [registry/merging-bubbles/README.md](../registry/merging-bubbles/README.md) |
 | 源码 | [merging-bubbles.tsx](../registry/merging-bubbles/merging-bubbles.tsx) |
 | 效果图 | [docs/images/merging-bubbles.png](images/merging-bubbles.png) |
@@ -370,10 +370,10 @@ SVG 位移滤镜做成的玻璃：折射背后内容，边缘带色散。仅 Chr
 
 | 项 | 值 |
 | --- | --- |
-| 包名 | `@hyjkblj/apple-pro-display-xdr` |
+| 包名 | `@hyjkblji/apple-pro-display-xdr` |
 | 框架 / 状态 | React · experimental |
 | 依赖 | `motion`、`@tabler/icons-react`（next/image 与 base-ui Tooltip 已换成本地替身） |
-| 安装 | `pnpm add @hyjkblj/apple-pro-display-xdr motion @tabler/icons-react` |
+| 安装 | `pnpm add @hyjkblji/apple-pro-display-xdr motion @tabler/icons-react` |
 | 文档 | [registry/apple-pro-display-xdr/README.md](../registry/apple-pro-display-xdr/README.md) |
 | 源码 | [apple-pro-display-xdr.tsx](../registry/apple-pro-display-xdr/apple-pro-display-xdr.tsx) |
 | 效果图 | [docs/images/apple-pro-display-xdr.png](images/apple-pro-display-xdr.png) |
@@ -389,10 +389,10 @@ SVG 位移滤镜做成的玻璃：折射背后内容，边缘带色散。仅 Chr
 
 | 项 | 值 |
 | --- | --- |
-| 包名 | `@hyjkblj/images-badge` |
+| 包名 | `@hyjkblji/images-badge` |
 | 框架 / 状态 | React · experimental |
 | 依赖 | `motion` |
-| 安装 | `pnpm add @hyjkblj/images-badge motion` |
+| 安装 | `pnpm add @hyjkblji/images-badge motion` |
 | 文档 | [registry/images-badge/README.md](../registry/images-badge/README.md) |
 | 源码 | [images-badge.tsx](../registry/images-badge/images-badge.tsx) |
 | 效果图 | [docs/images/images-badge.png](images/images-badge.png) |
@@ -408,10 +408,10 @@ SVG 位移滤镜做成的玻璃：折射背后内容，边缘带色散。仅 Chr
 
 | 项 | 值 |
 | --- | --- |
-| 包名 | `@hyjkblj/button-magnetic` |
+| 包名 | `@hyjkblji/button-magnetic` |
 | 框架 / 状态 | React · experimental |
 | 依赖 | `motion`、`lucide-react`（需 shadcn 语义色变量） |
-| 安装 | `pnpm add @hyjkblj/button-magnetic motion lucide-react` |
+| 安装 | `pnpm add @hyjkblji/button-magnetic motion lucide-react` |
 | 文档 | [registry/button-magnetic/README.md](../registry/button-magnetic/README.md) |
 | 源码 | [button/magnetic.tsx](../registry/button-magnetic/button/magnetic.tsx) |
 | 效果图 | [docs/images/button-magnetic.png](images/button-magnetic.png) |
@@ -427,10 +427,10 @@ idle / loading / success / error 四态切换，文字模糊淡入、宽度自�
 
 | 项 | 值 |
 | --- | --- |
-| 包名 | `@hyjkblj/button-stateful` |
+| 包名 | `@hyjkblji/button-stateful` |
 | 框架 / 状态 | React · experimental |
 | 依赖 | `motion`、`lucide-react`（需 shadcn 语义色） |
-| 安装 | `pnpm add @hyjkblj/button-stateful motion lucide-react` |
+| 安装 | `pnpm add @hyjkblji/button-stateful motion lucide-react` |
 | 文档 | [registry/button-stateful/README.md](../registry/button-stateful/README.md) |
 | 源码 | [button/stateful.tsx](../registry/button-stateful/button/stateful.tsx) |
 | 效果图 | [docs/images/button-stateful.png](images/button-stateful.png) |
@@ -446,10 +446,10 @@ idle / loading / success / error 四态切换，文字模糊淡入、宽度自�
 
 | 项 | 值 |
 | --- | --- |
-| 包名 | `@hyjkblj/button-base` |
+| 包名 | `@hyjkblji/button-base` |
 | 框架 / 状态 | React · experimental |
 | 依赖 | `motion`、`lucide-react`（需 shadcn 语义色） |
-| 安装 | `pnpm add @hyjkblj/button-base motion lucide-react` |
+| 安装 | `pnpm add @hyjkblji/button-base motion lucide-react` |
 | 文档 | [registry/button-base/README.md](../registry/button-base/README.md) |
 | 源码 | [button/base.tsx](../registry/button-base/button/base.tsx) |
 | 效果图 | [docs/images/button-base.png](images/button-base.png) |
@@ -465,10 +465,10 @@ idle / loading / success / error 四态切换，文字模糊淡入、宽度自�
 
 | 项 | 值 |
 | --- | --- |
-| 包名 | `@hyjkblj/loader` |
+| 包名 | `@hyjkblji/loader` |
 | 框架 / 状态 | React · experimental |
 | 依赖 | `motion` |
-| 安装 | `pnpm add @hyjkblj/loader motion` |
+| 安装 | `pnpm add @hyjkblji/loader motion` |
 | 文档 | [registry/loader/README.md](../registry/loader/README.md) |
 | 源码 | [loader.tsx](../registry/loader/loader.tsx) |
 | 效果图 | [docs/images/loader.png](images/loader.png) |
@@ -484,10 +484,10 @@ idle / loading / success / error 四态切换，文字模糊淡入、宽度自�
 
 | 项 | 值 |
 | --- | --- |
-| 包名 | `@hyjkblj/multi-select` |
+| 包名 | `@hyjkblji/multi-select` |
 | 框架 / 状态 | React · experimental |
 | 依赖 | `motion`、`lucide-react`（需 shadcn 语义色） |
-| 安装 | `pnpm add @hyjkblj/multi-select motion lucide-react` |
+| 安装 | `pnpm add @hyjkblji/multi-select motion lucide-react` |
 | 文档 | [registry/multi-select/README.md](../registry/multi-select/README.md) |
 | 源码 | [multi-select/index.tsx](../registry/multi-select/multi-select/index.tsx) |
 | 效果图 | [docs/images/multi-select.png](images/multi-select.png) |
@@ -503,10 +503,10 @@ idle / loading / success / error 四态切换，文字模糊淡入、宽度自�
 
 | 项 | 值 |
 | --- | --- |
-| 包名 | `@hyjkblj/shared-layout-bg` |
+| 包名 | `@hyjkblji/shared-layout-bg` |
 | 框架 / 状态 | React · experimental |
 | 依赖 | `motion` |
-| 安装 | `pnpm add @hyjkblj/shared-layout-bg motion` |
+| 安装 | `pnpm add @hyjkblji/shared-layout-bg motion` |
 | 文档 | [registry/shared-layout-bg/README.md](../registry/shared-layout-bg/README.md) |
 | 源码 | [shared-layout-bg.tsx](../registry/shared-layout-bg/shared-layout-bg.tsx) |
 | 效果图 | [docs/images/shared-layout-bg.png](images/shared-layout-bg.png) |
@@ -522,10 +522,10 @@ idle / loading / success / error 四态切换，文字模糊淡入、宽度自�
 
 | 项 | 值 |
 | --- | --- |
-| 包名 | `@hyjkblj/sortable-stack` |
+| 包名 | `@hyjkblji/sortable-stack` |
 | 框架 / 状态 | React · experimental |
 | 依赖 | `motion`、`lucide-react` |
-| 安装 | `pnpm add @hyjkblj/sortable-stack motion lucide-react` |
+| 安装 | `pnpm add @hyjkblji/sortable-stack motion lucide-react` |
 | 文档 | [registry/sortable-stack/README.md](../registry/sortable-stack/README.md) |
 | 源码 | [sortable-list.tsx](../registry/sortable-stack/sortable-list.tsx) |
 | 效果图 | [docs/images/sortable-stack.png](images/sortable-stack.png) |
@@ -541,10 +541,10 @@ idle / loading / success / error 四态切换，文字模糊淡入、宽度自�
 
 | 项 | 值 |
 | --- | --- |
-| 包名 | `@hyjkblj/tabs` |
+| 包名 | `@hyjkblji/tabs` |
 | 框架 / 状态 | React · experimental |
 | 依赖 | `motion`、`lucide-react`（需 shadcn 语义色） |
-| 安装 | `pnpm add @hyjkblj/tabs motion lucide-react` |
+| 安装 | `pnpm add @hyjkblji/tabs motion lucide-react` |
 | 文档 | [registry/tabs/README.md](../registry/tabs/README.md) |
 | 源码 | [tabs.tsx](../registry/tabs/tabs.tsx) |
 | 效果图 | [docs/images/tabs.png](images/tabs.png) |
@@ -560,10 +560,10 @@ idle / loading / success / error 四态切换，文字模糊淡入、宽度自�
 
 | 项 | 值 |
 | --- | --- |
-| 包名 | `@hyjkblj/wave-reveal` |
+| 包名 | `@hyjkblji/wave-reveal` |
 | 框架 / 状态 | React · experimental |
 | 依赖 | `motion` |
-| 安装 | `pnpm add @hyjkblj/wave-reveal motion` |
+| 安装 | `pnpm add @hyjkblji/wave-reveal motion` |
 | 文档 | [registry/wave-reveal/README.md](../registry/wave-reveal/README.md) |
 | 源码 | [wave-reveal.tsx](../registry/wave-reveal/wave-reveal.tsx) |
 | 效果图 | [docs/images/wave-reveal.png](images/wave-reveal.png) |
@@ -579,10 +579,10 @@ Three.js 立方体阵列：等距或透视两版，鼠标激起波纹，静置�
 
 | 项 | 值 |
 | --- | --- |
-| 包名 | `@hyjkblj/background-cubes-grid` |
+| 包名 | `@hyjkblji/background-cubes-grid` |
 | 框架 / 状态 | React · experimental |
 | 依赖 | `three`（约 600KB）、`motion` |
-| 安装 | `pnpm add @hyjkblj/background-cubes-grid three motion` |
+| 安装 | `pnpm add @hyjkblji/background-cubes-grid three motion` |
 | 文档 | [registry/background-cubes-grid/README.md](../registry/background-cubes-grid/README.md) |
 | 源码 | [background-cubes-grid.tsx](../registry/background-cubes-grid/background-cubes-grid.tsx) |
 | 效果图 | [docs/images/background-cubes-grid.png](images/background-cubes-grid.png) |
@@ -598,10 +598,10 @@ Three.js 立方体阵列：等距或透视两版，鼠标激起波纹，静置�
 
 | 项 | 值 |
 | --- | --- |
-| 包名 | `@hyjkblj/file-upload` |
+| 包名 | `@hyjkblji/file-upload` |
 | 框架 / 状态 | React · experimental |
 | 依赖 | `@remixicon/react`（需要 boardui 主题令牌） |
-| 安装 | `pnpm add @hyjkblj/file-upload @remixicon/react` |
+| 安装 | `pnpm add @hyjkblji/file-upload @remixicon/react` |
 | 文档 | [registry/file-upload/README.md](../registry/file-upload/README.md) |
 | 源码 | [file-upload.tsx](../registry/file-upload/file-upload.tsx) |
 | 效果图 | [docs/images/file-upload.png](images/file-upload.png) |
@@ -617,10 +617,10 @@ Three.js 立方体阵列：等距或透视两版，鼠标激起波纹，静置�
 
 | 项 | 值 |
 | --- | --- |
-| 包名 | `@hyjkblj/chip` |
+| 包名 | `@hyjkblji/chip` |
 | 框架 / 状态 | React · experimental |
 | 依赖 | 无（需要 boardui 状态令牌） |
-| 安装 | `pnpm add @hyjkblj/chip` |
+| 安装 | `pnpm add @hyjkblji/chip` |
 | 文档 | [registry/chip/README.md](../registry/chip/README.md) |
 | 源码 | [chip.tsx](../registry/chip/chip.tsx) |
 | 效果图 | [docs/images/chip.png](images/chip.png) |
@@ -636,10 +636,10 @@ Three.js 立方体阵列：等距或透视两版，鼠标激起波纹，静置�
 
 | 项 | 值 |
 | --- | --- |
-| 包名 | `@hyjkblj/close-button` |
+| 包名 | `@hyjkblji/close-button` |
 | 框架 / 状态 | React · experimental |
 | 依赖 | 无（需要 boardui 令牌） |
-| 安装 | `pnpm add @hyjkblj/close-button` |
+| 安装 | `pnpm add @hyjkblji/close-button` |
 | 文档 | [registry/close-button/README.md](../registry/close-button/README.md) |
 | 源码 | [close-button.tsx](../registry/close-button/close-button.tsx) |
 | 效果图 | [docs/images/close-button.png](images/close-button.png) |
@@ -655,10 +655,10 @@ Three.js 立方体阵列：等距或透视两版，鼠标激起波纹，静置�
 
 | 项 | 值 |
 | --- | --- |
-| 包名 | `@hyjkblj/eye-tracker` |
+| 包名 | `@hyjkblji/eye-tracker` |
 | 框架 / 状态 | React · experimental |
 | 依赖 | 无 |
-| 安装 | `pnpm add @hyjkblj/eye-tracker` |
+| 安装 | `pnpm add @hyjkblji/eye-tracker` |
 | 文档 | [registry/eye-tracker/README.md](../registry/eye-tracker/README.md) |
 | 源码 | [eye-tracker.tsx](../registry/eye-tracker/eye-tracker.tsx) |
 | 效果图 | [docs/images/eye-tracker-light.png](images/eye-tracker-light.png) · [暗色](images/eye-tracker-dark.png) |
@@ -674,10 +674,10 @@ Three.js 立方体阵列：等距或透视两版，鼠标激起波纹，静置�
 
 | 项 | 值 |
 | --- | --- |
-| 包名 | `@hyjkblj/liquid-call-cta` |
+| 包名 | `@hyjkblji/liquid-call-cta` |
 | 框架 / 状态 | React（+ Vue / Svelte / Solid / Preact / Vanilla）· experimental |
 | 依赖 | 无 |
-| 安装 | `pnpm add @hyjkblj/liquid-call-cta` |
+| 安装 | `pnpm add @hyjkblji/liquid-call-cta` |
 | 文档 | [registry/liquid-call-cta/README.md](../registry/liquid-call-cta/README.md) |
 | 源码 | [LiquidCallCtaEngine.js](../registry/liquid-call-cta/LiquidCallCtaEngine.js) |
 | 效果图 | [收起](images/liquid-call-cta-idle.png) · [液颈](images/liquid-call-cta-neck.png) · [液滴](images/liquid-call-cta-drop.png) |
@@ -693,10 +693,10 @@ Three.js 立方体阵列：等距或透视两版，鼠标激起波纹，静置�
 
 | 项 | 值 |
 | --- | --- |
-| 包名 | `@hyjkblj/bot-avatars` |
+| 包名 | `@hyjkblji/bot-avatars` |
 | 框架 / 状态 | React（+ Vue / Svelte / Solid / Preact / Vanilla）· experimental |
 | 依赖 | 无 |
-| 安装 | `pnpm add @hyjkblj/bot-avatars` |
+| 安装 | `pnpm add @hyjkblji/bot-avatars` |
 | 文档 | [registry/bot-avatars/README.md](../registry/bot-avatars/README.md) |
 | 源码 | [BotAvatarsEngine.js](../registry/bot-avatars/BotAvatarsEngine.js) |
 | 效果图 | [张望](images/bot-avatars.png) · [睡眠](images/bot-avatars-sleep.png) · [陶土](images/bot-avatars-clay.png) |
@@ -712,10 +712,10 @@ Three.js 立方体阵列：等距或透视两版，鼠标激起波纹，静置�
 
 | 项 | 值 |
 | --- | --- |
-| 包名 | `@hyjkblj/fan-fan` |
+| 包名 | `@hyjkblji/fan-fan` |
 | 框架 / 状态 | React · experimental |
 | 依赖 | 无（只需 `react`；需手动引入包内 `fan-fan.css`） |
-| 安装 | `pnpm add @hyjkblj/fan-fan` |
+| 安装 | `pnpm add @hyjkblji/fan-fan` |
 | 文档 | [registry/fan-fan/README.md](../registry/fan-fan/README.md) |
 | 源码 | [fan-fan.tsx](../registry/fan-fan/fan-fan.tsx) |
 | 效果图 | [docs/images/fan-fan.png](images/fan-fan.png) |
@@ -731,11 +731,11 @@ Three.js 立方体阵列：等距或透视两版，鼠标激起波纹，静置�
 
 | 项 | 值 |
 | --- | --- |
-| 包名 | `@hyjkblj/particle-scroll` |
+| 包名 | `@hyjkblji/particle-scroll` |
 | 来源 | [Canvas UI](https://canvasui.dev/docs/components/particle-scroll)（MIT） |
 | 框架 / 状态 | 仅 React · experimental |
 | 依赖 | 无 |
-| 安装 | `pnpm add @hyjkblj/particle-scroll` |
+| 安装 | `pnpm add @hyjkblji/particle-scroll` |
 | 文档 | [registry/particle-scroll/README.md](../registry/particle-scroll/README.md) |
 | 源码 | [particle-scroll.tsx](../registry/particle-scroll/particle-scroll.tsx)（981 行，原样收录） |
 | 效果图 | [沙粒消散](images/particle-scroll.png) · [凝结完成](images/particle-scroll-settled.png) |
@@ -751,10 +751,10 @@ Three.js 立方体阵列：等距或透视两版，鼠标激起波纹，静置�
 
 | 项 | 值 |
 | --- | --- |
-| 包名 | `@hyjkblj/ascii-sharks` |
+| 包名 | `@hyjkblji/ascii-sharks` |
 | 框架 / 状态 | React（+ Vue / Svelte / Solid / Preact / Vanilla）· experimental |
 | 依赖 | 无 |
-| 安装 | `pnpm add @hyjkblj/ascii-sharks` |
+| 安装 | `pnpm add @hyjkblji/ascii-sharks` |
 | 文档 | [registry/ascii-sharks/README.md](../registry/ascii-sharks/README.md) |
 | 源码 | [AsciiSharksEngine.js](../registry/ascii-sharks/AsciiSharksEngine.js)（1483 行） |
 | 效果图 | [字符海洋](images/ascii-sharks.png) |
@@ -770,10 +770,10 @@ Three.js 立方体阵列：等距或透视两版，鼠标激起波纹，静置�
 
 | 项 | 值 |
 | --- | --- |
-| 包名 | `@hyjkblj/deadwax-vinyl-shelf` |
+| 包名 | `@hyjkblji/deadwax-vinyl-shelf` |
 | 框架 / 状态 | React · experimental |
 | 依赖 | `gsap`（含 CustomEase） |
-| 安装 | `pnpm add @hyjkblj/deadwax-vinyl-shelf gsap` |
+| 安装 | `pnpm add @hyjkblji/deadwax-vinyl-shelf gsap` |
 | 文档 | [registry/deadwax-vinyl-shelf/README.md](../registry/deadwax-vinyl-shelf/README.md) |
 | 源码 | [deadwax-vinyl-shelf.tsx](../registry/deadwax-vinyl-shelf/deadwax-vinyl-shelf.tsx) |
 | 效果图 | [docs/images/deadwax-vinyl-shelf.png](images/deadwax-vinyl-shelf.png) |
@@ -789,10 +789,10 @@ Three.js 立方体阵列：等距或透视两版，鼠标激起波纹，静置�
 
 | 项 | 值 |
 | --- | --- |
-| 包名 | `@hyjkblj/hanging-art-gallery` |
+| 包名 | `@hyjkblji/hanging-art-gallery` |
 | 框架 / 状态 | React · experimental |
 | 依赖 | `hanging-gallery-three`（three@0.128.0 的 npm 别名） |
-| 安装 | `pnpm add @hyjkblj/hanging-art-gallery hanging-gallery-three@npm:three@0.128.0` |
+| 安装 | `pnpm add @hyjkblji/hanging-art-gallery hanging-gallery-three@npm:three@0.128.0` |
 | 文档 | [registry/hanging-art-gallery/README.md](../registry/hanging-art-gallery/README.md) |
 | 源码 | [HangingArtGallery.tsx](../registry/hanging-art-gallery/HangingArtGallery.tsx) |
 | 效果图 | [docs/images/hanging-art-gallery.png](images/hanging-art-gallery.png) |
@@ -808,10 +808,10 @@ Three.js 立方体阵列：等距或透视两版，鼠标激起波纹，静置�
 
 | 项 | 值 |
 | --- | --- |
-| 包名 | `@hyjkblj/album-cover-tunnel` |
+| 包名 | `@hyjkblji/album-cover-tunnel` |
 | 框架 / 状态 | React · experimental |
 | 依赖 | `three` |
-| 安装 | `pnpm add @hyjkblj/album-cover-tunnel three` |
+| 安装 | `pnpm add @hyjkblji/album-cover-tunnel three` |
 | 文档 | [registry/album-cover-tunnel/README.md](../registry/album-cover-tunnel/README.md) |
 | 源码 | [AlbumCoverTunnel.tsx](../registry/album-cover-tunnel/AlbumCoverTunnel.tsx) |
 | 效果图 | [docs/images/album-cover-tunnel.png](images/album-cover-tunnel.png) |
@@ -827,10 +827,10 @@ Three.js 立方体阵列：等距或透视两版，鼠标激起波纹，静置�
 
 | 项 | 值 |
 | --- | --- |
-| 包名 | `@hyjkblj/gradient-ring-cards` |
+| 包名 | `@hyjkblji/gradient-ring-cards` |
 | 框架 / 状态 | React · experimental |
 | 依赖 | `three`、`gsap` |
-| 安装 | `pnpm add @hyjkblj/gradient-ring-cards three gsap` |
+| 安装 | `pnpm add @hyjkblji/gradient-ring-cards three gsap` |
 | 文档 | [registry/gradient-ring-cards/README.md](../registry/gradient-ring-cards/README.md) |
 | 源码 | [GradientRingCards.tsx](../registry/gradient-ring-cards/GradientRingCards.tsx) |
 | 效果图 | [docs/images/gradient-ring-cards.png](images/gradient-ring-cards.png) |
@@ -846,10 +846,10 @@ Three.js 立方体阵列：等距或透视两版，鼠标激起波纹，静置�
 
 | 项 | 值 |
 | --- | --- |
-| 包名 | `@hyjkblj/card-swap` |
+| 包名 | `@hyjkblji/card-swap` |
 | 框架 / 状态 | React · experimental |
 | 依赖 | 无 |
-| 安装 | `pnpm add @hyjkblj/card-swap` |
+| 安装 | `pnpm add @hyjkblji/card-swap` |
 | 文档 | [registry/card-swap/README.md](../registry/card-swap/README.md) |
 | 源码 | [CardSwap.tsx](../registry/card-swap/CardSwap.tsx) |
 | 效果图 | [docs/images/card-swap.png](images/card-swap.png) |
@@ -865,10 +865,10 @@ Three.js 立方体阵列：等距或透视两版，鼠标激起波纹，静置�
 
 | 项 | 值 |
 | --- | --- |
-| 包名 | `@hyjkblj/thinking-particles` |
+| 包名 | `@hyjkblji/thinking-particles` |
 | 框架 / 状态 | React · experimental |
 | 依赖 | 无 |
-| 安装 | `pnpm add @hyjkblj/thinking-particles` |
+| 安装 | `pnpm add @hyjkblji/thinking-particles` |
 | 文档 | [registry/thinking-particles/README.md](../registry/thinking-particles/README.md) |
 | 源码 | [ThinkingParticles.tsx](../registry/thinking-particles/ThinkingParticles.tsx) |
 | 效果图 | [docs/images/thinking-particles.png](images/thinking-particles.png) |
@@ -884,10 +884,10 @@ Three.js 立方体阵列：等距或透视两版，鼠标激起波纹，静置�
 
 | 项 | 值 |
 | --- | --- |
-| 包名 | `@hyjkblj/crumpled-paper` |
+| 包名 | `@hyjkblji/crumpled-paper` |
 | 框架 / 状态 | React · experimental |
 | 依赖 | 无 |
-| 安装 | `pnpm add @hyjkblj/crumpled-paper` |
+| 安装 | `pnpm add @hyjkblji/crumpled-paper` |
 | 文档 | [registry/crumpled-paper/README.md](../registry/crumpled-paper/README.md) |
 | 源码 | [CrumpledPaper.tsx](../registry/crumpled-paper/CrumpledPaper.tsx) |
 | 效果图 | [docs/images/crumpled-paper.png](images/crumpled-paper.png) |
@@ -897,18 +897,18 @@ Three.js 立方体阵列：等距或透视两版，鼠标激起波纹，静置�
 
 ## 自研层（规划中）
 
-还没开始，包名预留 `@hyjkblj/<name>`。做完一个就挪到上面的索引里。
+还没开始，包名预留 `@hyjkblji/<name>`。做完一个就挪到上面的索引里。
 
 | 组件 | 目标包名 | 框架 | 一句话说明 |
 | --- | --- | --- | --- |
-| Button 按钮 | `@hyjkblj/button` | React + Vue | 基础按钮，多形态与加载态 |
-| Modal 弹窗 | `@hyjkblj/modal` | React + Vue | 命令式 + 声明式两种调用 |
-| Toast 轻提示 | `@hyjkblj/toast` | React + Vue | 全局提示，队列与去重 |
-| VirtualList 虚拟列表 | `@hyjkblj/virtual-list` | React + Vue | 大数据量，固定/动态行高 |
-| DragSort 拖拽排序 | `@hyjkblj/drag-sort` | React + Vue | 原生拖拽，横纵向 |
-| ImagePreview 图片预览 | `@hyjkblj/image-preview` | React + Vue | 缩放、旋转、多图 |
-| Upload 上传 | `@hyjkblj/upload` | React + Vue | 拖拽上传、进度、重试 |
-| Countdown 倒计时 | `@hyjkblj/countdown` | React + Vue | 秒级精度，防后台节流 |
+| Button 按钮 | `@hyjkblji/button` | React + Vue | 基础按钮，多形态与加载态 |
+| Modal 弹窗 | `@hyjkblji/modal` | React + Vue | 命令式 + 声明式两种调用 |
+| Toast 轻提示 | `@hyjkblji/toast` | React + Vue | 全局提示，队列与去重 |
+| VirtualList 虚拟列表 | `@hyjkblji/virtual-list` | React + Vue | 大数据量，固定/动态行高 |
+| DragSort 拖拽排序 | `@hyjkblji/drag-sort` | React + Vue | 原生拖拽，横纵向 |
+| ImagePreview 图片预览 | `@hyjkblji/image-preview` | React + Vue | 缩放、旋转、多图 |
+| Upload 上传 | `@hyjkblji/upload` | React + Vue | 拖拽上传、进度、重试 |
+| Countdown 倒计时 | `@hyjkblji/countdown` | React + Vue | 秒级精度，防后台节流 |
 
 ---
 
