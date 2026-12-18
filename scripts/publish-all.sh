@@ -6,6 +6,9 @@ set -u
 cd "$(dirname "$0")/.." || exit 1
 ROOT=$PWD
 MAX_ROUNDS=${MAX_ROUNDS:-12}
+# 可选：显式指定 npm 配置文件（例如 CI 里的临时 npmrc）
+NPM_FLAGS=()
+if [ -n "${NPM_USERCONFIG_FILE:-}" ]; then NPM_FLAGS+=(--userconfig "$NPM_USERCONFIG_FILE"); fi
 WAIT_ON_429=${WAIT_ON_429:-300}
 
 for round in $(seq 1 "$MAX_ROUNDS"); do
@@ -15,11 +18,11 @@ for round in $(seq 1 "$MAX_ROUNDS"); do
     [ -f "$d/package.json" ] || continue
     name=$(node -e "console.log(require('./$d/package.json').name)")
     ver=$(node -e "console.log(require('./$d/package.json').version)")
-    if npm view "$name@$ver" version >/dev/null 2>&1; then
+    if npm view "${NPM_FLAGS[@]}" "$name@$ver" version >/dev/null 2>&1; then
       continue
     fi
     pending=$((pending+1))
-    out=$(cd "$d" && npm publish --access public --ignore-scripts 2>&1)
+    out=$(cd "$d" && npm publish "${NPM_FLAGS[@]}" --access public --ignore-scripts 2>&1)
     if [ $? -eq 0 ]; then
       echo "OK   $name@$ver"
     else
