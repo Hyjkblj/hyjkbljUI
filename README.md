@@ -96,17 +96,18 @@ Node.js >= 20.19 · pnpm >= 9
 
 ### 安装
 
-> **包尚未发布到 npm。** 现在有两种可用方式：
+> **全部 48 个包已发布到 npm（`@hyjkblj` scope）。**
 
 ```bash
-# 方式一：源码复制（最省事，能直接改）
+# 直接安装（推荐）
+pnpm add @hyjkblj/canvas-text
+
+# 也可以源码复制（最省事，能直接改）
 cp registry/canvas-text/canvas-text.tsx src/components/ui/
 
-# 方式二：本地 file: 引用（保留包结构）
+# 或本地 file: 引用（保留包结构）
 pnpm add file:../HyjkbljUI/registry/canvas-text
 ```
-
-发布到 npm 后即可 `pnpm add @hyjkblj/canvas-text`。
 
 ### 配置 Tailwind（v4 必读）
 
